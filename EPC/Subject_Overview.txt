@@ -1,8 +1,8 @@
 ================================================================================
 VTU 2022 SCHEME - HIGH-YIELD SUBJECT OVERVIEW & PASSING GUIDE
-Subject Code: BEC303
-Subject Name: Electronic Principles and Circuits
+Subject Code: BEC303 | Subject Name: Electronic Principles and Circuits
 Semester: 3rd Semester B.E. (ECE) | Credits: 04 (IPCC: 3:0:2:0)
+Exam Date: 12 January | Time: 9:30 AM – 12:30 PM (Morning Session) [FIRST BACKLOG]
 CIE Marks: 50 | SEE Marks: 50 (Theory Exam: 100 Marks scaled to 50)
 ================================================================================
 

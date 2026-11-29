@@ -1,8 +1,8 @@
 ================================================================================
 VTU 2022 SCHEME - HIGH-YIELD SUBJECT OVERVIEW & PASSING GUIDE
-Subject Code: BEC602
-Subject Name: VLSI Design and Testing
+Subject Code: BEC602 | Subject Name: VLSI Design and Testing
 Semester: 6th Semester B.E. (ECE) | Credits: 04 (PCC: 4:0:0)
+Exam Date: 27 January | Time: 9:30 AM – 12:30 PM (Morning Session) [6th Sem Backlog]
 CIE Marks: 50 | SEE Marks: 50 (Theory Exam: 100 Marks scaled to 50)
 ================================================================================
 

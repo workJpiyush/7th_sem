@@ -6,26 +6,28 @@ This repository is maintained by **[Piyush Kumar (workJpiyush)](https://github.c
 
 ---
 
-## 📅 7th Semester Regular Examination Schedule
+## 📅 Complete Examination Master Schedule (Dec 2026 – Feb 2027)
 
-| Subject Code | Subject Name | Exam Date | Folder | Type / Credits |
-| :--- | :--- | :--- | :--- | :--- |
-| **BEC701** | Microwave Engineering and Antenna Theory | **11 Dec** | [`MTA701_11Dec/`](./MTA701_11Dec) | IPCC (4 Credits) |
-| **BEC702** | Computer Networks and Protocols | **14 Dec** | [`CNP702_14Dec/`](./CNP702_14Dec) | IPCC (4 Credits) |
-| **BEC703** | Wireless Communication Systems | **16 Dec** | [`WCS703_16Dec/`](./WCS703_16Dec) | IPCC (4 Credits) |
-| **BEC714C** | Automotive Electronics | **18 Dec** | [`AE714C_18Dec/`](./AE714C_18Dec) | Professional Elective (3 Credits) |
-| **HRM755A** | Human Resource Management | **21 Dec** | [`HRM755A_21/`](./HRM755A_21) | Open Elective (3 Credits) |
+| # | Exam Date | Short / Code | Subject Name | Session & Timing | Semester / Category | Folder Link |
+| :-: | :--- | :--- | :--- | :---: | :---: | :--- |
+| **1** | **11 December** | **MEAT** (`BEC701`) | Microwave Engineering & Antenna Theory | 🕒 **2:00 PM – 5:00 PM** | 7th Sem (Regular) | [`MTA701_11Dec/`](./MTA701_11Dec) |
+| **2** | **14 December** | **CNP** (`BEC702`) | Computer Networks and Protocols | 🕒 **2:00 PM – 5:00 PM** | 7th Sem (Regular) | [`CNP702_14Dec/`](./CNP702_14Dec) |
+| **3** | **16 December** | **WCS** (`BEC703`) | Wireless Communication Systems | 🕒 **2:00 PM – 5:00 PM** | 7th Sem (Regular) | [`WCS703_16Dec/`](./WCS703_16Dec) |
+| **4** | **18 December** | **AE** (`BEC714C`) | Automotive Electronics | 🕒 **2:00 PM – 5:00 PM** | 7th Sem (Regular) | [`AE714C_18Dec/`](./AE714C_18Dec) |
+| **5** | **21 December** | **HRM** (`HRM755A`) | Human Resource Management | 🕒 **2:00 PM – 5:00 PM** | 7th Sem (Regular) | [`HRM755A_21/`](./HRM755A_21) |
+| **6** | **12 January** | **EPC** (`BEC303`) | Electronic Principles and Circuits | 🌅 **9:30 AM – 12:30 PM** | 🟢 **First Backlog** (3rd Sem) | [`EPC/`](./EPC) |
+| **7** | **19 January** | **DSP** (`BEC502`) | Digital Signal Processing | 🕒 **2:00 PM – 5:00 PM** | 5th Sem Backlog | [`DSP/`](./DSP) |
+| **8** | **27 January** | **VLSI** (`BEC602`) | VLSI Design and Testing | 🌅 **9:30 AM – 12:30 PM** | 6th Sem Backlog | [`VLSI/`](./VLSI) |
+| **9** | **01 February** | **MMC** (`BEC613A`) | Multimedia Communication | 🌅 **9:30 AM – 12:30 PM** | 🔴 **Last Backlog** (6th Sem) | [`MMC/`](./MMC) |
 
 ---
 
-## 🎯 Remedial & Backlog Examination Subjects
+## 🎯 Remedial & Backlog Breakdown
 
-| Subject Code | Subject Name | Semester | Folder | Type / Credits |
-| :--- | :--- | :---: | :--- | :--- |
-| **BEC502** | Digital Signal Processing (DSP) | 5th Sem | [`DSP/`](./DSP) | IPCC (4 Credits) |
-| **BEC303** | Electronic Principles and Circuits (EPC) | 3rd Sem | [`EPC/`](./EPC) | IPCC (4 Credits) |
-| **BEC602** | VLSI Design and Testing | 6th Sem | [`VLSI/`](./VLSI) | PCC (4 Credits) |
-| **BEC613A** | Multimedia Communication (MMC) | 6th Sem | [`MMC/`](./MMC) | Professional Elective (3 Credits) |
+* **6. EPC (12 Jan, 9:30 AM – 12:30 PM)** — *First Backlog*: Electronic Principles & Circuits (`BEC303`, 3rd Sem, 4 Credits). Focus on BJT biasing, MOSFET small signal gain, Op-Amps, Class B push-pull, and Barkhausen oscillators.
+* **7. DSP (19 Jan, 2:00 PM – 5:00 PM)**: Digital Signal Processing (`BEC502`, 5th Sem, 4 Credits). Focus on 8-point Radix-2 DIT-FFT butterfly, circular convolution, Butterworth Bilinear Transformation, and FIR windowing.
+* **8. VLSI (27 Jan, 9:30 AM – 12:30 PM)**: VLSI Design and Testing (`BEC602`, 6th Sem, 4 Credits). Focus on N-well CMOS fabrication sequence, inverter VTC, Stick diagrams via Euler path, and BIST/scan testing.
+* **9. MMC (01 Feb, 9:30 AM – 12:30 PM)** — *Last Backlog*: Multimedia Communication (`BEC613A`, 6th Sem, 3 Credits). Focus on Huffman & Arithmetic coding numericals, JPEG pipeline, MPEG I/P/B frames, and FDDI dual ring architecture.
 
 ---
 
@@ -100,6 +102,7 @@ grep -rn "MOSFET" EPC/
 * **Microwave & Antennas (BEC701)**: Annapurna Das, Sisir K. Das (*Microwave Engineering*); John D. Kraus (*Antennas*).
 * **Computer Networks (BEC702)**: Behrouz A. Forouzan (*Data Communications and Networking*); Andrew S. Tanenbaum.
 * **Wireless Communication (BEC703)**: Theodore S. Rappaport (*Wireless Communications: Principles and Practice*).
+* **Automotive Electronics (BEC714C)**: William B. Ribbens (*Understanding Automotive Electronics*).
 * **Digital Signal Processing (BEC502)**: John G. Proakis, Dimitris G. Manolakis (*Digital Signal Processing*).
 * **Electronic Circuits (BEC303)**: Robert L. Boylestad (*Electronic Devices and Circuit Theory*); Sedra & Smith.
 * **VLSI Design (BEC602)**: Neil H. E. Weste, David Harris (*CMOS VLSI Design*).

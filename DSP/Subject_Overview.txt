@@ -1,8 +1,8 @@
 ================================================================================
 VTU 2022 SCHEME - HIGH-YIELD SUBJECT OVERVIEW & PASSING GUIDE
-Subject Code: BEC502
-Subject Name: Digital Signal Processing
+Subject Code: BEC502 | Subject Name: Digital Signal Processing
 Semester: 5th Semester B.E. (ECE) | Credits: 04 (IPCC: 3:0:2:0)
+Exam Date: 19 January | Time: 2:00 PM – 5:00 PM (Afternoon Session) [5th Sem Backlog]
 CIE Marks: 50 | SEE Marks: 50 (Theory Exam: 100 Marks scaled to 50)
 ================================================================================
 
