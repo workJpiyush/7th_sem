@@ -1,0 +1,12 @@
+# VTU 2022 Scheme - BEC502 Solutions & Numerical Guides
+
+=== Solved Model Question Paper Solutions ===
+URL: https://www.scribd.com/document/751289123/BEC502-DSP-Model-Question-Paper-Solutions
+Source: Scribd / VTU Engineering Forum
+Content:
+  - Step-by-step numerical calculation for 8-point Radix-2 DIT FFT
+  - Circular convolution matrix and graphical solutions
+  - IIR Butterworth low-pass filter design calculations (Pre-warping, order N, transfer function)
+  - FIR window function numerical calculations and truncation
+  - Block diagrams for Direct Form I, Direct Form II, Cascade, and Parallel forms
+---

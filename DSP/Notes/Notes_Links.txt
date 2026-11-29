@@ -1,0 +1,38 @@
+# VTU 2022 Scheme - BEC502 Digital Signal Processing Notes & Reference Links
+# Downloaded local PDFs:
+#   1. BEC502_Module1_Notes.pdf (19.9 MB) & BEC502_Module1_PPT.pdf (2.1 MB)
+#   2. BEC502_Module2_Notes.pdf (4.0 MB) & BEC502_Module2_PPT.pdf (1.3 MB)
+#   3. BEC502_Module3_Notes.pdf (5.1 MB) & BEC502_Module3_PPT.pdf (0.4 MB)
+#   4. BEC502_Module4_Notes.pdf & BEC502_Module4_PPT.pdf
+#   5. BEC502_Module5_Notes.pdf & BEC502_Module5_PPT.pdf
+
+=== VTUAdda / SJBIT BEC502 Digital Signal Processing Complete Module Notes ===
+URL: https://vtuadda.com/subject/BEC502
+Source: VTUAdda
+Type: Comprehensive Module-wise Lecture Notes & Presentation Slides
+Module Coverage: Modules 1 to 5
+Drive IDs:
+  - Module 1 Notes: https://drive.google.com/uc?export=download&id=1E9ELFCvocNihfZMdmb3OBK6P245UpS89
+  - Module 1 PPT: https://drive.google.com/uc?export=download&id=1NdirgoP2UfId4NrL1i4Kd03meomoiqpF
+  - Module 2 Notes: https://drive.google.com/uc?export=download&id=1J7sPOhhWvg6ZpsgMyXWhIZQdDFjklDIv
+  - Module 2 PPT: https://drive.google.com/uc?export=download&id=1b2jIuLmfWiljkjpIRVXzX5RLQMc81GtI
+  - Module 3 Notes: https://drive.google.com/uc?export=download&id=1LK9E_5vdyBUsktJTkUgK21KHpWSlEyLG
+  - Module 3 PPT: https://drive.google.com/uc?export=download&id=1-c9c33YdDr021FyNeeQqOR_bEq7BAUwn
+  - Module 4 Notes: https://drive.google.com/uc?export=download&id=1PZptRPijlhOjRHJCRSHwFH0KnXZRUXzD
+  - Module 4 PPT: https://drive.google.com/uc?export=download&id=1-WPvTE9poj_5wQhs_kTolfbI9otA8Ryb
+  - Module 5 Notes: https://drive.google.com/uc?export=download&id=1fneq0TDzvqWvsXn8j2meXspfYT5QpWQB
+  - Module 5 PPT: https://drive.google.com/uc?export=download&id=1TnrgZtxGHf3bNXfUWZT4ozOcbJZhGqpa
+---
+
+=== VTUSync BEC502 Complete Notes & Lab Manuals Portal ===
+URL: https://vtusync.in/digital-signal-processing-bec502/
+Source: VTUSync
+Type: Notes, Question Bank, and Matlab Lab Experiments
+Module Coverage: Modules 1 to 5
+---
+
+=== NPTEL / Video Lectures: Digital Signal Processing (Prof. S.C. Dutta Roy, IIT Delhi) ===
+URL: https://nptel.ac.in/courses/117102060
+Source: NPTEL
+Type: High quality university lectures on Z-Transform, DFT, FFT, FIR, and IIR filters
+---

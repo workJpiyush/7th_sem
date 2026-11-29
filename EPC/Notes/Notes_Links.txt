@@ -1,0 +1,29 @@
+# VTU 2022 Scheme - BEC303 Electronic Principles and Circuits Notes Links
+# Downloaded local PDFs:
+#   1. BEC303_GSSS_Full_Notes.pdf (GSSS Institute Complete Course Notes)
+#   2. BEC303_AGM_Module1_Notes.pdf (Transistor Biasing & BJT AC Analysis)
+#   3. BEC303_AGM_Module2_Notes.pdf (MOSFET Amplifiers & Small Signal Analysis)
+#   4. BEC303_AGM_Module3_Notes.pdf (Linear Op-Amp Circuits & Active Filters)
+#   5. BEC303_AGM_Module4_Notes.pdf (Feedback Amplifiers & Oscillators)
+#   6. BEC303_AGM_Module5_Notes.pdf (Power Amplifiers & Multivibrators)
+#   7. BEC303_IPCC_Lab_Manual.pdf (Integrated Professional Core Course Lab Experiments)
+
+=== VTUSync GSSS & AGM Complete BEC303 Notes ===
+URL: https://vtusync.in/electronic-principles-and-circuits-bec303/
+Source: VTUSync
+Type: Comprehensive Module-wise Lecture Notes & Textbook Reference
+Drive IDs:
+  - GSSS Complete Notes: https://drive.google.com/uc?export=download&id=16mgYIwHJ3bvRJ2mzwQpvsyWAqEK2uYPY
+  - AGM Module 1: https://drive.google.com/uc?export=download&id=1sFr1aT02S7hdNz_AWKVgtIW6kk57COnX
+  - AGM Module 2: https://drive.google.com/uc?export=download&id=1gRaKTewQDVV4Yv1cYHyRXAoFkbXh5m1A
+  - AGM Module 3: https://drive.google.com/uc?export=download&id=1aBSiwhI1R75LvdIZp90FFP0Cj-mmqov-
+  - AGM Module 4: https://drive.google.com/uc?export=download&id=1CbQwN1o7pTmCJ2uXmlOyiTBjOgt1_wyv
+  - AGM Module 5: https://drive.google.com/uc?export=download&id=1cTSmACgeMyc29aZk5SCrS1drCJQkzDUy
+  - IPCC Lab Manual: https://drive.google.com/uc?export=download&id=1ZxEum4RcnFuABoQf9pdw1daP4OmysXtJ
+---
+
+=== VTUAdda BEC303 Portal ===
+URL: https://vtuadda.com/subject/BEC303
+Source: VTUAdda
+Type: Question Papers and Notes for 2022 Scheme
+---

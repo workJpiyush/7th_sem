@@ -1,0 +1,27 @@
+# VTU 2022 Scheme - BEC613A Question Papers and Model Papers Index
+
+=== VTU Official Model Question Paper - BEC613A ===
+URL: https://vtu.ac.in/en/model-question-paper-b-e-b-tech-2022-scheme/
+Source: VTU Examination Section
+Format: 5 Modules with internal choice (100 Marks scaled to 50, 3 Hours)
+Key Covered Questions:
+  - Multimedia QoS parameters (Jitter, Delay, Bandwidth, Lip sync tolerance)
+  - Digitization principles, SQNR formula derivation, and A-law/mu-law companding
+  - Huffman coding numerical problem (construct tree, find code words, calculate efficiency)
+  - Complete JPEG compression block diagram and process explanation
+  - MPEG video frame types (I, P, B frames) and motion compensation
+  - Perceptual audio coding, psychoacoustic model, and MP3 compression
+  - FDDI dual counter-rotating ring architecture and fault recovery mechanism
+  - Ethernet CSMA/CD operation and frame format
+---
+
+=== University Previous Year Papers (PYQs) Archive ===
+URL: https://vtuadda.com/subject/BEC613A/pyqs
+Source: VTUAdda / VTUSync
+Includes:
+  - VTU 2022 Scheme Regular Examination (June / July 2025)
+  - VTU 2022 Scheme Summer Makeup Examination (Summer 2025)
+  - VTU 2022 Scheme Regular Examination (June / July 2026)
+  - VTU 2022 Scheme Summer Makeup Examination (Summer 2026)
+  - Past 18EC653 / 17EC653 Question Paper Archives
+---

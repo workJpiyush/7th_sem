@@ -1,0 +1,27 @@
+# VTU 2022 Scheme - BEC303 Question Papers and Model Papers Index
+
+=== VTU Official Model Question Paper - BEC303 ===
+URL: https://vtu.ac.in/en/model-question-paper-b-e-b-tech-2022-scheme/
+Source: VTU Examination Section
+Format: 5 Modules with internal choice (100 Marks scaled to 50, 3 Hours)
+Key Covered Questions:
+  - VDB BJT DC load line and Q-point stability calculation
+  - MOSFET Common Source amplifier small-signal voltage gain derivation
+  - Instrumentation Amplifier 3-Op-Amp circuit derivation
+  - Active 2nd order Butterworth low-pass filter design
+  - Barkhausen criteria and RC phase shift oscillator derivation
+  - Class B push-pull amplifier efficiency derivation (78.5%) and cross-over distortion
+  - Inverting Schmitt Trigger UTP/LTP calculation and hysteresis curve
+---
+
+=== University Previous Year Papers (PYQs) Archive ===
+URL: https://vtuadda.com/subject/BEC303/pyqs
+Source: VTUAdda / VTUSync
+Includes:
+  - VTU 2022 Scheme Regular Examination (Dec 2023 / Jan 2024)
+  - VTU 2022 Scheme Summer Makeup Examination (June / July 2024)
+  - VTU 2022 Scheme Regular Examination (Dec 2024 / Jan 2025)
+  - VTU 2022 Scheme Summer Makeup Examination (June / July 2025)
+  - VTU 2022 Scheme Regular Examination (Dec 2025 / Jan 2026)
+  - VTU 2022 Scheme Summer Makeup Examination (Summer 2026)
+---

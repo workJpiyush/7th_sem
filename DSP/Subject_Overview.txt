@@ -1,0 +1,108 @@
+================================================================================
+VTU 2022 SCHEME - HIGH-YIELD SUBJECT OVERVIEW & PASSING GUIDE
+Subject Code: BEC502
+Subject Name: Digital Signal Processing
+Semester: 5th Semester B.E. (ECE) | Credits: 04 (IPCC: 3:0:2:0)
+CIE Marks: 50 | SEE Marks: 50 (Theory Exam: 100 Marks scaled to 50)
+================================================================================
+
+1. EXECUTIVE SUMMARY & SUBJECT OVERVIEW
+--------------------------------------------------------------------------------
+Digital Signal Processing (BEC502) is a mathematical yet highly structured course
+that forms the computational backbone of modern communications, audio/video
+processing, biomedical electronics, and radar systems.
+
+The syllabus splits naturally into two halves:
+- Mathematical Analysis (Modules 1, 2, 3): Signals & LTI Systems -> Z-Transform &
+  DFT -> Radix-2 FFT and Fast Filtering (Overlap-Add/Save).
+- Filter Design & Implementation (Modules 4, 5): Designing digital FIR filters via
+  windows -> Designing analog/digital IIR filters via Bilinear Transform -> Hardware
+  block diagrams (Direct Form I & II, Cascade, Parallel).
+
+Because this is a VTU 2022 IPCC paper, the questions are 75% numerical and derivation-
+driven. If you master the standard algorithm templates (e.g. 8-point FFT butterfly,
+circular convolution matrix, Butterworth order formula), you can score 80%+ easily.
+
+
+2. KEY TOPICS & CONCEPTS PER MODULE
+--------------------------------------------------------------------------------
+MODULE 1: Signals & LTI Systems
+- Signal classification: Check energy E = sum(|x(n)|^2) and power P = lim (1/2N+1)*E.
+- LTI Verification: Test Linearity, Time-Invariance, Causality (h(n)=0 for n<0), and
+  Stability (sum(|h(n)|) < infinity).
+- Convolution Sum: y(n) = sum_{k=-inf}^{inf} x(k)*h(n-k). Solve via tabular or graphical.
+
+MODULE 2: Z-Transforms & Discrete Fourier Transform (DFT)
+- Z-Transform: Memorize a^n*u(n) <-> 1/(1 - a*z^-1), ROC: |z| > |a|.
+- System function H(z) = Y(z)/X(z). Poles inside the unit circle (|p_i| < 1) mean stable.
+- DFT Formulation: X(k) = sum_{n=0}^{N-1} x(n) * W_N^{k*n}, where W_N = e^{-j*2*pi/N}.
+- Circular Convolution: Concentric circle method or DFT multiplication method.
+- Linear vs Circular convolution: Zero-pad sequences to length L + M - 1.
+
+MODULE 3: FFT Algorithms & Fast Linear Filtering
+- Radix-2 Decimation-In-Time (DIT-FFT):
+  * Input is in Bit-Reversed order, Output is in Natural order.
+  * Total stages = log2(N). Number of butterflies per stage = N/2.
+  * Computational savings: (N/2)*log2(N) complex multiplications vs N^2 for direct DFT.
+- Overlap-Save & Overlap-Add: For filtering infinite or very long audio/speech signals:
+  * Overlap-Save: Discard first (M-1) corrupted points from each block.
+  * Overlap-Add: Overlap and add adjacent block tails of length (M-1).
+
+MODULE 4: FIR Filter Design
+- Linear Phase: Symmetric impulse response h(n) = h(N-1-n) gives linear phase (constant group delay).
+- Window Method:
+  * Desired ideal impulse response h_d(n) = (1/2*pi) * integral (H_d(omega)*e^{j*omega*n}).
+  * Truncate using window: h(n) = h_d(n) * w(n).
+  * Windows: Rectangular (fastest transition, highest side lobe -13 dB), Hamming (-43 dB),
+    Hanning (-31 dB), Blackman (-58 dB).
+- Realization: Direct form (delay chain + multipliers) and Cascade form (factored 2nd order sections).
+
+MODULE 5: IIR Filter Design
+- Analog Prototype: Butterworth filter has monotonically decreasing magnitude response.
+  * Order equation: N >= 0.5 * [log10((10^{0.1*alpha_s} - 1)/(10^{0.1*alpha_p} - 1))] / [log10(Omega_s / Omega_p)].
+  * Cutoff frequency: Omega_c = Omega_p / [(10^{0.1*alpha_p} - 1)^{1/(2N)}].
+- Bilinear Transformation (BLT):
+  * Map s-plane to z-plane: s = (2/T) * (1 - z^-1) / (1 + z^-1).
+  * Must pre-warp analog frequencies: Omega = (2/T) * tan(omega/2).
+- Realization: Direct Form-I (uses 2 sets of delay registers) vs Direct Form-II Canonic
+  (shares minimum number of delay elements).
+
+
+3. EXAM BLUEPRINT & HIGH-YIELD PASSING STRATEGY
+--------------------------------------------------------------------------------
+To clear your back paper with high marks, prepare these high-probability topics:
+
+[PRIORITY 1 - GUARANTEED FULL-MARK NUMERICALS]:
+1. 8-Point Radix-2 DIT-FFT Butterfly Diagram (Module 3): 10 Marks guaranteed!
+   * Practice drawing the 3 stages, bit-reversed input table (0, 4, 2, 6, 1, 5, 3, 7).
+2. Circular Convolution via Concentric Circles & Matrix Method (Module 2): 8-10 Marks.
+3. Direct Form-I, Direct Form-II, Cascade, and Parallel Realization (Module 5): 8-10 Marks.
+4. IIR Filter Design using Bilinear Transformation (Module 5): 10 Marks.
+   * Step 1: Pre-warp frequencies Omega_p and Omega_s.
+   * Step 2: Calculate Butterworth order N and cutoff Omega_c.
+   * Step 3: Write H_a(s) using normalized Butterworth polynomials.
+   * Step 4: Substitute s = (2/T)*(1 - z^-1)/(1 + z^-1) to get H(z).
+5. FIR Filter Design using Hamming or Hanning Window (Module 4): 8-10 Marks.
+   * Find h_d(n), multiply by w(n) for 0 <= n <= N-1.
+
+[PRIORITY 2 - THEORY & PROPERTIES]:
+- State and prove Parseval's theorem, Circular Shift, and Circular Convolution properties of DFT (Module 2/3).
+- Explain Overlap-Add and Overlap-Save methods with neat diagrams (Module 3).
+- Compare FIR vs IIR filters (Table of 6 differences).
+- Explain Bilinear Transformation, Frequency Warping, and how Pre-warping corrects it.
+
+
+4. QUICK FORMULA CHEATSHEET
+--------------------------------------------------------------------------------
+- Twiddle Factor: W_N = e^{-j*2*pi/N}. Note: W_N^{N/2} = -1, W_N^0 = 1.
+- DFT Matrix (N=4):
+  [ 1   1   1   1 ]
+  [ 1  -j  -1   j ]
+  [ 1  -1   1  -1 ]
+  [ 1   j  -1  -j ]
+- Convolution Length: Linear = L + M - 1. Circular = max(L, M).
+- Pre-warping: Omega = (2/T) * tan(omega / 2).
+- Hamming Window: w(n) = 0.54 - 0.46 * cos(2*pi*n / (N-1)), for 0 <= n <= N-1.
+- Hanning Window: w(n) = 0.5 * [1 - cos(2*pi*n / (N-1))], for 0 <= n <= N-1.
+- Direct Form-II Advantage: Requires only max(M, N) delay elements (canonic).
+================================================================================

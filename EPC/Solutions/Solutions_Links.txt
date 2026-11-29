@@ -1,0 +1,12 @@
+# VTU 2022 Scheme - BEC303 Solutions & Derivations Guide
+
+=== Solved Circuits & Derivation Reference ===
+URL: https://vtusync.in/electronic-principles-and-circuits-bec303-module-wise-questions/
+Source: VTUSync / College Engineering Question Banks
+Content:
+  - Step-by-step Class B push-pull efficiency derivation
+  - Complete 3-Op-Amp instrumentation amplifier derivation
+  - RC Phase Shift oscillator frequency of oscillation and gain derivation
+  - MOSFET Common Source gain and input impedance derivations
+  - Schmitt trigger threshold calculations with worked numerical examples
+---

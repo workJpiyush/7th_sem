@@ -1,0 +1,12 @@
+# VTU 2022 Scheme - BEC613A Solutions & Worked Problems Guide
+
+=== Solved Compression Algorithms & Network Diagrams ===
+URL: https://vtusync.in/multimedia-communication-bec613a/
+Source: VTUSync / College Engineering Question Banks
+Content:
+  - Step-by-step Huffman coding solutions for various symbol probabilities
+  - Worked Arithmetic coding interval subdivision examples
+  - Worked LZW encoding and decoding dictionary tables
+  - Step-by-step JPEG quantization and zig-zag matrix numericals
+  - Clear diagrams of FDDI primary/secondary ring wrap reconfiguration
+---

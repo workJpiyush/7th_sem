@@ -1,0 +1,73 @@
+================================================================================
+VTU 2022 SCHEME - OFFICIAL SYLLABUS BREAKDOWN
+Subject Code: BEC613A
+Subject Name: Multimedia Communication
+Semester: 6th Semester B.E. (ECE) | Credits: 03 (Professional Elective: 3:0:0)
+CIE Marks: 50 | SEE Marks: 50 (Exam: 3 Hours, 100 Marks scaled to 50)
+================================================================================
+
+MODULE 1: Multimedia Communications
+--------------------------------------------------------------------------------
+- Introduction to Multimedia Communications: Definition, multimedia media types (text, graphics, images, audio, video).
+- Multimedia Information Representation: Analog vs digital signals, bit rate requirements for uncompressed media streams.
+- Multimedia Networks: Types of networks (telephone networks, data networks, broadcast networks, integrated broadband networks). Circuit-switched vs packet-switched networking.
+- Multimedia Applications: Interpersonal communications (videoconferencing, VoIP), interactive applications over the internet (distance learning, telemedicine), entertainment and consumer applications (video on demand, streaming audio/video).
+- Application & Networking Terminology: Quality of Service (QoS) parameters: Bandwidth, Latency/Delay, Jitter (delay variation), Packet loss rate. Media synchronization (lip sync, inter-media skew).
+
+MODULE 2: Information Representation
+--------------------------------------------------------------------------------
+- Digitization Principles: Sampling theorem (Nyquist rate f_s >= 2*f_max), Aliasing and anti-aliasing filters. Quantization: Uniform quantization, non-uniform quantization, Quantization noise, Signal-to-Quantization-Noise Ratio (SQNR = 6.02*n + 1.76 dB), Companding laws (A-law and mu-law).
+- Text Representation: Unformatted text, formatted text, HTML, hypertext, character sets (ASCII, Unicode / UTF-8).
+- Image Representation: Digital image basics, raster-scan representation, pixel color models: RGB (Red-Green-Blue), CMY/CMYK, YCbCr (Luminance and Chrominance) color space, color sub-sampling formats (4:4:4, 4:2:2, 4:2:0).
+- Audio Representation: Audio digitization, Pulse Code Modulation (PCM), CD-quality audio standards (44.1 kHz, 16-bit stereo), synthetic audio (MIDI standard).
+- Video Representation: Analog TV broadcast standards (NTSC, PAL, SECAM), digital video formats (CCIR 601, HDTV, 4K), progressive vs interlaced scanning, frame rates and aspect ratios.
+
+MODULE 3: Text and Image Compression
+--------------------------------------------------------------------------------
+- Compression Principles: Need for data compression, Lossless vs Lossy compression, Source entropy and Shannon's noiseless coding theorem.
+- Text Compression Techniques:
+  * Static Huffman Coding: Algorithm, binary prefix tree construction, average code length, coding efficiency.
+  * Adaptive Huffman Coding.
+  * Arithmetic Coding: Sub-interval partitioning [0, 1), encoding and decoding algorithms, comparison with Huffman coding.
+  * Dictionary-based Compression: Lempel-Ziv (LZ77, LZ78, and LZW) algorithms. Run-Length Encoding (RLE).
+- Image Compression:
+  * Transform coding fundamentals: Karhunen-Loeve Transform (KLT), Discrete Cosine Transform (DCT). Energy compaction property of 2D-DCT.
+  * The JPEG Standard: Baseline lossy compression sequential pipeline:
+    1. Color space conversion (RGB to YCbCr) and chroma subsampling.
+    2. 8x8 block partition and 2D Forward DCT.
+    3. Quantization matrix scaling and psycho-visual psychophysics.
+    4. Zig-zag reordering of AC coefficients and DPCM on DC coefficients.
+    5. Run-length encoding and Huffman coding.
+    6. Reconstruction pipeline and Inverse DCT (IDCT).
+
+MODULE 4: Audio and Video Compression
+--------------------------------------------------------------------------------
+- Audio Compression Techniques:
+  * Speech compression vs audio compression.
+  * Linear Predictive Coding (LPC): Vocal tract acoustic modeling, pitch period and voiced/unvoiced detection.
+  * Code Excited Linear Prediction (CELP).
+  * Perceptual Audio Coding: Psychoacoustics, threshold of hearing in quiet, frequency masking, temporal masking, critical frequency bands.
+  * MPEG Audio Compression: MPEG-1 Audio Layer 3 (MP3) architecture (filter bank, psychoacoustic model, bit allocation, MDCT, Huffman coding).
+- Video Compression Principles:
+  * Redundancy types: Spatial redundancy (within a frame), Temporal redundancy (between frames), Psychovisual redundancy.
+  * Frame Types: I-frames (Intra-coded, anchor/keyframe), P-frames (Predicted, forward temporal prediction), B-frames (Bi-directionally predicted, forward and backward).
+  * Motion Estimation & Compensation: Block matching algorithm, Search windows, Mean Absolute Difference (MAD), Motion vectors.
+  * Video Compression Standards: H.261 (videotelephony over ISDN), MPEG-1, MPEG-2 (DVD/digital television broadcast), Overview of MPEG-4 and H.264 / AVC.
+
+MODULE 5: Multimedia Information Networks
+--------------------------------------------------------------------------------
+- Introduction to Multimedia Information Networks: High bandwidth, real-time delivery constraints.
+- Local Area Networks (LANs):
+  * Ethernet (IEEE 802.3): CSMA/CD protocol, frame format, transmission speeds (Fast Ethernet 100 Mbps, Gigabit Ethernet, 10GbE), handling multimedia traffic.
+  * Token Ring (IEEE 802.5): Token passing access protocol, priority reservation mechanism for synchronous traffic.
+  * Bridges & Switches: Transparent bridging, learning bridges, spanning tree protocol (STP), store-and-forward vs cut-through switching.
+- High-Speed Multimedia Networks:
+  * Fiber Distributed Data Interface (FDDI): Dual counter-rotating fiber ring, timed token rotation protocol (TTRP), synchronous vs asynchronous bandwidth allocation for voice/video.
+  * Asynchronous Transfer Mode (ATM) & Broadband ISDN: Fixed 53-byte cells, ATM Adaptation Layer (AAL1 for constant bit-rate audio/video, AAL5 for data).
+  * Real-Time Internet Protocols: Real-Time Transport Protocol (RTP), RTP Control Protocol (RTCP), Session Initiation Protocol (SIP).
+
+TEXTBOOKS & REFERENCES:
+1. Fred Halsall, "Multimedia Communications: Applications, Networks, Protocols and Standards", Pearson Education.
+2. Ze-Nian Li, Mark S. Drew, "Fundamentals of Multimedia", Pearson / Prentice Hall.
+3. Ralf Steinmetz, Klara Nahrstedt, "Multimedia: Computing, Communications and Applications", Pearson Education.
+================================================================================

@@ -1,0 +1,77 @@
+================================================================================
+VTU 2022 SCHEME - OFFICIAL SYLLABUS BREAKDOWN
+Subject Code: BEC602
+Subject Name: VLSI Design and Testing
+Semester: 6th Semester B.E. (ECE) | Credits: 04 (PCC: 4:0:0)
+CIE Marks: 50 | SEE Marks: 50 (Exam: 3 Hours, 100 Marks scaled to 50)
+================================================================================
+
+MODULE 1: Introduction to CMOS Circuits
+--------------------------------------------------------------------------------
+- Introduction: Evolution of integrated circuits, Moore's Law, MOS transistor structure (drain, source, gate, substrate/body).
+- MOS Transistors & Switches: nMOS enhancement transistor, pMOS enhancement transistor, MOS transistor as a switch (conducting states, pass transistor limitations - threshold voltage drop).
+- CMOS Logic: CMOS inverter structure and operation, Static CMOS NAND and NOR gates, Compound logic gates (AOI, OAI gates), Transmission gate (TG / bilateral switch) circuit and truth table.
+- Alternate Circuit Representation: Demorgan's laws in CMOS schematic representation, bubble pushing techniques.
+- CMOS-nMOS Comparison: Power dissipation, circuit area, packing density, noise margin, manufacturing complexity.
+
+MODULE 2: MOS Transistor Theory
+--------------------------------------------------------------------------------
+- MOS Transistor Physics: Accumulation, depletion, and inversion regimes in MOS capacitor.
+- Threshold Voltage (V_t): Definition, flat-band voltage, components of threshold voltage, threshold voltage adjustment through ion implantation.
+- Body Effect (Substrate Bias Effect): Physical mechanism, body effect parameter gamma, threshold voltage variation equation: V_t = V_t0 + gamma * [sqrt(2*phi_F + V_SB) - sqrt(2*phi_F)].
+- MOS Device Design Equations & V-I Characteristics: Cutoff region, linear (triode) region, saturation region equations for drain current I_ds. Channel length modulation (lambda).
+- CMOS Inverter DC Characteristics: Static transfer curve (V_out vs V_in), 5 critical operating points (V_IL, V_IH, V_OL, V_OH, V_M / switching threshold).
+- Influence of Beta Ratio (beta_n / beta_p): Impact on switching threshold V_M and symmetric transfer characteristics.
+- Noise Margin: Definitions of NM_L = V_IL - V_OL and NM_H = V_OH - V_IH.
+- Alternate CMOS Inverters: Pseudo-nMOS inverter, saturated load inverter.
+- Transmission Gate DC Characteristics: Conduction characteristics, ON-resistance.
+- Latch-up in CMOS: Parasitic bipolar p-n-p-n SCR structure, triggering conditions, holding current, substrate tap and well tap layout design prevention rules.
+
+MODULE 3: CMOS Process Technology & Circuit Characterization
+--------------------------------------------------------------------------------
+- CMOS Process Technology: Silicon semiconductor technology overview, wafer preparation, oxidation, photolithography, ion implantation, metallization.
+- CMOS Technologies: n-well process, p-well process, Twin-tub process, Silicon-on-Insulator (SOI) process.
+- Layout Design Rules: Mead-Conway lambda-based design rules, micron design rules, layer colors and stick diagram conventions.
+- Circuit Characterization & Performance Estimation:
+  * Resistance Estimation: Sheet resistance R_sq, effective channel resistance, contact resistance.
+  * Capacitance Estimation: Gate capacitance, diffusion junction capacitance, sidewall capacitance, overlap capacitance.
+  * Switching Characteristics: Rise time (t_r), fall time (t_f), propagation delay (t_pHL, t_pLH, t_pd).
+  * CMOS Gate Transistor Sizing: Ratioed inverter sizing, inverter delay optimization, buffer insertion for driving large capacitive loads.
+  * Power Consumption: Static power (leakage current), dynamic switching power (P = C_L * V_DD^2 * f), short-circuit power.
+  * Charge Sharing: Principle of charge redistribution on internal nodes.
+  * Scaling of MOS Transistors: Constant field scaling vs constant voltage scaling, impact on delay, power, and packing density. Yield and defect density.
+
+MODULE 4: CMOS Circuit and Logic Design
+--------------------------------------------------------------------------------
+- CMOS Logic Structures:
+  * Static Complementary CMOS Logic: Pull-up network (pMOS) and pull-down network (nMOS).
+  * Pseudo-nMOS Logic: Single grounded-gate pMOS load with nMOS pull-down tree (reduced transistor count, static power dissipation).
+  * Dynamic CMOS Logic: Precharge phase (clock low) and evaluation phase (clock high), single transistor footed evaluation, charge leakage and charge sharing problems.
+  * Domino CMOS Logic: Dynamic gate followed by static inverter to prevent race conditions in cascaded stages.
+  * Clocked CMOS (C^2MOS) Logic: Clock-gated stages, race-free latch implementation.
+  * Cascade Voltage Switch Logic (CVSL): Differential logic style with cross-coupled pMOS loads.
+  * Pass-Transistor Logic (PTL) and Transmission Gate Logic.
+- Electrical & Physical Design of Logic Gates: Stick diagrams and layout of Inverter, NAND, NOR, and XOR gates using Euler path method.
+- Input-Output (I/O) Pads: ESD protection circuits, output driver design.
+
+MODULE 5: Sequential MOS Logic Circuits & Structured Testing
+--------------------------------------------------------------------------------
+- Sequential MOS Logic Circuits:
+  * Behavior of bistable elements: Inverter-based regenerative cross-coupled latch.
+  * SR Latch Circuit: NOR-based and NAND-based CMOS SR latches.
+  * Clocked Latches & Flip-Flops: Clocked SR latch, Clocked JK latch, Master-Slave D flip-flop, C^2MOS register.
+- Structured Design and Testing:
+  * Need for testing: Defect levels, manufacturing test vs verification.
+  * Fault Models: Logical fault models, single stuck-at-0 (SA0) and stuck-at-1 (SA1) faults, bridging faults, transistor open/short faults.
+  * Fault Detection & Test Generation: Controllability and Observability metrics, fault collapsing (equivalence and dominance).
+  * Design for Testability (DFT):
+    - Ad-hoc test techniques.
+    - Scan Path Design (Full scan, partial scan, scan flip-flop architecture).
+    - Built-In Self-Test (BIST): Pseudo-Random Pattern Generator (LFSR), Signature Analyzer (MISR), BIST controller.
+    - Boundary Scan Architecture (IEEE 1149.1 standard): TAP controller, Test Access Port (TDI, TDO, TCK, TMS), Instruction register, Boundary scan cell.
+
+TEXTBOOKS & REFERENCES:
+1. Neil H. E. Weste, David Harris, "CMOS VLSI Design: A Circuits and Systems Perspective", 4th Edition, Pearson Education.
+2. Neil H. E. Weste and Kamran Eshraghian, "Principles of CMOS VLSI Design: A Systems Perspective", 2nd Edition, Addison-Wesley.
+3. Sung-Mo Kang and Yusuf Leblebici, "CMOS Digital Integrated Circuits Analysis and Design", 3rd/4th Edition, McGraw-Hill.
+================================================================================

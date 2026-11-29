@@ -1,0 +1,105 @@
+================================================================================
+VTU 2022 SCHEME - HIGH-YIELD SUBJECT OVERVIEW & PASSING GUIDE
+Subject Code: BEC602
+Subject Name: VLSI Design and Testing
+Semester: 6th Semester B.E. (ECE) | Credits: 04 (PCC: 4:0:0)
+CIE Marks: 50 | SEE Marks: 50 (Theory Exam: 100 Marks scaled to 50)
+================================================================================
+
+1. EXECUTIVE SUMMARY & SUBJECT OVERVIEW
+--------------------------------------------------------------------------------
+VLSI Design and Testing (BEC602) covers the complete lifecycle of custom digital
+silicon microchips:
+- Transistor Level (Modules 1 & 2): Understanding the physics of nMOS/pMOS transistors,
+  threshold voltage V_t, body effect, CMOS inverter VTC, noise margins, and latch-up.
+- Physical Implementation (Module 3): Fabricating the silicon (N-well process steps),
+  lambda layout rules, calculating RC propagation delay, and transistor sizing.
+- Circuit Architectures (Module 4): Comparing logic styles (Static CMOS, Pseudo-nMOS,
+  Dynamic CMOS, Domino logic, Pass Transistor Logic) and drawing Stick Diagrams using Euler paths.
+- Sequential Systems & Silicon Testing (Module 5): Designing latches/flip-flops and
+  verifying manufactured chips using Stuck-at Fault modeling, Scan chains, and BIST (Built-In Self-Test).
+
+In VTU exams, VLSI is famous for having consistent, predictable questions. If you
+master the stick diagrams, n-well fabrication sequence, and CMOS inverter VTC derivation,
+clearing this paper with 70%+ is very achievable!
+
+
+2. KEY TOPICS & CONCEPTS PER MODULE
+--------------------------------------------------------------------------------
+MODULE 1: CMOS Logic & Switches
+- CMOS Inverter: Complementary pull-up (pMOS) and pull-down (nMOS) networks.
+- NAND & NOR Logic: In NAND, nMOS are in series and pMOS in parallel. In NOR, nMOS
+  are in parallel and pMOS in series.
+- Transmission Gate (TG): Connects nMOS and pMOS in parallel with complementary control
+  signals (C and C_bar). Eliminates threshold drop: passes strong 0 and strong 1.
+
+MODULE 2: MOS Transistor Theory & Inverter VTC
+- Drain current I_ds:
+  * Cutoff: V_GS < V_t => I_ds = 0.
+  * Linear: V_GS > V_t and V_DS < V_GS - V_t => I_ds = beta * [(V_GS - V_t)*V_DS - 0.5*V_DS^2].
+  * Saturation: V_GS > V_t and V_DS >= V_GS - V_t => I_ds = 0.5 * beta * (V_GS - V_t)^2.
+- CMOS Inverter Transfer Characteristics (VTC):
+  * 5 operating regions: Region A (nMOS cutoff, pMOS linear), Region B, Region C (both saturated),
+    Region D, Region E (nMOS linear, pMOS cutoff).
+  * Switching threshold V_M = V_DD / 2 when beta_n = beta_p (requires W_p/W_n ~ 2 to 3
+    because electron mobility mu_n is 2.5x hole mobility mu_p).
+- Latch-up Prevention: Guard rings, substrate taps, keeping spacing between wells large.
+
+MODULE 3: CMOS Fabrication & RC Delay
+- N-Well Fabrication Steps: (1) P-substrate, (2) Oxidation, (3) N-well photolithography and
+  diffusion, (4) P-well formation, (5) Polysilicon gate deposition, (6) Source/drain ion implantation,
+  (7) Contact cuts, (8) Metallization.
+- Sheet resistance R_sq: Resistance R = R_sq * (L / W).
+- Inverter Delay: Propagation delay t_pd = (t_pHL + t_pLH) / 2.
+- Dynamic Power dissipation: P_dyn = C_L * V_DD^2 * f.
+
+MODULE 4: CMOS Logic Topologies & Stick Diagrams
+- Pseudo-nMOS: Replaces pull-up tree with single pMOS whose gate is grounded. Saves area
+  but draws static DC current when output is low.
+- Dynamic CMOS: Precharge phase (CLK=0, output charged to V_DD via pMOS), Evaluation
+  phase (CLK=1, output selectively discharged via nMOS logic tree).
+- Domino Logic: Appends a static CMOS inverter at the dynamic output to ensure only
+  0-to-1 transitions occur during evaluation, preventing false cascading discharge.
+- Euler Path & Stick Diagrams: Draw color-coded stick diagrams (Metal=Blue, Poly=Red,
+  Diffusion=Green/Yellow) to share diffusion contacts and minimize chip area.
+
+MODULE 5: Latches, Flip-Flops & Testing
+- Stuck-at Fault Model: A faulty signal line is permanently tied to logic 0 (SA0) or logic 1 (SA1).
+- Test generation: Apply inputs to sensitize the fault and propagate the error to an observable output.
+- Scan Chain (Full Scan): Replaces standard D flip-flops with scan flip-flops (MUX + DFF).
+  Converts sequential test problems into simple combinational test problems.
+- Built-In Self-Test (BIST): On-chip hardware including LFSR (test vector generator) and
+  MISR (signature compression analyzer) to test chips without expensive external ATE testers.
+
+
+3. EXAM BLUEPRINT & HIGH-YIELD PASSING STRATEGY
+--------------------------------------------------------------------------------
+[PRIORITY 1 - GUARANTEED QUESTIONS (40-50 MARKS)]:
+1. N-Well CMOS Fabrication Process with neat cross-sectional diagrams (Module 3): 10 Marks!
+   * Practice drawing the 8 fabrication steps and label oxide, polysilicon, n+, p+.
+2. CMOS Inverter DC Characteristics & VTC Derivation (Module 2): 10 Marks!
+   * Sketch the curve, mark V_IL, V_IH, V_OL, V_OH, V_M, and explain 5 operating regions.
+3. Stick Diagrams and Layout using Euler Path (Module 4): 8-10 Marks!
+   * Draw stick diagram for Y = (A.B + C)' or Y = (A+B.C)'.
+4. Comparison of Logic Styles (Module 4): 8-10 Marks!
+   * Static CMOS vs Pseudo-nMOS vs Dynamic CMOS vs Domino CMOS (transistor count, speed, power).
+5. Built-In Self-Test (BIST) Architecture and Scan Path (Module 5): 8-10 Marks!
+   * Draw BIST block diagram (LFSR, CUT, MISR, BIST Controller).
+
+[PRIORITY 2 - HIGH-YIELD SHORT NOTES]:
+- CMOS Latch-up: Origin of parasitic p-n-p-n SCR and 4 layout prevention rules (Module 2).
+- Transmission Gate: Circuit diagram, operation, resistance characteristic, and why it passes strong 0 & 1 (Module 1).
+- Body Effect derivation and formula (Module 2).
+- Resistance estimation (Sheet resistance R_sq) and RC delay (Module 3).
+
+
+4. QUICK FORMULA CHEATSHEET
+--------------------------------------------------------------------------------
+- Body Effect: V_t = V_t0 + gamma * [sqrt(2*phi_F + V_SB) - sqrt(2*phi_F)].
+- Drain Current (Saturation): I_ds = 0.5 * mu * C_ox * (W/L) * (V_GS - V_t)^2.
+- Symmetric Inverter: beta_n = beta_p => (W/L)_p = (mu_n / mu_p) * (W/L)_n ~ 2.5 * (W/L)_n.
+- Noise Margins: NM_L = V_IL - V_OL, NM_H = V_OH - V_IH.
+- Resistance: R = R_sq * (Length / Width) ohms.
+- Dynamic Power: P = alpha * C_L * V_DD^2 * f.
+- LFSR Characteristic Polynomial: Generates pseudo-random sequences of length 2^n - 1.
+================================================================================

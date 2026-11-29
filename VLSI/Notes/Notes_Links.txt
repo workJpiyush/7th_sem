@@ -1,0 +1,34 @@
+# VTU 2022 Scheme - BEC602 VLSI Design and Testing Notes Links
+# Downloaded local PDFs:
+#   1. BEC602_Module1_Notes_Set1.pdf & Set2.pdf (Introduction to CMOS Logic & Switches)
+#   2. BEC602_Module2_Notes_Set1.pdf & Set2.pdf (MOS Transistor Theory & Inverter VTC)
+#   3. BEC602_Module3_Notes_Set1.pdf, Set2.pdf, Set3.pdf (CMOS Fabrication & RC Delay)
+#   4. BEC602_Module4_Notes_Set1.pdf, Set2.pdf, Set3.pdf (CMOS Logic Styles & Stick Diagrams)
+#   5. BEC602_Module5_Notes_Set1.pdf, Set2.pdf, Set3.pdf, Set4.pdf (Sequential Logic & Testing)
+
+=== VTUAdda / SJBIT BEC602 VLSI Design and Testing Complete Notes ===
+URL: https://vtuadda.com/subject/BEC602
+Source: VTUAdda
+Type: Comprehensive Module-wise Lecture Notes & Presentation Slides
+Drive IDs:
+  - Module 1 Notes: https://drive.google.com/uc?export=download&id=16FUH6_-5tQP_0yuQQQSWAO3cItkowJDs
+  - Module 1 PPT: https://drive.google.com/uc?export=download&id=1UjC2JUzOqWMmWFJtkjuZN4HPB0PcYApQ
+  - Module 2 Notes: https://drive.google.com/uc?export=download&id=1V_-f09FNOmkz_j2PCcmjVHL1C-Uvg6L_
+  - Module 2 PPT: https://drive.google.com/uc?export=download&id=1aJzGin2pn4wHcTEVZLkXyOCOt3RphphB
+  - Module 3 Notes Set 1: https://drive.google.com/uc?export=download&id=1kYcXd5m8_TbCJak1uKqHC1WtEDuryGOQ
+  - Module 3 Notes Set 2: https://drive.google.com/uc?export=download&id=1vcPSFPe1Hu7MuXP2T4a4b8bJ221R3SEC
+  - Module 3 Notes Set 3: https://drive.google.com/uc?export=download&id=18M2Xp-jiTxz0wirID4qD1SuXgDc3tA1V
+  - Module 4 Notes Set 1: https://drive.google.com/uc?export=download&id=12hd3vD7af4Bg98vvB3k-YWpFReBR3y4a
+  - Module 4 Notes Set 2: https://drive.google.com/uc?export=download&id=1CYuV4rtGSS1DWFbl9T8XHnGC1s5u_JAN
+  - Module 4 Notes Set 3: https://drive.google.com/uc?export=download&id=14fAAhgkf1BxJmneA5yL38uQP3-1N25_F
+  - Module 5 Notes Set 1: https://drive.google.com/uc?export=download&id=1wOJ0KUy9e9qPFjTUI-4Sen-o9yqEzgEe
+  - Module 5 Notes Set 2: https://drive.google.com/uc?export=download&id=1tnJ9NkEfaK6AR61t6YWSLuGbaR2VOYOX
+  - Module 5 Notes Set 3: https://drive.google.com/uc?export=download&id=15asC15WbNZSkL64IU-BA_iB3o8VzoHfh
+  - Module 5 Notes Set 4: https://drive.google.com/uc?export=download&id=1GBLIQ_pV4oS9zoBQzMQEQyBmKgB4nW5q
+---
+
+=== VTUSync BEC602 VLSI Portal ===
+URL: https://vtusync.in/vlsi-design-and-testing-bec602/
+Source: VTUSync
+Type: Notes, Question Bank, and Verilog/Cadence Lab Manuals
+---

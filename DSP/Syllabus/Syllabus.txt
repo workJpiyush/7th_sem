@@ -1,0 +1,61 @@
+================================================================================
+VTU 2022 SCHEME - OFFICIAL SYLLABUS BREAKDOWN
+Subject Code: BEC502
+Subject Name: Digital Signal Processing
+Semester: 5th Semester B.E. (ECE) | Credits: 04 (IPCC: 3:0:2:0)
+CIE Marks: 50 | SEE Marks: 50 (Exam: 3 Hours, 100 Marks scaled to 50)
+================================================================================
+
+MODULE 1: Introduction, Discrete-Time Signals and Systems
+--------------------------------------------------------------------------------
+- Signals, Systems, and Signal Processing: Basic concepts, benefits of digital over analog processing.
+- Classification of Signals: Continuous-time vs discrete-time, deterministic vs random, periodic vs aperiodic, energy vs power signals.
+- Frequency Concepts: The concept of frequency in continuous-time and discrete-time sinusoidal signals, physical significance of digital frequency omega.
+- Discrete-Time Signals & Systems: Elementary signals (unit impulse, step, ramp, exponential), operations on discrete-time signals (time shifting, folding, scaling).
+- LTI Systems: Analysis of discrete-time Linear Time-Invariant (LTI) systems, convolution sum, properties of convolution (commutative, associative, distributive), impulse response, causality conditions, stability criteria (BIBO).
+
+MODULE 2: Z-Transforms & The Discrete Fourier Transform (DFT)
+--------------------------------------------------------------------------------
+- Z-Transforms: Definition, Region of Convergence (ROC) and its properties, z-transform properties (linearity, time shift, scaling, conjugation, time reversal, differentiation, convolution), system function H(z) of an LTI system, causality and stability from pole-zero locations.
+- DFT Fundamentals: Frequency domain sampling and reconstruction of discrete-time signals.
+- DFT Formulation: Definition of DFT and IDFT, twiddle factor W_N, DFT as a linear transformation (matrix form).
+- DFT Properties: Periodicity, linearity, circular symmetries for real-valued sequences, multiplication of two DFTs, Circular Convolution (graphical, matrix, and concentric circle methods), circular correlation.
+
+MODULE 3: Advanced DFT Properties & FFT Algorithms
+--------------------------------------------------------------------------------
+- DFT Properties (Continuation): Time reversal, circular time shift, circular frequency shift, complex conjugate property, multiplication of two sequences, Parseval's theorem.
+- Linear Filtering Methods based on DFT: Linear convolution using DFT (zero-padding), handling long sequences: Overlap-Add method and Overlap-Save method.
+- Efficient Computation of DFT: Limitations of direct computation (N^2 complex multiplications), principle of divide-and-conquer.
+- Radix-2 FFT Algorithms:
+  * Decimation-In-Time (DIT-FFT) algorithm: 2-point, 4-point, and 8-point butterfly computation, bit reversal addressing.
+  * Decimation-In-Frequency (DIF-FFT) algorithm: butterfly structure and comparison with DIT.
+  * Inverse DFT computation using FFT algorithms.
+
+MODULE 4: Design of FIR Filters & Realization Structures
+--------------------------------------------------------------------------------
+- FIR Filter Basics: Advantages and disadvantages of FIR filters, linear phase condition, symmetry and antisymmetry conditions for FIR impulse response (Type 1 to Type 4).
+- FIR Filter Design using Windows: Ideal low-pass and high-pass filter frequency responses, Gibbs phenomenon, windowing technique:
+  * Rectangular Window
+  * Bartlett (Triangular) Window
+  * Hanning Window
+  * Hamming Window
+  * Blackman Window
+- Realization Structures for FIR Systems: Direct Form realization, Cascade Form realization, Linear Phase FIR structures.
+
+MODULE 5: Design of IIR Filters & Realization Structures
+--------------------------------------------------------------------------------
+- IIR Filter Basics: Analog prototype filter characteristics: Butterworth filter (maximally flat magnitude response, order determination, pole locations), Chebyshev Type I filter (equiripple passband).
+- Conversion Techniques from Analog to Digital IIR Filters:
+  * Impulse Invariance Method: Mapping from s-plane to z-plane, aliasing effect and limitations.
+  * Bilinear Transformation (BLT) Method: Mapping s = (2/T)*(1 - z^-1)/(1 + z^-1), frequency warping effect and pre-warping formula: Omega = (2/T)*tan(omega/2).
+- Realization Structures for IIR Systems:
+  * Direct Form-I structure
+  * Direct Form-II (Canonic) structure
+  * Cascade Form structure
+  * Parallel Form structure
+
+TEXTBOOKS & REFERENCES:
+1. John G. Proakis, Dimitris G. Manolakis, "Digital Signal Processing: Principles, Algorithms, and Applications", 4th Edition, Pearson Education.
+2. Li Tan, Jean Jiang, "Digital Signal Processing - Fundamentals and Applications", Academic Press.
+3. Vinay K. Ingle, John G. Proakis, "Digital Signal Processing Using MATLAB, A Problem Solving Companion", Cengage Learning.
+================================================================================

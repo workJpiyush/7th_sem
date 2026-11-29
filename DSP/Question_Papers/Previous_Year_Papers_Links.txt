@@ -1,0 +1,27 @@
+# VTU 2022 Scheme - BEC502 Question Papers and Model Papers Index
+
+=== VTU Official Model Question Paper - BEC502 (2022 Scheme) ===
+URL: https://vtu.ac.in/en/model-question-paper-b-e-b-tech-2022-scheme/
+Source: VTU Examination Section
+Format: 5 Modules with internal choice (100 Marks, 3 Hours)
+Key Covered Questions:
+  - Energy & power of unit step sequence
+  - LTI convolution response y(n)
+  - Z-transform of alpha^n*u(n) with ROC
+  - Circular convolution of {2,1,2,1} and {1,2,3,4}
+  - 8-point Radix-2 DIT-FFT butterfly diagram
+  - IIR Butterworth filter design via Bilinear Transformation
+  - FIR Low-pass filter design using Hamming window
+  - Direct Form-I and Direct Form-II realization diagrams
+---
+
+=== University Previous Year Papers (PYQs) Archive ===
+URL: https://vtuadda.com/subject/BEC502/pyqs
+Source: VTUAdda / VTUSync
+Includes:
+  - VTU 2022 Scheme Regular Examination (Dec 2024 / Jan 2025)
+  - VTU 2022 Scheme Summer Makeup Examination (June / July 2025)
+  - VTU 2022 Scheme Regular Examination (Dec 2025 / Jan 2026)
+  - VTU 2022 Scheme Makeup Examination (Summer 2026)
+  - Relevant 21EC52 / 18EC52 Past Question Banks
+---

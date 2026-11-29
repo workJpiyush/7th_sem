@@ -1,0 +1,69 @@
+================================================================================
+VTU 2022 SCHEME - OFFICIAL SYLLABUS BREAKDOWN
+Subject Code: BEC303
+Subject Name: Electronic Principles and Circuits
+Semester: 3rd Semester B.E. (ECE) | Credits: 04 (IPCC: 3:0:2:0)
+CIE Marks: 50 | SEE Marks: 50 (Exam: 3 Hours, 100 Marks scaled to 50)
+================================================================================
+
+MODULE 1: Transistor Biasing and BJT AC Analysis
+--------------------------------------------------------------------------------
+- Transistor Biasing: Need for biasing, DC load line, operating point (Q-point), thermal runaway and stability factors. Voltage Divider Bias (VDB): circuit diagram, exact and approximate DC analysis, VDB load line and Q-point stability, Two-supply Emitter Bias, Emitter feedback bias, Collector feedback bias.
+- BJT AC Analysis: Small-signal operation, AC beta, dynamic AC resistance of the emitter diode (r'_e = 25mV / I_E). Two-transistor models, r'_e transistor model vs h-parameter model (h_ie, h_fe, h_re, h_oe).
+- BJT Small Signal Amplifiers: Common Emitter (CE) amplifier with and without bypass capacitor (voltage gain, input impedance, output impedance, loading effect). Common Collector (CC / Emitter Follower) amplifier: high input impedance, low output impedance, unity voltage gain.
+
+MODULE 2: MOSFET Amplifiers
+--------------------------------------------------------------------------------
+- MOSFET Basics: Enhancement and depletion MOSFETs, drain characteristics, transfer characteristics, threshold voltage (V_th).
+- Biasing of MOSFETs: Fixing gate voltage (voltage divider bias), fixing gate-to-source voltage (V_GS), drain-feedback biasing.
+- Small-Signal Operation and Modeling: Transconductance (g_m = 2*I_D / (V_GS - V_th) = sqrt(2*k_n*I_D)), output resistance (r_o = V_A / I_D).
+- MOSFET Amplifier Topologies:
+  * Common-Source (CS) amplifier with and without source degeneration resistor (voltage gain, input/output resistance).
+  * Common-Gate (CG) amplifier (low input resistance, high voltage gain, wide bandwidth).
+  * Common-Drain (CD / Source Follower) amplifier (high input impedance, low output impedance, voltage gain ~ 1).
+- High Frequency Response: Internal parasitic capacitances (C_gs, C_gd, C_db), Miller effect and Miller capacitance calculation.
+
+MODULE 3: Linear Operational Amplifier (Op-Amp) Circuits
+--------------------------------------------------------------------------------
+- Operational Amplifier Fundamentals: Ideal vs practical Op-Amp characteristics (infinite open-loop gain, infinite input impedance, zero output impedance, infinite CMRR, zero slew rate limitation). Virtual ground concept.
+- Linear Inverting & Non-Inverting Configurations: Voltage gain, input and output impedance, Voltage follower (buffer).
+- Op-Amp Linear Circuits:
+  * Summing Amplifier (Adder) inverting and non-inverting
+  * Difference Amplifier (Subtractor) and Common Mode Rejection Ratio
+  * Instrumentation Amplifier (3-op-amp topology): High CMRR, adjustable gain via single resistor R_G, applications in biomedical and sensor bridges.
+  * Op-Amp Integrator: Circuit, frequency response, practical integrator with feedback resistor.
+  * Op-Amp Differentiator: Circuit, frequency response, high-frequency noise limitation and practical differentiator design.
+- Active Filters: First-order and second-order low-pass (LPF) and high-pass (HPF) Butterworth active filters, frequency response and cutoff frequency design formulas.
+
+MODULE 4: Feedback Amplifiers and Oscillators
+--------------------------------------------------------------------------------
+- Feedback Amplifiers: General feedback concept, transfer gain, loop gain. Advantages of negative feedback (stabilization of gain, reduction in non-linear distortion, reduction of noise, extension of bandwidth).
+- Feedback Topologies:
+  * Voltage-Series feedback (Series-Shunt): Increases R_in, decreases R_out.
+  * Voltage-Shunt feedback (Shunt-Shunt): Decreases R_in, decreases R_out.
+  * Current-Series feedback (Series-Series): Increases R_in, increases R_out.
+  * Current-Shunt feedback (Shunt-Series): Decreases R_in, increases R_out.
+- Oscillators: Principle of sinusoidal oscillation, Barkhausen criteria (|A*beta| = 1 and phase angle = 0 or 360 degrees).
+- Sinusoidal Oscillator Circuits:
+  * RC Phase Shift Oscillator: Circuit using BJT/Op-amp, frequency formula f_o = 1 / (2*pi*R*C*sqrt(6)), attenuation factor beta = 1/29.
+  * Wien Bridge Oscillator: Lead-lag network, frequency formula f_o = 1 / (2*pi*R*C), required gain A_v >= 3.
+  * LC Oscillators: Hartley oscillator (tapped inductor), Colpitts oscillator (tapped capacitor), resonant frequency calculations.
+  * Crystal Oscillator: Piezoelectric effect, equivalent circuit of quartz crystal, series and parallel resonance, high frequency stability.
+
+MODULE 5: Power Amplifiers and Multivibrators
+--------------------------------------------------------------------------------
+- Power Amplifiers: Classification based on conduction angle: Class A (360 deg), Class B (180 deg), Class AB (180-360 deg), Class C (< 180 deg).
+- Series-Fed and Transformer-Coupled Class A Amplifiers: Maximum theoretical efficiency (25% for series-fed, 50% for transformer-coupled).
+- Class B Push-Pull Amplifier: Circuit operation, maximum theoretical efficiency (pi/4 = 78.5%), cross-over distortion and harmonic distortion.
+- Class AB Amplifier: Diode compensation to eliminate cross-over distortion.
+- Multivibrators:
+  * Astable Multivibrator (Free-running): Op-amp/555 based, period and frequency derivation (T = 2*R*C*ln(1 + 2*R1/R2)).
+  * Monostable Multivibrator (One-shot): Triggered pulse generation, pulse width derivation (T = 1.1*R*C).
+  * Bistable Multivibrator (Flip-flop).
+  * Schmitt Trigger: Inverting and non-inverting Schmitt trigger circuits, Upper Threshold Point (UTP), Lower Threshold Point (LTP), and Hysteresis voltage (V_H = UTP - LTP).
+
+TEXTBOOKS & REFERENCES:
+1. Robert L. Boylestad and Louis Nashelsky, "Electronic Devices and Circuit Theory", 11th Edition, Pearson.
+2. Adel S. Sedra, Kenneth C. Smith, "Microelectronic Circuits: Theory and Applications", 7th/8th Edition, Oxford University Press.
+3. Ramakant A. Gayakwad, "Op-Amps and Linear Integrated Circuits", 4th Edition, Pearson.
+================================================================================

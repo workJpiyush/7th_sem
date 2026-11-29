@@ -1,0 +1,27 @@
+# VTU 2022 Scheme - BEC602 Question Papers and Model Papers Index
+
+=== VTU Official Model Question Paper - BEC602 ===
+URL: https://vtu.ac.in/en/model-question-paper-b-e-b-tech-2022-scheme/
+Source: VTU Examination Section
+Format: 5 Modules with internal choice (100 Marks scaled to 50, 3 Hours)
+Key Covered Questions:
+  - CMOS transmission gate operation and comparison with single MOS pass switch
+  - MOS transistor threshold voltage components and body effect derivation
+  - CMOS inverter DC voltage transfer characteristics (VTC) derivation and noise margin
+  - N-well CMOS fabrication process steps with neat cross-sectional sketches
+  - Sheet resistance R_sq and delay calculation of cascaded inverters
+  - Stick diagram and physical layout for compound logic gate using Euler path
+  - Pseudo-nMOS vs Dynamic CMOS vs Domino CMOS comparison
+  - Stuck-at fault testing, Scan path architecture, and Built-In Self-Test (BIST)
+---
+
+=== University Previous Year Papers (PYQs) Archive ===
+URL: https://vtuadda.com/subject/BEC602/pyqs
+Source: VTUAdda / VTUSync
+Includes:
+  - VTU 2022 Scheme Regular Examination (June / July 2025)
+  - VTU 2022 Scheme Summer Makeup Examination (Summer 2025)
+  - VTU 2022 Scheme Regular Examination (June / July 2026)
+  - VTU 2022 Scheme Summer Makeup Examination (Summer 2026)
+  - 14 Sets of Question Papers archived locally
+---

@@ -1,0 +1,25 @@
+# VTU 2022 Scheme - BEC613A Multimedia Communication Notes Links
+# Downloaded local PDFs:
+#   1. BEC613A_Module1_Notes.pdf (Introduction to Multimedia Communications)
+#   2. BEC613A_Module2_Notes.pdf (Information Representation & Digitization)
+#   3. BEC613A_Module3_Notes.pdf (Text & Image Compression - Huffman, JPEG)
+#   4. BEC613A_Module4_Notes.pdf (Audio & Video Compression - MP3, MPEG, H.264)
+#   5. BEC613A_Module5_Notes.pdf (Multimedia Information Networks & FDDI)
+
+=== VTUAdda / Fred Halsall BEC613A Complete Module Notes ===
+URL: https://vtuadda.com/subject/BEC613A
+Source: VTUAdda
+Type: Comprehensive Module-wise Lecture Notes & Textbook Reference
+Drive IDs:
+  - Module 1 Notes: https://drive.google.com/uc?export=download&id=1L8vCSTMJUlTiJhGaT1F80jaLI5Jrv0xF
+  - Module 2 Notes: https://drive.google.com/uc?export=download&id=1Uke2MApDtTR2cO6Pq8n61kff1WjuI72t
+  - Module 3 Notes: https://drive.google.com/uc?export=download&id=10vzCj1Qqgu_Az-lDULa2JPRNLp-Gf1WH
+  - Module 4 Notes: https://drive.google.com/uc?export=download&id=1nk0v-AUvGPvPUia3beDj8Y_sk__DmzMy
+  - Module 5 Notes: https://drive.google.com/uc?export=download&id=1owc3CV16bQ_8jfZQlGqbZUAWmEQ4XPcv
+---
+
+=== VTUSync BEC613A Portal ===
+URL: https://vtusync.in/multimedia-communication-bec613a/
+Source: VTUSync
+Type: Notes, Question Bank, and Presentation Slides
+---

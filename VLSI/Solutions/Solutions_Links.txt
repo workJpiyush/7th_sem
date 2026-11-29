@@ -1,0 +1,11 @@
+# VTU 2022 Scheme - BEC602 Solutions & Diagram Reference
+
+=== Solved VLSI Derivations & Stick Diagram Solutions ===
+URL: https://vtucore.in/bec602-notes/
+Source: VTUCore / VTU Engineering Forum
+Content:
+  - Worked solutions for stick diagrams using Euler path method
+  - Complete step-by-step N-well fabrication process diagram notes
+  - Mathematical derivation of CMOS inverter switching threshold V_M
+  - LFSR polynomial pattern generation and MISR signature calculation examples
+---
