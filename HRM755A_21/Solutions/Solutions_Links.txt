@@ -1,0 +1,76 @@
+# Solutions and Question Banks Links for Human Resource Management (BOES755A / HRM755A)
+# Note: Full solved answers for Model Question Paper Set 1, Set 2, and a comprehensive
+# Module 1-5 Important Questions & Answers Bank have been created locally in Solutions/.
+
+=== Local Complete Solutions: Model Question Paper Set 1 Solutions ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Solutions/Model_Question_Paper_Set1_Solutions.txt
+Source: Local Curated Solutions (aligned to K. Aswathappa & Gary Dessler)
+Type: Model Question Paper Solutions
+Module Coverage: Modules 1 to 5 (All 10 Full Questions Solved)
+Notes: Includes definitions, ASCII flowcharts, comparison tables, and structured VTU 6/7/10-mark answers.
+---
+
+=== Local Complete Solutions: Model Question Paper Set 2 Solutions ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Solutions/Model_Question_Paper_Set2_Solutions.txt
+Source: Local Curated Solutions (aligned to K. Aswathappa & Gary Dessler)
+Type: Model Question Paper Solutions
+Module Coverage: Modules 1 to 5 (All 10 Full Questions Solved + Wage Calculations)
+Notes: Covers Job Design, Markov/Ratio Forecasting, Psychometric Tests, ADDIE, BARS, Halsey/Rowan numericals, IDA 1947, HR Audit, and Emerging Trends.
+---
+
+=== Local Module-Wise Important Questions & Answers Bank ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Solutions/Important_Questions_and_Answers_Bank.txt
+Source: Local Curated Study Resource
+Type: Solved Question Bank
+Module Coverage: Modules 1 to 5 (High-Probability VTU Questions + Comparison Tables)
+Notes: Quick-revision Q&A covering repeated VTU exam topics across 2022/2020/2018 schemes and B.E. Open Electives.
+---
+
+=== HRM Question Bank & Answer Key ===
+URL: https://www.scribd.com/document/727920871/HRM-Question-Bank-Answer-Key
+Source: Scribd (scribd.com)
+Type: Solved Question Bank / Answer Key
+Module Coverage: Modules 1 to 5
+Notes: Foundational HRM focus areas, organizational goals, forecasting, and solved MCQs/short answers.
+---
+
+=== HRM Model Exam Questions and Answers ===
+URL: https://www.scribd.com/document/733526706/HRM-Model-Exam-Questions-and-Answers
+Source: Scribd (scribd.com)
+Type: Model Exam Solutions
+Module Coverage: Recruitment, Selection, Training, Compensation, Management Functions
+Notes: Practice exam questions with answer explanations.
+---
+
+=== Human Resource Management Questions and Answers Overview ===
+URL: https://www.scribd.com/document/541094344/Human-Resource-Management-Questions-and-Answers
+Source: Scribd (scribd.com)
+Type: Solved Q&A Notes
+Module Coverage: Job Design, HRP, Performance Appraisals, Compensation
+Notes: Useful descriptive Q&A reference for exam preparation.
+---
+
+=== HRM Question Bank (Unit-by-Unit) ===
+URL: https://www.slideshare.net/slideshow/hrm-question-bank-docx-human-resource-management/275221087
+Source: SlideShare (slideshare.net)
+Type: Question Bank
+Module Coverage: Modules 1 to 5 (Evolution, HRP, Training & Development, Performance Evaluation)
+Notes: Structured unit-wise question bank slides.
+---
+
+=== Vturesource Solved Question Papers Index ===
+URL: https://www.vturesource.com/vtu-solved-question-papers/
+Source: Vturesource (vturesource.com)
+Type: Solved Papers Portal
+Module Coverage: General VTU Subjects
+Notes: Portal for VTU solved question papers across schemes.
+---
+
+=== NPTEL Human Resource Management - IIT Kharagpur (Assignments & Solutions Reference) ===
+URL: https://nptel.ac.in/courses/110105069
+URL: https://nptel.ac.in/courses/122105020
+Source: NPTEL / SWAYAM (Cited in Official VTU 2022 Scheme Syllabi BAU755C & BIP613D)
+Type: Video Lectures, Transcripts & Assignment Solutions
+Module Coverage: Modules 1 to 5
+Notes: Official VTU-recommended e-resources covering HRM fundamentals, HRP, training, appraisal, and IR.
+---

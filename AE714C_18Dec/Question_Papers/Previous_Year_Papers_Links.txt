@@ -1,0 +1,52 @@
+# BEC714C - Automotive Electronics (VTU 2022 Scheme)
+# Previous Year Question Papers (2022 Scheme & Aligned Earlier VTU Schemes)
+
+Note on BEC714C Official Previous Year Papers:
+BEC714C is a 7th-semester 2022-scheme Professional Elective (introduced in the 2025-26 academic cycle). As very few standalone BEC714C university SEE papers have been archived publicly yet, 2018-scheme (18EC742) and 2015-scheme (15EC561 / 15ME751) papers from the same William B. Ribbens / Robert Bosch syllabus are the single best source of exact repeated university questions.
+
+=== VTU 18EC742 Question Paper: Dec 2023 / Jan 2024 (7th Sem ECE/TE, 2018 Scheme) ===
+URL: https://www.vturesource.com/vtu/4194122053/Automotive-Electronics/18EC742/Jan-2024
+TE Mirror URL: https://www.vturesource.com/vtu/1964737228/Automotive-Electronics/18EC742/Jan-2024
+Local File: 18EC742_VTU_PYQ_Jan_2024.pdf (2 pages, 100 Marks, downloaded & verified)
+Source: VTUResource (vturesource.com)
+Type: Official VTU Previous Year Question Paper (2018 Scheme - Aligned Syllabus)
+Module Coverage: Modules 1-5
+Notes: Verified 2024 university exam paper covering 4-stroke SI engine, ignition components, catalytic converter efficiency numericals (98% conversion efficiency at 300°C), engine performance terms (Power, BSFC, Torque, Volumetric & Thermal efficiency, Calibration, Engine Mapping, Role of lead in TWC), spark timing effects, EGO sensor & switching characteristics, optical speed sensor, fuel injector pulse-mode waveforms, piezo-resistivity, magnetostriction, Hall effect vs VR sensor, EGR actuator, 7 modes of fuel control + warm-up equations, idle air control, control unit digital & software modules, CAN/networking/motion control, and diagnostics.
+---
+
+=== VTU 18EC742 Question Paper: Jan / Feb 2023 (7th Sem ECE, 2018 Scheme) ===
+URL: https://www.vturesource.com/vtu/7255073508/Automotive-Electronics/18EC742/Feb-2023
+Local File: 18EC742_VTU_PYQ_Feb_2023.pdf (2 pages, 100 Marks, downloaded & verified)
+Source: VTUResource (vturesource.com)
+Type: Official VTU Previous Year Question Paper (2018 Scheme - Aligned Syllabus)
+Module Coverage: Modules 1-5
+Notes: Verified 2023 university exam paper covering 4-stroke IC engine, Power/BSFC/Torque/Volumetric/Thermal efficiency equations & units, engine mapping, A/F ratio effect, drivetrain & planetary gear system, MAF sensor, Hall effect vs magnetic reluctance position sensor, EGO sensor switching characteristics, fuel injector & pulse-mode waveforms, 7 modes of fuel control & Idle Air Control, control unit modules, secondary air control, closed-loop ignition timing, ABS block diagram, CAN protocol layers/4 frames/message format, and Module 5 diagnostics/safety.
+---
+
+=== VTUResource 18EC742 Automotive Electronics Archive (ECE & TE Branches) ===
+URL (ECE): https://www.vturesource.com/vtu-question-papers/EC/2018/18EC742/Automotive-Electronics
+URL (TE): https://www.vturesource.com/vtu-question-papers/TE/2018/18EC742/Automotive-Electronics
+Source: VTUResource (vturesource.com)
+Type: Previous Year Question Paper Index
+Module Coverage: Modules 1-5
+Notes: 2018-scheme 7th semester Automotive Electronics paper hub (18EC742). Closely matches BEC714C modules 1-5. (Note: Avoid 18EC745 "Machine Learning with Python" and 18ME751 "Energy and Environment" which are unrelated subjects.)
+---
+
+=== VTUPulse 18EC742 Previous Question Papers & CBCS Notes Portal ===
+URL: https://vtupulse.com/cbcs-ece-notes/18ec742-automotive-electronics-vtu-cbcs-notes/
+Related Index: https://vtupulse.com/cbcs-ece-notes/2018-scheme-7-sem-ece-vtu-cbcs-notes/
+Source: VTUPulse (vtupulse.com)
+Type: PYQ & Notes Reference Portal (2018 Scheme - Aligned Syllabus)
+Module Coverage: Modules 1-5
+Notes: Reference portal listing 18EC742 syllabus, previous exam topics, and CBCS resources. (Note: As observed when fetched, individual module PDF links on the 18EC742 page show "Uploaded Soon" placeholders.)
+---
+
+=== Reference Older-Scheme VTU Official Papers Hosted on vtu.ac.in (Downloaded) ===
+URL (15EC561): https://vtu.ac.in/pdf/QP/15ec561.pdf -> Local: 15EC561_VTU_MQP_Reference.pdf
+URL (15ME751 Set 1): https://vtu.ac.in/pdf/QP/15ME7511.pdf -> Local: 15ME751_VTU_MQP_Set1_Reference.pdf
+URL (15ME751 Set 2): https://vtu.ac.in/pdf/QP/15ME7512.pdf -> Local: 15ME751_VTU_MQP_Set2_Reference.pdf
+Source: VTU Official Portal (vtu.ac.in)
+Type: Official VTU Reference Scheme Papers (2015 Scheme ECE Open Elective / ME)
+Module Coverage: Modules 1-5
+Notes: Derived from the same William B. Ribbens & Robert Bosch textbooks. Over 85% of questions overlap directly with BEC714C. Note: 15ME751 Set 1 & Set 2 include planetary gear / disc brake mechanical questions in Module 1 that are helpful background for Drive Train topics.
+---

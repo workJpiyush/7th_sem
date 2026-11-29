@@ -1,0 +1,112 @@
+================================================================================
+HIGH-YIELD IMPORTANT QUESTIONS & ANSWERS BANK (MODULES 1 TO 5)
+Course: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+================================================================================
+
+--------------------------------------------------------------------------------
+MODULE 1: INTRODUCTION TO HRM & JOB ANALYSIS
+--------------------------------------------------------------------------------
+Q1. What are the 4 categories of HRM objectives? (3-4 Marks)
+Ans: Societal (ethics, legal compliance), Organizational (productivity, retention),
+Functional (effective HR services), and Personal (employee growth, fair pay, WLB).
+
+Q2. Differentiate between Job Enlargement and Job Enrichment. (4-5 Marks)
+Ans:
+* Job Enlargement (Horizontal Loading): Increases the number/variety of tasks at the
+  SAME level of difficulty and authority (reduces boredom).
+* Job Enrichment (Vertical Loading): Increases depth of job by adding autonomy,
+  planning, decision-making, and self-control (increases motivation - Herzberg).
+
+Q3. What is the difference between Job Analysis, Job Description, and Job Specification?
+Ans:
+* Job Analysis: The systematic DATA COLLECTION process studying job duties & skills.
+* Job Description (JD): Written document of WHAT the job entails (duties, title, tools).
+* Job Specification (JS): Written document of WHO is qualified (degree, skills, exp).
+
+--------------------------------------------------------------------------------
+MODULE 2: HR PLANNING, RECRUITMENT & SELECTION
+--------------------------------------------------------------------------------
+Q4. Why is Recruitment called a "Positive" process and Selection a "Negative" process?
+Ans: Recruitment encourages as many qualified candidates as possible to apply (builds
+an applicant pool), whereas Selection systematically screens out and rejects
+unsuitable candidates at each hurdle to pick the best fit.
+
+Q5. Differentiate between Internal and External Recruitment. (6 Marks)
+Ans: Internal (promotions, transfers, IJP, referrals): cheaper, faster, high morale,
+but risks stagnation/inbreeding. External (campus, job portals, agencies, walk-ins):
+brings fresh talent/ideas and larger choice, but costs more and needs longer induction.
+
+Q6. What is Gamification in Recruitment? (3-4 Marks)
+Ans: Applying game mechanics (leaderboards, coding hackathons, virtual business
+simulations, badges) to attract, engage, and pre-screen tech/Gen-Z candidates.
+
+--------------------------------------------------------------------------------
+MODULE 3: TRAINING & DEVELOPMENT
+--------------------------------------------------------------------------------
+Q7. What are the 4 levels of Kirkpatrick's Training Evaluation Model? (7 Marks)
+Ans:
+Level 1 - Reaction (Trainee satisfaction via feedback forms)
+Level 2 - Learning (Knowledge/skill gain via pre/post tests)
+Level 3 - Behavior (On-the-job application observed 3-6 months post-training)
+Level 4 - Results (Tangible business impact: productivity, quality, ROI)
+
+Q8. Differentiate between Coaching and Mentoring. (4 Marks)
+Ans:
+* Coaching: Short-term, task/performance-focused guidance given by immediate supervisor.
+* Mentoring: Long-term, holistic career & psychosocial guidance given by a senior
+  leader outside the direct reporting chain.
+
+Q9. Explain Vestibule Training vs. Apprenticeship Training. (4 Marks)
+Ans:
+* Vestibule Training (Off-the-job): Trainees learn on duplicate/simulated equipment in
+  a separate training hall away from production lines.
+* Apprenticeship (On-the-job): Long-term blend of classroom theory and paid supervised
+  shop-floor work in skilled trades.
+
+--------------------------------------------------------------------------------
+MODULE 4: PERFORMANCE MANAGEMENT & APPRAISAL
+--------------------------------------------------------------------------------
+Q10. What is 360-Degree Feedback? Who are the raters? (6-7 Marks)
+Ans: Multi-rater appraisal collecting anonymous performance input from (1) Supervisor,
+(2) Peers, (3) Subordinates, (4) Self, and (5) Customers/Clients. Reduces single-boss
+bias and promotes self-awareness and teamwork.
+
+Q11. Explain any four Performance Appraisal Rating Errors. (6 Marks)
+Ans:
+1. Halo Effect: One great trait lifts all ratings unfairly.
+2. Horn Effect: One flaw drags all ratings down unfairly.
+3. Central Tendency: Rating everyone average ("3/5") to avoid tough conversations.
+4. Recency Bias: Judging 12 months of work based only on the last 4 weeks.
+
+Q12. What is Succession Planning vs. Career Planning? (5 Marks)
+Ans: Career Planning is employee-centric (mapping an individual's growth path), whereas
+Succession Planning is organization-centric (identifying & grooming internal backups
+for mission-critical roles to ensure continuity).
+
+--------------------------------------------------------------------------------
+MODULE 5: COMPENSATION, INDUSTRIAL RELATIONS, HR AUDIT & TRENDS
+--------------------------------------------------------------------------------
+Q13. Differentiate between Direct and Indirect Compensation. (4-5 Marks)
+Ans:
+* Direct: Cash/equity paid for work — Basic, DA, HRA, Bonus, Incentives, ESOPs.
+* Indirect: Statutory & non-cash benefits — EPF, Gratuity, ESI, Health Insurance,
+  Paid leave, Perks (company car, subsidized meals).
+
+Q14. What is Douglas McGregor's "Red Hot Stove Rule"? (4 Marks)
+Ans: Sound disciplinary action resembles touching a hot stove:
+(1) Immediate, (2) With Forewarning (clear rules), (3) Consistent, (4) Impersonal.
+
+Q15. Explain HR Audit and its benefits. (5-6 Marks)
+Ans: Formal diagnostic review of HR policies, documentation, compliance, & metrics.
+Benefits: Ensures labor-law compliance, validates HR ROI, uncovers retention gaps,
+and aligns HR practices with corporate strategy.
+
+Q16. Write short notes on: (a) People Analytics, (b) Green HRM, (c) HRIS. (6-8 Marks)
+Ans:
+* (a) People Analytics: Data-driven HR decision making (attrition prediction, hiring
+  yield analysis, engagement scoring).
+* (b) Green HRM: Sustainable HR practices (paperless onboarding, remote/hybrid work
+  reducing emissions, green rewards).
+* (c) HRIS: Integrated digital software managing employee records, payroll, attendance,
+  recruitment, and self-service portals.
+================================================================================

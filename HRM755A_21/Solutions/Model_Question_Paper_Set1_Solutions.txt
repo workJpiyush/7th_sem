@@ -1,0 +1,298 @@
+================================================================================
+SOLUTIONS TO CURATED MODEL QUESTION PAPER - SET 1
+Course: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+================================================================================
+
+--------------------------------------------------------------------------------
+                                MODULE - 1
+--------------------------------------------------------------------------------
+Q.01 a) Define HRM. Explain its nature, scope, and key objectives. [7 Marks]
+Ans:
+* Definition (Gary Dessler): "HRM is the policies and practices involved in carrying
+  out the 'people' or human resource aspects of a management position, including
+  recruiting, screening, training, rewarding, and appraising."
+* Nature of HRM:
+  1. Pervasive Force: Present in all organizations and at every management level.
+  2. People-Oriented: Concerned with employees both as individuals and teams.
+  3. Action-Oriented: Solves workplace people issues via rational policies.
+  4. Continuous Process: Ongoing throughout recruitment to retirement.
+  5. Development-Oriented: Develops latent potential via training & career growth.
+  6. Integrating Mechanism: Aligns individual needs with corporate goals.
+* Scope of HRM (3 Pillars):
+  1. Personnel Aspect: HRP, job analysis, hiring, placement, training, appraisal, pay.
+  2. Welfare Aspect: Working conditions, canteens, creches, housing, medical, safety.
+  3. Industrial Relations Aspect: Unions, collective bargaining, grievances, disputes.
+* Objectives of HRM:
+  1. Societal Objectives (ethics, CSR, labor law compliance).
+  2. Organizational Objectives (higher productivity, talent retention).
+  3. Functional Objectives (maintaining efficient HR department services).
+  4. Personal Objectives (career growth, fair compensation, job satisfaction).
+
+Q.01 b) Differentiate between Personnel Management and HRM. [6 Marks]
+Ans:
++-------------------------+-----------------------------+-----------------------------+
+| Basis                   | Personnel Management (PM)   | Human Resource Mgmt (HRM)   |
++-------------------------+-----------------------------+-----------------------------+
+| 1. Philosophy           | Traditional, reactive       | Modern, proactive, strategic|
+| 2. View of Employees    | Cost / Expense to minimize  | Valuable Asset / Capital    |
+| 3. Primary Focus        | Rules, procedures, records  | Culture, commitment, value  |
+| 4. Decision Making      | Slow, centralized, rigid    | Fast, decentralized, agile  |
+| 5. Job Design           | Specialized division of work| Teamwork, job enrichment    |
+| 6. Communication        | Restricted, formal/union    | Direct, open, two-way       |
+| 7. Pay Basis            | Job grade & seniority       | Performance & skill-linked  |
++-------------------------+-----------------------------+-----------------------------+
+
+Q.01 c) Job Analysis Process and JD vs. JS with examples. [7 Marks]
+Ans:
+* Job Analysis: Systematic procedure to determine the duties/responsibilities of a
+  position and the human qualifications needed to perform it.
+* 6-Step Process:
+  (1) Identify purpose -> (2) Review org charts/background -> (3) Select benchmark
+  jobs -> (4) Collect job data (Observation/Interview/PAQ) -> (5) Verify with job
+  holder & supervisor -> (6) Write Job Description (JD) & Job Specification (JS).
+* Job Description vs. Job Specification:
+  - JD ("About the Job"): Job title, reporting line, duties, tools, environment.
+    Example (Embedded Engineer): "Design firmware in C/C++, debug RTOS on ARM MCUs."
+  - JS ("About the Person"): Education, skills, experience, personal traits.
+    Example (Embedded Engineer): "B.E. in ECE, 0-2 yrs exp, C/RTOS skills, analytical."
+
+--- OR ---
+
+Q.02 a) Managerial and Operative functions of HRM with diagram. [8 Marks]
+Ans:
+  [HRM FUNCTIONS]
+    |-- MANAGERIAL: (1) Planning, (2) Organizing, (3) Staffing, (4) Directing,
+    |               (5) Controlling.
+    |-- OPERATIVE:
+         1. Procurement: Job analysis, HRP, recruitment, selection, placement, induction.
+         2. Development: Training, executive development, career/succession planning.
+         3. Compensation: Job evaluation, wage/salary admin, incentives, perks.
+         4. Maintenance/Integration: Health, safety, welfare, grievances, IR, discipline.
+         5. Separation & Emerging: Retirement, layoff, VRS, exit interview, HRIS, Audit.
+
+Q.02 b) Evolution of HRM and Line vs. Staff aspects. [6 Marks]
+Ans:
+* Evolution: Commodity (pre-1900) -> Factor of Production (Taylor) -> Paternalistic ->
+  Human Relations (Hawthorne Studies - Elton Mayo) -> Behavioral Science -> Human
+  Resource Concept -> Strategic/Digital HRM (HRIS, AI, Analytics).
+* Line vs. Staff Aspects (Dessler):
+  - Line Managers (e.g., Engineering Manager) have direct authority to issue orders to
+    achieve core output and execute day-to-day HR (hiring interviews, OJT, appraisals).
+  - HR Manager is a Staff Manager providing advisory support, policy design, compliance,
+    and recruitment coordination to line managers.
+
+Q.02 c) Methods of collecting Job Analysis data. [6 Marks]
+Ans:
+1. Observation: Analyst directly observes manual/repetitive tasks in real time.
+2. Interview: Individual, group, or supervisor interviews to uncover subtle duties.
+3. Questionnaire (e.g., PAQ): Structured checklists completed quickly by many staff.
+4. Employee Diary/Log: Daily time-stamped record kept by incumbent over 2-4 weeks.
+5. Technical Conference: Panel of expert supervisors defines job requirements.
+6. Critical Incident Method: Identifies behaviors distinguishing top vs poor performers.
+
+--------------------------------------------------------------------------------
+                                MODULE - 2
+--------------------------------------------------------------------------------
+Q.03 a) HRP: Objectives, importance, and process with flowchart. [8 Marks]
+Ans:
+* Definition: HRP ensures the organization has the right number and right kind of
+  people, at the right places, at the right time.
+* Objectives/Importance: Prevents sudden talent shortages/surpluses, aligns skills
+  with expansion/tech shifts, optimizes labor costs, supports succession planning.
+* Flowchart:
+  [Org Objectives] -> [Demand Forecasting & Supply Forecasting] -> [Gap Analysis]
+     -> If Shortage: Recruit/Train/Outsource | If Surplus: Redeploy/Freeze/VRS
+     -> [Control & Review].
+
+Q.03 b) Internal vs. External Sources of Recruitment (Merits/Demerits). [7 Marks]
+Ans:
+* Internal Sources: Promotions, Transfers, Internal Job Postings (IJP), Referrals,
+  Rehires.
+  - Merits: Cost-effective, faster, boosts morale, verified past performance.
+  - Demerits: Limits fresh ideas ("inbreeding"), internal politics, creates vacancy chain.
+* External Sources: Campus hiring, Portals/LinkedIn, Placement agencies, Ads, Walk-ins,
+  e-Recruitment, Gamification.
+  - Merits: Fresh innovation & skills, wide pool, meets expansion & diversity goals.
+  - Demerits: Higher cost & time, risk of mis-hire, longer cultural onboarding.
+
+Q.03 c) Induction (Orientation): Objectives and phases. [5 Marks]
+Ans:
+* Induction: Welcoming a new hire and familiarizing them with company culture, rules,
+  benefits, team, and job expectations.
+* Objectives: Remove first-day anxiety ("reality shock"), build belongingness, speed
+  up productivity, lower early 90-day attrition.
+* 3 Phases of Socialization: (1) Pre-arrival -> (2) Encounter -> (3) Metamorphosis.
+
+--- OR ---
+
+Q.04 a) Selection Process Diagram and Step-by-Step Explanation. [10 Marks]
+Ans:
+  [Applicant Pool] -> (1) Preliminary Screening -> (2) Application Blank ->
+  (3) Selection Tests -> (4) Employment Interview -> (5) Reference/Background Check
+  -> (6) Medical Examination -> (7) Final Job Offer & Placement.
+* Explain each of the 7 hurdle steps clearly, noting that selection is a "Negative
+  Process" filtering out unsuitable candidates at every hurdle.
+
+Q.04 b) Selection Tests and Employment Interviews. [6 Marks]
+Ans:
+* Selection Tests: Intelligence (IQ), Aptitude, Achievement/Trade (coding/technical),
+  Personality (Big 5/MBTI), Interest, Psychometric & Integrity tests.
+* Interviews: Structured (highest validity), Unstructured, Behavioral/Situational (STAR),
+  Stress, Panel, and Group Discussion (GD).
+
+Q.04 c) Barriers to HRP and Remedies. [4 Marks]
+Ans:
+* Barriers: Lack of top management support, rapid tech/market uncertainty, poor HRIS
+  data, union resistance, overemphasis on quantitative numbers over quality.
+* Remedies: Link HRP to business strategy, maintain accurate HRIS, involve line
+  managers, review forecasts quarterly.
+
+--------------------------------------------------------------------------------
+                                MODULE - 3
+--------------------------------------------------------------------------------
+Q.05 a) Training vs. Development vs. Education; TNA 3-Level Analysis. [8 Marks]
+Ans:
+* Distinction Table: Training (current job, short-term, technical skills) vs.
+  Development (future roles, long-term, managerial/leadership) vs. Education (broad
+  theoretical foundation).
+* TNA 3 Levels:
+  1. Organizational Analysis (strategic goals, skill gaps, turnover, budget).
+  2. Task/Job Analysis (JD/JS competencies needed per job).
+  3. Person Analysis (individual appraisal gaps, test scores, manager input).
+
+Q.05 b) Kirkpatrick's Four-Level Training Evaluation Model. [7 Marks]
+Ans:
+1. Level 1 - Reaction: How trainees felt about the training (Feedback/Smile sheets).
+2. Level 2 - Learning: Knowledge/skills gained (Pre- vs Post-tests, lab demos).
+3. Level 3 - Behavior: On-the-job transfer 3-6 months later (Manager observation, KPIs).
+4. Level 4 - Results: Organizational impact (Productivity up, defects/attrition down,
+   Training ROI = [(Net Benefits - Cost) / Cost] x 100).
+
+Q.05 c) Executive / Management Development Programs (MDP). [5 Marks]
+Ans:
+* Systematic development of managerial conceptual, analytical, and leadership skills.
+* Methods: Action learning, Executive coaching, Job rotation, Management games,
+  Assessment centers, Transactional analysis, University MDPs.
+
+--- OR ---
+
+Q.06 a) OJT vs. Off-the-Job Training (4 methods each). [10 Marks]
+Ans:
+* OJT (learn at workplace; low cost, zero transfer gap):
+  (1) Job Instruction Training (JIT), (2) Coaching, (3) Mentoring, (4) Apprenticeship,
+  (5) Job Rotation, (6) Understudy.
+* Off-JT (learn away from workstation; zero disruption, safe simulation):
+  (1) Vestibule Training, (2) Case Study, (3) Role Playing, (4) Business Games /
+  In-Basket Exercise, (5) Sensitivity Training, (6) e-Learning/LMS.
+
+Q.06 b) Systematic Approach to Training (ADDIE Model). [6 Marks]
+Ans:
+* Diagram & Explanation of 5 phases: Analyze (TNA) -> Design (objectives & curriculum)
+  -> Develop (materials/LMS) -> Implement (delivery) -> Evaluate (Kirkpatrick).
+
+Q.06 c) Importance and Benefits of Training. [4 Marks]
+Ans:
+* Organization: Higher productivity, quality, safety, lower attrition & supervision.
+* Employee: Skill growth, confidence, career advancement, higher earning potential.
+
+--------------------------------------------------------------------------------
+                                MODULE - 4
+--------------------------------------------------------------------------------
+Q.07 a) Performance Appraisal vs. Management & Appraisal Process. [7 Marks]
+Ans:
+* PA = Periodic evaluation event; PM = Continuous year-round goal-setting, coaching,
+  review, and reward cycle.
+* 6-Step Process: Set standards -> Communicate standards -> Measure actual performance
+  -> Compare with standards -> Discuss feedback -> Take corrective/reward actions.
+
+Q.07 b) 360-Degree Feedback (Raters, Advantages, Limitations). [7 Marks]
+Ans:
+* Raters: Immediate Supervisor, Peers, Subordinates, Self-Appraisal, Customers/Clients.
+* Advantages: Holistic view, eliminates single-rater bias, improves teamwork & leadership.
+* Limitations: Time/cost intensive, risk of peer collusion or hurt feelings if anonymous
+  feedback is mishandled.
+
+Q.07 c) Career Planning & Five Career Stages. [6 Marks]
+Ans:
+* Career Planning: Aligning individual strengths/goals with organizational career paths.
+* 5 Stages: (1) Exploration (15-24) -> (2) Establishment (25-44) -> (3) Mid-Career
+  (45-54) -> (4) Late-Career (55-64) -> (5) Decline / Retirement (65+).
+
+--- OR ---
+
+Q.08 a) Management by Objectives (MBO) - Peter Drucker. [8 Marks]
+Ans:
+* Participative goal-setting & evaluation against measurable SMART targets.
+* 6 Steps: Set org goals -> Set dept goals -> Jointly set individual targets -> Form
+  action plan -> Periodic review -> Final evaluation & feedback.
+* Merits: Objective, motivating, clarifies expectations. Demerits: Paperwork, short-
+  term target obsession.
+
+Q.08 b) Rating Biases/Errors & Mitigation. [6 Marks]
+Ans:
+* Biases: Halo effect, Horn effect, Central tendency, Leniency/Strictness, Recency
+  bias, Contrast error, Similar-to-me bias.
+* Mitigation: Rater training, Critical incident diaries, BARS, Calibration meetings,
+  360-degree feedback.
+
+Q.08 c) Promotion, Transfer, Lay-off, Retrenchment & Exit Interviews. [6 Marks]
+Ans:
+* Promotion: Upward move (higher status/pay; merit vs seniority).
+* Transfer: Lateral move (same level/pay; versatility, replacement, remedial).
+* Lay-off: Temporary separation due to lack of work/orders.
+* Retrenchment: Permanent termination of surplus staff for economic reasons.
+* Exit Interview: Structured feedback from leaving employees to diagnose attrition.
+
+--------------------------------------------------------------------------------
+                                MODULE - 5
+--------------------------------------------------------------------------------
+Q.09 a) Compensation Objectives & Direct/Indirect Components. [7 Marks]
+Ans:
+* Objectives: Talent attraction/retention, internal & external equity, cost control,
+  statutory compliance.
+* Direct: Basic, DA, HRA, Allowances, Performance Bonus, Incentives, ESOPs.
+* Indirect: EPF, Gratuity, ESI, Health Insurance, Paid Leaves, Perks (car/housing).
+
+Q.09 b) Actors in IR & Approaches to Industrial Relations. [7 Marks]
+Ans:
+* Actors (Dunlop): (1) Workers/Unions, (2) Employers/Associations, (3) Government.
+* Approaches: Unitary (one team, conflict abnormal), Pluralist (competing groups,
+  collective bargaining), Marxist (class struggle), Systems Approach (Dunlop: actors +
+  context + ideology + rules), Gandhian Trusteeship (non-violence & cooperation).
+
+Q.09 c) HR Audit: Objectives, Scope, Significance. [6 Marks]
+Ans:
+* Systematic independent examination of HR policies, procedures, compliance, & metrics.
+* Scope: Hiring, training ROI, pay equity, appraisal fairness, labor law compliance,
+  attrition/absenteeism records.
+* Significance: Ensures legal safety, boosts HR credibility, cuts waste, improves morale.
+
+--- OR ---
+
+Q.10 a) Industrial Disputes Settlement Machinery (IDA 1947). [7 Marks]
+Ans:
+1. Works Committee: Joint shop-floor body for preventive harmony (>100 workers).
+2. Conciliation Officer / Board of Conciliation: Neutral govt mediator helps settle.
+3. Court of Inquiry: Fact-finding investigation into dispute causes.
+4. Voluntary Arbitration (Sec 10A): Parties mutually agree on an independent arbitrator.
+5. Adjudication (Compulsory):
+   - Labour Court (individual dismissals/standing orders)
+   - Industrial Tribunal (wages, allowances, hours, bonus)
+   - National Tribunal (multi-state / national significance disputes).
+
+Q.10 b) Model Grievance Handling Procedure. [6 Marks]
+Ans:
+* Escalation Ladder:
+  Employee -> Immediate Supervisor (48 hrs) -> HOD/Dept Rep (3 days) -> Grievance
+  Committee (7 days) -> Top Management/CEO (3 days) -> Voluntary Arbitration/IDA.
+* Ensures speedy, fair, documented resolution before disputes escalate to strikes.
+
+Q.10 c) Emerging Trends in HRM. [7 Marks]
+Ans:
+1. HRIS & People Analytics: Cloud HR platforms (Workday/SAP/Darwinbox) + predictive
+   analytics for attrition, hiring quality, & workforce planning.
+2. Hybrid Work Model: Combines WFH & office days; demands outcome-based appraisal,
+   cybersecurity, & work-life balance policies.
+3. Green HRM: Paperless HR, eco-friendly commuting/remote policies, green skills
+   training, & sustainability-linked rewards.
+================================================================================

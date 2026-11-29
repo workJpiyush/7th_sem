@@ -1,0 +1,227 @@
+================================================================================
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY (VTU) - BELAGAVI
+2022 SCHEME - B.E. ELECTRONICS AND COMMUNICATION ENGINEERING (ECE)
+OFFICIAL SYLLABUS: WIRELESS COMMUNICATION SYSTEMS (BEC703)
+================================================================================
+
+Official Syllabus Source:
+  VTU Official 7th Semester ECE Syllabus PDF (pages 11-14 of 7ecesyll.pdf):
+  URL: https://vtu.ac.in/pdf/2022_3to8/7ecesyll.pdf
+  Portal: https://vtu.ac.in/b-e-scheme-syllabus/
+  Extracted Official PDF in this folder: BEC703_Official_Syllabus_2022_Scheme.pdf
+
+--------------------------------------------------------------------------------
+COURSE METADATA
+--------------------------------------------------------------------------------
+Course Title                : Wireless Communication Systems
+Course Code                 : BEC703 (commonly abbreviated WCS703)
+Scheme                      : 2022 Scheme
+Branch                      : Electronics and Communication Engineering (ECE)
+Semester                    : 7th Semester
+                              (Note: Official PDF header prints "Semester: 5" due to
+                              a VTU template typo, while the course belongs to 7th
+                              Semester ECE in 7ecesyll.pdf and exam timetables.)
+Credits                     : 04
+Teaching Hours/Week (L:T:P:S): 4:0:0:0
+Total Hours of Pedagogy     : 50 Hours
+CIE Marks                   : 50
+SEE Marks                   : 50
+Total Marks                 : 100
+Exam Hours                  : 3 Hours
+Examination Type (SEE)      : Theory
+
+--------------------------------------------------------------------------------
+COURSE OBJECTIVES
+--------------------------------------------------------------------------------
+This course will enable students to:
+1. Understand the concepts of signal propagation over wireless channels.
+2. Understand the multiple access techniques used in cellular communications
+   standards.
+3. Understand the system architecture and layers of LTE based on the use of
+   OFDMA and SC-FDMA principles.
+4. Understand the design and coding of MIMO wireless systems.
+
+--------------------------------------------------------------------------------
+TEACHING-LEARNING PROCESS (VTU GENERAL INSTRUCTIONS)
+--------------------------------------------------------------------------------
+1. Traditional lecture method combined with diverse pedagogical approaches.
+2. Video/animation demonstrations for modulation techniques, wireless channel,
+   and source coding.
+3. Collaborative (group) learning in class.
+4. Higher-Order Thinking Skills (HOTS) questions in class.
+5. Problem-Based Learning (PBL) to foster analytical and evaluation skills.
+6. Multiple representations of concepts.
+7. Multiple solution approaches for the same problem.
+8. Real-world wireless system applications for every concept.
+
+================================================================================
+MODULE-WISE DETAILED SYLLABUS
+================================================================================
+
+--------------------------------------------------------------------------------
+MODULE - 1: Principles of Wireless Communications & The Wireless Channel
+--------------------------------------------------------------------------------
+Principles of Wireless Communications:
+  - The Wireless Communication Environment
+  - Modelling of wireless systems
+  - System model for narrowband signals
+  - Rayleigh fading wireless channel
+
+The Wireless Channel:
+  - Basics of wireless channel modelling
+  - Average delay spread in outdoor cellular channels
+  - Coherence bandwidth
+  - Relation between Inter-Symbol Interference (ISI) and Coherence Bandwidth
+  - Doppler fading
+  - Doppler impact on a wireless channel
+  - Coherence time
+
+Textbook Mapping: [Text 1: Sections 3.1 to 3.4, 4.1 to 4.7]
+
+--------------------------------------------------------------------------------
+MODULE - 2: Code Division Multiple Access (CDMA) & OFDM
+--------------------------------------------------------------------------------
+Code Division for Multiple Access (CDMA):
+  - Basic CDMA mechanism
+  - Fundamentals of CDMA codes
+  - Spreading codes based on PN sequences
+  - Correlation properties of random CDMA spreading sequences
+  - Advantages of CDMA
+
+Orthogonal Frequency Division Multiplexing (OFDM):
+  - Introduction
+  - Motivation and multicarrier basics
+  - OFDM basics
+  - OFDM example
+  - MIMO-OFDM
+  - OFDM Peak-to-Average Power Ratio (PAPR)
+  - SC-FDMA
+
+Textbook Mapping: [Text 1: Sections 5.1 to 5.5, 5.7, 7.1, 7.2, 7.3, 7.5, 7.7, 7.8]
+
+--------------------------------------------------------------------------------
+MODULE - 3: Evolution of Cellular Technologies & Frequency Domain Multiple Access
+--------------------------------------------------------------------------------
+Evolution of Cellular Technologies:
+  - First Generation (1G) cellular systems
+  - 2G Digital cellular systems - GSM and its evolution
+  - 3G Broadband wireless systems
+  - Key enabling technologies and features of LTE
+  - LTE Network Architecture
+
+Frequency Domain Multiple Accesses:
+  - Multiple access for OFDM systems
+  - Orthogonal Frequency Division Multiple Access (OFDMA)
+  - Single Carrier Frequency Division Multiple Access (SC-FDMA)
+
+Textbook Mapping: [Text 2: Sections 1.2.1, 1.2.1.1, 1.2.2, 1.2.2.1, 1.2.3
+                   (only the mentioned sections and subsections), 1.4, 1.5,
+                   4.1, 4.2, 4.3]
+
+--------------------------------------------------------------------------------
+MODULE - 4: Multiple Input Multiple Output (MIMO) Wireless Communications
+--------------------------------------------------------------------------------
+Multiple Input Multiple Output (MIMO) Wireless Communications:
+  - Introduction to MIMO communications
+  - MIMO system model
+  - MIMO Zero Forcing (ZF) receiver
+  - MIMO Minimum Mean Square Error (MMSE) receiver
+  - Singular Value Decomposition (SVD) of MIMO channel
+  - SVD and MIMO capacity
+  - Alamouti and Space-Time Codes
+  - Nonlinear MIMO receiver: V-BLAST
+  - MIMO Beamforming
+
+Textbook Mapping: [Text 1: Sections 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.8, 6.9, 6.10]
+
+--------------------------------------------------------------------------------
+MODULE - 5: Overview and Channel Structure of LTE
+--------------------------------------------------------------------------------
+Overview and Channel Structure of LTE:
+  - Radio Interface Architecture
+  - LTE design principles
+  - Network architecture
+  - Radio interface protocols
+  - Hierarchical structure of LTE:
+    * Logical channels
+    * Transport channels
+    * Physical channels
+    * Channel mapping
+  - Downlink OFDMA radio resources
+  - Physical Resource Blocks (PRBs) for OFDMA
+  - Uplink SC-FDMA radio resources
+
+Textbook Mapping: [Text 2: Sections 6.1 to 6.4]
+
+================================================================================
+COURSE OUTCOMES (COURSE SKILL SET)
+================================================================================
+At the end of the course, the student will be able to:
+CO1: Describe the wireless channel models for slow and fast fading environment.
+CO2: Understand the different multiple access technologies used in wireless
+     communications.
+CO3: Understand the system architecture and the functional standard specified
+     in LTE 4G.
+CO4: Describe the MIMO transmitter and receiver process using coding examples.
+
+================================================================================
+ASSESSMENT DETAILS (BOTH CIE AND SEE)
+================================================================================
+- Weightage: CIE = 50%, SEE = 50% (Total = 100 marks)
+- Minimum Passing Marks:
+  * CIE: 40% of max marks (20 marks out of 50)
+  * SEE: 35% of max marks (18 marks out of 50)
+  * Overall Pass: Minimum 40% (40 marks out of 100) in CIE + SEE combined.
+
+Continuous Internal Evaluation (CIE - 50 Marks):
+- Internal Assessment Tests: 25 marks (2 tests of 25 marks each, administered
+  after 40-50% and 85-90% syllabus coverage; average scaled down to 25 marks).
+- Assignments: 25 marks (2 assignments of 25 marks each or 1 project-based
+  assignment; scaled down to 25 marks).
+
+Semester-End Examination (SEE - 100 Marks scaled to 50 Marks, 3 Hours):
+1. Question paper has 10 questions (20 marks each), 2 questions per module.
+2. Each question has at most 3 sub-questions covering a mix of topics from
+   that module.
+3. Answer 5 full questions, selecting ONE full question from each module.
+4. Marks scored out of 100 are proportionally reduced to 50 marks.
+
+================================================================================
+SUGGESTED LEARNING RESOURCES
+================================================================================
+Prescribed Textbooks:
+1. [Text 1] Aditya K. Jagannatham, "Principles of Modern Wireless Communication
+   Systems, Theory and Practice", McGraw Hill Education (India) Private Limited,
+   2017, ISBN: 978-81-265-4231-4.
+2. [Text 2] Arunabha Ghosh, Jun Zhang, Jeffrey G. Andrews, Rias Muhamed,
+   "Fundamentals of LTE", Pearson India Education Services Private Limited,
+   2018, ISBN: 978-93-530-6239-2.
+
+Reference Books:
+1. T. L. Singal, "Wireless Communications", McGraw Hill Education (India)
+   Private Limited, 2016, ISBN: 978-0-07-068178-1.
+2. Theodore S. Rappaport, "Wireless Communications: Principles and Practice",
+   2nd Edition, Prentice Hall Communications Engineering and Emerging
+   Technologies Series, 2002, ISBN: 0-13-042232-0.
+3. Gary Mullet, "Introduction to Wireless Telecommunications Systems and
+   Networks", 1st Edition, Cengage Learning India Pvt Ltd., 2006,
+   ISBN-13: 978-81-315-0559-5.
+
+Web Links and Video Lectures (e-Resources):
+1. NPTEL Course - "Advanced 3G and 4G Wireless Mobile Communications"
+   (IIT Kanpur, Prof. Aditya K. Jagannatham):
+   https://nptel.ac.in/courses/117104099
+
+Activity-Based / Practical-Based Learning:
+1. Experiential learning using free and open-source software: GNU Octave or
+   Python (simulating Rayleigh fading channels, CDMA PN sequences, OFDM/PAPR,
+   MIMO ZF/MMSE receivers, and SVD capacity).
+
+Additional Official Syllabus Mirrors:
+- VTU Official 7th Sem ECE Syllabus PDF:
+  https://vtu.ac.in/pdf/2022_3to8/7ecesyll.pdf
+- CIT Tumkur Consolidated 2022 Scheme Syllabus PDF:
+  https://www.cittumkur.org/wp-content/uploads/2025/03/22-scheme-and-syllabus-UG.pdf
+- Scribd BEC703 Syllabus Mirror:
+  https://www.scribd.com/document/877961242/Syllabus-Wireless-Communication-Systems
+================================================================================

@@ -1,0 +1,187 @@
+================================================================================
+VTU BEC702 (COMPUTER NETWORKS & PROTOCOLS) — NOTES, LAB MANUALS & TEXTBOOKS
+2022 Scheme (VII Semester ECE)
+================================================================================
+
+LOCALLY DOWNLOADED FOLDERS UNDER Notes/ (ALL VERIFIED AS GENUINE PDFs):
+1. Notes/VTUWise/        (5 PDFs, Typed, Prof. Akshith Monnappa K — Strictly BEC702!)
+2. Notes/SCE_Notes/      (5 PDFs, Compact & Exam-Ready, Prof. P. Agalya, SCE — Strictly BEC702!)
+3. Notes/MITE_Notes/     (5 PDFs, Detailed Slide-Style from MITE-Moodabidri via VTUCore [clean unwatermarked] — Strictly BEC702!)
+4. Notes/AZDocuments/    (5 PDFs, AZ Documents Compiled Notes — BEC702!)
+5. Notes/VTU_Academy/    (5 PDFs, Mod 1 AZDocs + Mod 2/3/4 Forouzan Ch. Excerpts + Mod 5 SCE)
+6. Notes/ATME_Notes/     (5 PDFs, ATMECE — NOTE: Uses legacy module ordering! M3=Wireless LAN, M4=Network Layer, M5=Transport Layer)
+7. Notes/Full_Notes/     (1 PDF, 308 pages — Tanenbaum-style Unit I–V CN Reference from VTUSync Set 4)
+8. Notes/Lab_Manuals/    (1 PDF, 38 pages — SJCIT ECE BEC702 Lab Manual 2025-26 VER-0.6)
+
+Note on Deduplication:
+VTUSync Set 2 (MITE), VTUCore, and VTUAdda all host the exact same 5-module
+MITE-Moodabidri slide deck (113p, 148p, 205p, 210p, 177p). Only the cleanest
+un-watermarked copy (from VTUCore) is kept on disk under Notes/MITE_Notes/ to
+avoid ~40 MB of duplicate files; all original URLs & Drive IDs are listed below.
+
+--------------------------------------------------------------------------------
+SECTION 1: DOWNLOADED BEC702 (2022 SCHEME) MODULE-WISE NOTES
+--------------------------------------------------------------------------------
+
+=== VTUWise BEC702 Notes (Prof. Akshith Monnappa K) [Downloaded Locally] ===
+URL: https://vtuwise.in/ece/7/computer-networks-and-protocols-cnp-bec702-vtu-notes
+Source: VTUWise (https://vtuwise.in)
+Type: Module-wise PDF Notes (Typed + Handwritten M2 DLC)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally in Notes/VTUWise/. Google Drive IDs:
+- Module 1 (34p): https://drive.google.com/file/d/11UvpMnSMLXb9g1whG6rxkZhq4klp_XC1/view
+- Module 2 (62p): https://drive.google.com/file/d/17HuYRq9C-dwnelne4WHq25yv6C9sayqt/view
+- Module 3 (56p): https://drive.google.com/file/d/13jg70DD1dnwBhKFah5xHFDvAxz0in9Bw/view
+- Module 4 (80p): https://drive.google.com/file/d/1WffObmmJLr3MAVPBLrbMsoFAG5-7KZWe/view
+- Module 5 (50p): https://drive.google.com/file/d/18yU86vx3cTVFdwWBIdWd2_QcHiNQaT93/view
+---
+
+=== VTUSync Set 3 — SCE Bangalore BEC702 Notes (Prof. P. Agalya) [Downloaded Locally] ===
+URL: https://vtusync.in/computer-networks-protocols-bec702-notes-3-sce/
+Source: VTUSync (https://vtusync.in/computer-networks-and-protocols-bec702/)
+Type: Module-wise Faculty Lecture Notes (Compact & Syllabus-Aligned)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally in Notes/SCE_Notes/. Ideal for concise exam answers & neat diagrams. Drive IDs:
+- Module 1 (25p): https://drive.google.com/file/d/1Ed0jg-sRpjQ19La57wPchcJnCcG0dCYt/view
+- Module 2 (33p): https://drive.google.com/file/d/1SsRO9UZ9s4eI29rBid0DhQ7fElt7cPFP/view
+- Module 3 (40p): https://drive.google.com/file/d/1tUKgTR3QDkRE2GVGUyBhw2lu8zrlzVZ5/view
+- Module 4 (80p): https://drive.google.com/file/d/1fBaEjzMezrNAQMf6au3CMgyFJepEVTBH/view
+- Module 5 (15p): https://drive.google.com/file/d/11kXtpjJPY-vX31fFhlH8F4lyQhWT4nSv/view
+---
+
+=== MITE-Moodabidri BEC702 Comprehensive Slides (VTUCore / VTUSync Set 2 / VTUAdda) [Downloaded Locally] ===
+URL: https://vtucore.in/computer-network-protocols-bec702/
+Source: VTUCore (mirrored with watermarks on VTUSync Set 2 & VTUAdda)
+Type: Comprehensive Presentation/Textbook Notes (113p–210p per module)
+Module Coverage: Modules 1 to 5
+Notes: Clean un-watermarked VTUCore copies saved locally in Notes/MITE_Notes/. Equivalent portals & GDrive IDs:
+1. VTUCore (Clean — saved locally):
+   - M1: https://drive.google.com/file/d/16VTJVJMQjgSuT36ofv6YbJeIVHnOodRi/view
+   - M2: https://drive.google.com/file/d/1JP1qPYBDvsK-LLu5zWOnFnMDtaFtgUp3/view
+   - M3: https://drive.google.com/file/d/1e5bQ0W6aaFFYuTowzriMQKsF0keHm0WI/view
+   - M4: https://drive.google.com/file/d/11jg8efcG5BEGpQ4-DWBr-ZoBFudIAYIE/view
+   - M5: https://drive.google.com/file/d/1LwYwkmdUJ3CdL3hvyreb2GlSmPqFm_ss/view
+2. VTUSync Set 2 MITE (https://vtusync.in/computer-networks-protocols-bec702-notes-2-mite/):
+   - M1: 1BiYTm-iWAIU84IWUuMZ98OBAaPptwNsF | M2: 1wr0es22a9ucJzzJU8nd9LYz7ahTn0avH
+   - M3: 1GwnR1jcH4IyC-RkZr3dtIluPQHBxWNGe | M4: 1_V6udHzR4BWxQJK2nD3swlRQkq0G7JM5
+   - M5: 1jhkWjba3PJdSVpvKFvUyIZXtW0n90XUk
+3. VTUAdda (https://vtuadda.com/subject/BEC702):
+   - M1: 1yp8E5QsLMWL-1OIuTuI4mWM90nmLGU-P | M2: 1-pmlGirSJc-dq7ea-LWqIehtREOx3QWp
+   - M3: 1IJ607IRRPhWDlOmTBzMv8Y7FTGAqPE9t | M4: 1efDkeAXwuLrAHE3S1MgpWEXnAO-T6edx
+   - M5: 1-_Emm89oXfr2yZjCDFRrafBhLMB0AWIL
+---
+
+=== AZDocuments BEC702 Module-wise Notes [Downloaded Locally] ===
+URL: https://www.azdocuments.in/2025/11/computer-networks-protocols-bec702.html
+Source: AZDocuments
+Type: Module-wise PDF Notes (35p–51p per module)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally in Notes/AZDocuments/. Drive IDs:
+- Module 1: https://drive.google.com/file/d/1sOnda6HCd_WchCzMQP_LQEEMf7V381_u/view
+- Module 2: https://drive.google.com/file/d/1u1hBTyz6YGRy9mIL0Xm0ZO0Z6K1FKKcT/view
+- Module 3: https://drive.google.com/file/d/1TvdDIGxHKgg88oHZw7nsGnuXf9J-JB3C/view
+- Module 4: https://drive.google.com/file/d/10Rl4Sw-8N6WzRuXkNuNsVIIeMbkNVEBh/view
+- Module 5: https://drive.google.com/file/d/1NI_gIIkPoVqNakHP1T0mSquT11AvMjbB/view
+---
+
+=== VTU Academy Google Drive Folder (Playlist Companion PDFs) [Downloaded Locally] ===
+URL: https://drive.google.com/drive/folders/10sk60zbeZouugq35DioasO0dFXgBpa_H?usp=drive_link
+Source: VTU Academy (YouTube Channel)
+Type: Video Companion Module Notes & Forouzan Chapter Excerpts
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally in Notes/VTU_Academy/. Note that M1 uses AZDocuments notes, M2/M3/M4 are textbook chapter PDFs from Forouzan 5th Edition (great for exact textbook diagrams/examples), and M5 is SCE notes. Drive IDs:
+- Mod 1: 1rgAzHqvQJgJmZbX04S_CkOFRy2789W2H | Mod 2: 1uAXl7b6PgBpbjMYyfGiHvbOgmktO9rAF
+- Mod 3: 1FlFsdlu3N6MNzN13QMdhzfgry7toqkds | Mod 4: 103nl5oROrwrQFX1lRVxsYKo7oy_tbpGO
+- Mod 5: 119dI5aCTyjSRY9pYl0ErBC4GIkX3E7qo
+---
+
+=== VTUSync Set 1 — ATMECE Notes [Downloaded Locally — CHECK MODULE ORDER!] ===
+URL: https://vtusync.in/computer-networks-protocols-bec702-notes-1-atme/
+Source: VTUSync (ATME College of Engineering, Mysuru — Dept. of ECE)
+Type: Faculty Notes
+Module Coverage: Modules 1 to 5 (LEGACY / MIXED ORDERING!)
+Notes: Downloaded locally in Notes/ATME_Notes/. IMPORTANT WARNING: Inside these files, Mod 1 covers Intro/Models, Mod 2 covers MAC, Mod 3 covers Wireless LANs, Mod 4 covers Network Layer Protocols & Unicast Routing, and Mod 5 covers Transport Layer (missing Application Layer). Verify topic headings against Syllabus/Syllabus.txt before studying. Drive IDs:
+- M1: 1fvfEG1xoyKTxQ5xomJWjwjHINnMtCxRn | M2: 1wRgVTcVR6d2w3Q8LTHovzVgDuapA_LWC
+- M3: 18B97ppTyABLCZMwrOlBEYyQf4c8Zff7s | M4: 12R-iuCRGs2HdQOd3-uCX3Et05qZNQ27A
+- M5: 129Qmlx4OWn4W_bWmSubYRAJc_pEVNgkz
+---
+
+=== VTUSync Set 4 — Full Reference Notes (Tanenbaum-Based Unit I–V) [Downloaded Locally] ===
+URL: https://vtusync.in/computer-networks-protocols-bec702-notes-4/
+Source: VTUSync
+Type: Combined Single PDF Reference (308 pages, 24 MB)
+Module Coverage: Unit I to Unit V (General CN / Tanenbaum Reference)
+Notes: Downloaded locally as Notes/Full_Notes/Reference_Full_Notes_UnitWise_VTUSync_Set4.pdf. Follows a 5-unit textbook style aligned closely with Tanenbaum (Reference Book #1) rather than BEC702 Forouzan module order. Useful as secondary conceptual reading. Drive ID: 1b3jBn4eYmSBYujxyM0IKb_G5Pplr59L4.
+---
+
+--------------------------------------------------------------------------------
+SECTION 2: LAB MANUALS & PRACTICAL RESOURCES
+--------------------------------------------------------------------------------
+
+=== SJCIT Dept. of ECE — BEC702 Computer Networks & Protocols Lab Manual (2025-26) [Downloaded] ===
+URL: https://sjcit.ac.in/wp-content/uploads/2026/04/BEC702-Computer-Networks-and-Protocols-Lab.pdf
+Source: S.J.C. Institute of Technology (SJCIT), Chickballapur (https://ece.sjcit.ac.in/lab-manual-links/)
+Type: Official Department Lab Manual (PDF, 38 pages, VER-0.6)
+Module Coverage: All 12 IPCC Lab Experiments (NS2 Simulations + C Programs)
+Notes: Downloaded locally as Notes/Lab_Manuals/BEC702_Lab_Manual_SJCIT_2025-26.pdf. Also shared on SJCIT Drive: https://drive.google.com/file/d/1vuS18yR5pRPaYEfhkIdcWtMN7gi9SNWV/view?usp=sharing. Essential for preparing the up-to-20-mark practical questions in SEE!
+---
+
+=== CNP Lab Manual BEC702 (2025-26) — Scribd ===
+URL: https://www.scribd.com/document/1061477842/Cnp-Lab-Manual-Bec702-2025-26
+Source: Scribd
+Type: Lab Manual
+Module Coverage: BEC702 Practical Experiments
+Notes: Online alternative copy on Scribd.
+---
+
+=== GitHub VTU CN Lab Programs Reference ===
+URL: https://github.com/qwertyhup/cnlabprograms
+Source: GitHub (qwertyhup/cnlabprograms)
+Type: Source Code Repository (CSE CN Lab Reference)
+Module Coverage: NS2 & C programs (reference)
+Notes: Originally tailored for 5th-sem CSE CN lab; overlapping C/NS2 programs (CRC-CCITT, Distance Vector, Leaky Bucket, NS2 p2p/TCP/UDP) serve as cross-reference alongside the SJCIT BEC702 lab manual.
+---
+
+--------------------------------------------------------------------------------
+SECTION 3: TEXTBOOKS & ONLINE PORTALS / SUPPLEMENTARY LINKS
+--------------------------------------------------------------------------------
+
+=== Prescribed & Reference Textbooks (VTUSync Textbooks Portal) ===
+URL: https://vtusync.in/computer-networks-protocols-bec702-textbook/
+Source: VTUSync
+Type: Textbooks (Google Drive PDFs)
+Module Coverage: Complete Syllabus + Reference Books
+Notes: Verified Drive file titles from VTUSync BEC702 Textbooks page:
+1. [OFFICIAL TEXTBOOK] Behrouz A. Forouzan — Data Communications and Networking, 5th Edition:
+   https://drive.google.com/file/d/1fSP8aAhlQ5MuK9Im97cPNJLKE7UsuNv_/view
+2. [REF BOOK #1] Andrew S. Tanenbaum — Computer Networks (4th Ed):
+   https://drive.google.com/file/d/1nxsHlxQmwIqFZvIa6IxrufiljvUJvkd_/view
+3. [REF BOOK #2] James F. Kurose & Keith W. Ross — Computer Networking: A Top-Down Approach (8th Ed):
+   https://drive.google.com/file/d/1r_D--T8SLb28LdQHVoqb78y49Dcg4hC2/view
+4. [EXTRA REFERENCE] William Stallings — Data and Computer Communications:
+   https://drive.google.com/file/d/1ebTZypom9q3SdhXo0Crkwc5NEXKpCiXT/view
+(Alternative Mega mirror via AZDocuments 18EC71: https://mega.nz/file/KaY3FaSC#6W1KRpNUynXREjfiBX7fK9J4p33uTaGuLKKPSAtiucY)
+---
+
+=== Scribd BEC702 Handwritten / Simplified Module 1 Notes ===
+URL: https://www.scribd.com/document/982498665/VTU-BEC702-Module1-Simplified-Notes
+Source: Scribd
+Type: Online Notes
+Module Coverage: Module 1
+Notes: Also see https://www.scribd.com/document/923437606/BEC702-Mod-1 for an additional Module 1 upload.
+---
+
+=== [OLDER / PARALLEL SCHEMES] Relevant Notes Portals (18EC71, 21EC53, BCS502) ===
+URL: https://www.azdocuments.in/2021/12/computer-networks-18ec71.html
+Source: AZDocuments / VTUPulse / VTUGuru
+Type: Older & Parallel Scheme Notes (Reference Only)
+Module Coverage: Modules 1 to 5
+Notes: Useful for alternate explanations/worked problems, clearly labeled by scheme:
+- AZDocuments 18EC71 (2018 Scheme ECE): https://www.azdocuments.in/2021/12/computer-networks-18ec71.html
+  (GDrive M1–M5: 1wqlSYYCKTEPFZZdBB5PMLB-HQGj-OHgR, 1Nei6o2IpkowoNZ76BPBkAD8jf_0CAHj1, 1l-clJ_oFFUTMT687erd6RuUyaVNXZOFU, 12OOX4FnzV2cIaEh4zNdhWfGDIciY4rJe, 1KgiCurBdT-3ImPXDzwDJ0_DvMOGZpHP4)
+- VTUPulse 18EC71 (2018 Scheme ECE): https://vtupulse.com/cbcs-ece-notes/18ec71-computer-networks-vtu-cbcs-notes/
+- Scribd 18EC71 Mod 2 by Prof. Nadeem Pasha: https://www.scribd.com/document/578918756/Computer-Networks-Module-2-18EC71-Prof-Nadeem-Pasha
+- VTUGuru 21EC53 Mod 4 (2021 Scheme ECE): https://vtuguru.com/21-scheme-computer-communication-networks-21ec53-module-4-notes/
+- AZDocuments BCS502 (2022 Scheme CSE): https://www.azdocuments.in/2025/12/computer-networks-bcs502.html
+- VTUCircle BCS502 (2022 Scheme CSE): https://vtucircle.com/computer-networks-bcs502/
+---

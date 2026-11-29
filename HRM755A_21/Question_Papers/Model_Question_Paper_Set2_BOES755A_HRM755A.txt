@@ -1,0 +1,118 @@
+================================================================================
+CURATED MODEL QUESTION PAPER - SET 2 (VTU 2022 SCHEME OEC PATTERN)
+================================================================================
+USN: [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]          Course Code: BOES755A / HRM755A
+
+          Seventh Semester B.E. / B.Tech. Degree Examination
+            HUMAN RESOURCE MANAGEMENT (Open Elective)
+                        (2022 Scheme)
+
+Time: 3 Hrs.                                                    Max. Marks: 100
+
+Note: 1. Answer any FIVE full questions, choosing ONE full question from each module.
+      2. M: Marks, L: Bloom's Level, C: Course Outcomes.
+      3. Marks scored will be scaled down proportionately to 50 for SEE.
+
+================================================================================
+                                MODULE - 1
+================================================================================
+Q.01  a) Discuss the Harvard Model and Michigan (Fombrun) Model of
+         Human Resource Management.                                 [07 M | L2 | CO1]
+      b) Explain Job Design techniques: Job Simplification, Job
+         Rotation, Job Enlargement, and Job Enrichment.             [07 M | L2 | CO1]
+      c) Outline the core competencies and ethical responsibilities
+         required of a modern HR Manager.                           [06 M | L2 | CO1]
+
+                                  OR
+
+Q.02  a) Explain Role Analysis and explain why Job Analysis is called
+         the cornerstone of all HR functions.                       [07 M | L3 | CO1]
+      b) Draft a sample Job Description (JD) and Job Specification
+         (JS) for a Graduate Engineer Trainee (ECE/IT).             [07 M | L3 | CO1]
+      c) Explain the internal and external environmental factors
+         influencing HRM practices in India.                        [06 M | L2 | CO1]
+
+================================================================================
+                                MODULE - 2
+================================================================================
+Q.03  a) Explain the quantitative and qualitative techniques of HR
+         Demand Forecasting (Ratio-Trend, Work Study, Delphi) and
+         HR Supply Forecasting (Markov Analysis, Replacement Charts).[08 M | L2 | CO2]
+      b) Discuss modern/emerging approaches to Recruitment (e-Recruitment,
+         Social Recruiting, Gamification, Employee Referrals).      [06 M | L2 | CO2]
+      c) Explain Reliability and Validity in Selection Tests. Why
+         are Psychometric tests increasingly used by tech firms?    [06 M | L3 | CO2]
+
+                                  OR
+
+Q.04  a) Differentiate between Recruitment and Selection ("Positive vs
+         Negative Process"). Discuss factors affecting recruitment. [07 M | L2 | CO2]
+      b) Explain the importance of Group Discussions (GD) and
+         Structured Behavioral Interviews in campus placements.     [07 M | L3 | CO2]
+      c) Explain Placement and discuss common barriers to effective
+         selection and how to overcome them.                        [06 M | L2 | CO2]
+
+================================================================================
+                                MODULE - 3
+================================================================================
+Q.05  a) Describe Vestibule Training, Case Study, Role Playing, and
+         In-Basket Exercise as Off-the-Job training methods.        [08 M | L2 | CO3]
+      b) Explain how an HR department designs a Training Budget and
+         calculates Training Return on Investment (ROI).            [06 M | L3 | CO3]
+      c) Discuss On-the-Job techniques: Apprenticeship, Coaching,
+         Mentoring, and Job Instruction Training (JIT).             [06 M | L2 | CO3]
+
+                                  OR
+
+Q.06  a) A software company launches a 2-week Python & Cloud training
+         program for 50 engineers. Apply Kirkpatrick's 4-Level
+         Model to design an evaluation plan for this program.       [08 M | L3 | CO3]
+      b) Explain Sensitivity Training (T-Group) and Simulation /
+         Management Games in executive development.                 [06 M | L2 | CO3]
+      c) List the essential principles of adult learning (Andragogy)
+         and conditions for effective training transfer.            [06 M | L2 | CO3]
+
+================================================================================
+                                MODULE - 4
+================================================================================
+Q.07  a) Explain Traditional methods of Performance Appraisal:
+         Graphic Rating Scales, Paired Comparison, Forced
+         Distribution, and Critical Incident method.                [08 M | L2 | CO4]
+      b) What is Behaviorally Anchored Rating Scales (BARS)? Explain
+         the steps in constructing BARS and its advantages.         [06 M | L3 | CO4]
+      c) Distinguish between Career Planning and Succession Planning.
+         Why is Succession Planning critical for leadership roles?  [06 M | L2 | CO4]
+
+                                  OR
+
+Q.08  a) Explain Assessment Centers and Potential Appraisal. How do
+         they help identify future managers?                        [07 M | L2 | CO4]
+      b) Explain the Appraisal Feedback Interview process (Tell-and-Sell,
+         Tell-and-Listen, Problem-Solving approaches).              [07 M | L2 | CO4]
+      c) Write short notes on: (i) 720-Degree Appraisal, and
+         (ii) Voluntary Retirement Scheme (VRS) & Right-sizing.     [06 M | L2 | CO4]
+
+================================================================================
+                                MODULE - 5
+================================================================================
+Q.09  a) What is Job Evaluation? Explain Point Rating and Factor
+         Comparison methods of job evaluation.                      [07 M | L2 | CO5]
+      b) Explain Individual and Group Incentive Plans (Taylor's
+         Differential Piece Rate, Halsey Plan, Rowan Plan, Scanlon
+         Plan). Calculate earnings under Halsey and Rowan plans if
+         Standard Time = 10 hrs, Time Taken = 8 hrs, Rate = Rs.100/hr.[08 M | L3 | CO5]
+      c) Discuss the concept of HR Accounting and mention its major
+         methods (Historical Cost, Replacement Cost, Lev & Schwartz).[05 M | L2 | CO5]
+
+                                  OR
+
+Q.10  a) Explain Statutory and Non-Statutory Employee Welfare
+         facilities under Indian Labour Laws (Factories Act 1948).  [07 M | L2 | CO5]
+      b) Define Industrial Discipline. Explain McGregor's "Red Hot
+         Stove Rule" and the steps in handling a difficult employee.[06 M | L2 | CO5]
+      c) Explain Trade Unions, Collective Bargaining process, and
+         Managing Multi-Generational Workforces & Diversity (DEI).  [07 M | L3 | CO5]
+
+================================================================================
+(Note: Complete solved answers are in Solutions/Model_Question_Paper_Set2_Solutions.txt)
+================================================================================

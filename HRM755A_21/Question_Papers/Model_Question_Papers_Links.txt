@@ -1,0 +1,61 @@
+# Model Question Papers Links for Human Resource Management (BOES755A / HRM755A - VTU 2022 Scheme)
+# Note: VTU has not published an official BOES755A or BAU755C model paper PDF on vtu.ac.in,
+# vtucore.in, vtusync.in, vtuadda.com, vtuwise.in, or vtumate.in as of Nov 2026.
+# Curated VTU 2022-scheme OEC-pattern Model Question Papers (Set 1 & Set 2) are included
+# directly in this folder, along with verified online VTU HRM model/exam paper links below.
+
+=== VTU Official B.E. / B.Tech Model Question Papers Portal ===
+URL: https://vtu.ac.in/en/model-question-paper-b-e-b-tech-b-arch/
+Source: Visvesvaraya Technological University (vtu.ac.in)
+Type: Official Model Question Papers Repository
+Module Coverage: All Modules (UG 2022 Scheme Reference)
+Notes: Checked all listed 2022-scheme PDFs under vtu.ac.in/pdf/QP/; 7th-semester 755-series OEC model papers are not yet uploaded here. Useful to verify official VTU 2022-scheme 20-mark/module formatting (e.g., BAU613A, BIP515A, 20MBA11-16).
+---
+
+=== Curated Model Question Paper Set 1 (BOES755A / HRM755A - 2022 Scheme OEC Pattern) ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Question_Papers/Model_Question_Paper_Set1_BOES755A_HRM755A.txt
+Source: Local Curated Resource (based on VTU 2022 OEC Blueprint & Past VTU Papers)
+Type: Model Question Paper (With Full Solutions in Solutions/Model_Question_Paper_Set1_Solutions.txt)
+Module Coverage: Modules 1 to 5 (Q1-Q10, 100 Marks, 3 Hours)
+Notes: Strictly follows the VTU 2022 Scheme B.E. Open Elective pattern (2 questions per module, answer 5 choosing 1 from each module, Bloom's Taxonomy L1-L4 & CO1-CO5).
+---
+
+=== Curated Model Question Paper Set 2 (BOES755A / HRM755A - 2022 Scheme OEC Pattern) ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Question_Papers/Model_Question_Paper_Set2_BOES755A_HRM755A.txt
+Source: Local Curated Resource (based on VTU 2022 OEC Blueprint & Past VTU Papers)
+Type: Model Question Paper (With Full Solutions in Solutions/Model_Question_Paper_Set2_Solutions.txt)
+Module Coverage: Modules 1 to 5 (Q1-Q10, 100 Marks, 3 Hours)
+Notes: Covers complementary high-probability topics (Job Design, Markov/Ratio Forecasting, Psychometric Tests, ADDIE, BARS, 720-degree, Halsey/Rowan Incentives, IDA 1947, HR Audit, Green HRM & People Analytics).
+---
+
+=== VTU MBA Model Question Papers Portal (2020 & 2018 Scheme Reference) ===
+URL: https://www.vturesource.com/vtu-mba-model-question-papers/
+Source: Vturesource (vturesource.com)
+Type: Model Question Papers
+Module Coverage: Management / MBA Core Reference
+Notes: Houses VTU MBA model question paper PDFs showing VTU management question styles and mark splits.
+---
+
+=== HRM Model Exam Questions and Answers (Practice Paper) ===
+URL: https://www.scribd.com/document/733526706/HRM-Model-Exam-Questions-and-Answers
+Source: Scribd (scribd.com)
+Type: Model Question Paper & Answers
+Module Coverage: Modules 1 to 5 (Recruitment, Selection, Training, Compensation, Management Functions)
+Notes: Practice model questions with answers useful for quick self-testing; requires Scribd view/account.
+---
+
+=== Human Resource Management Question Bank (Unit-by-Unit) ===
+URL: https://www.scribd.com/document/893153330/Human-Resource-Management-Question-Bank
+Source: Scribd (scribd.com)
+Type: Question Bank / Model Questions
+Module Coverage: Modules 1 to 5
+Notes: Covers definitions, functions, HRM models, strategic HRM, appraisal, and current trends.
+---
+
+=== VTU 2022 Scheme Portals Checked for 755A/BOES755A ===
+URL: https://vtucore.in/ | https://vtusync.in/ | https://vtuadda.com/ | https://vtuwise.in/ | https://www.vtumate.in/subjects/
+Source: VTU Student Resource Portals
+Type: Portal Verification Reference
+Module Coverage: 2022 Scheme 7th Semester OECs
+Notes: All five portals were checked directly during research. They currently host technical OECs (e.g., BEC755A, BEE755B, BCV755B, BME755A) and do not yet host BOES755A/HRM755A or BAU755C pages.
+---

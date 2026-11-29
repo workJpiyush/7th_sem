@@ -1,0 +1,226 @@
+================================================================================
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY (VTU), BELAGAVI
+2022 SCHEME (CBCS) — OFFICIAL SYLLABUS
+================================================================================
+
+Course Title          : COMPUTER NETWORKS & PROTOCOLS
+Course Code           : BEC702 (Cross-listed on SEE papers as BEC702 / BTE702)
+Course Type           : IPCC (Integrated Professional Core Course)
+Semester / Branch     : VII Semester, B.E. Electronics & Communication Engineering
+Credits               : 04
+Teaching Hours/Week   : 3 : 0 : 2 : 0 (L : T : P : S)
+Total Pedagogy Hours  : 40 Hours Theory + 13 Lab Slots
+CIE Marks             : 50 (Theory: 30 + Practical: 20)
+SEE Marks             : 50 (Exam conducted for 100 marks, scaled down to 50)
+Total Marks           : 100
+Exam Duration         : 03 Hours
+RBT Levels            : L1, L2, L3
+
+Official Source PDFs (saved in this folder):
+- VTU_2022_7th_Sem_ECE_Official_Scheme.pdf   (https://vtu.ac.in/pdf/2022_3to8/7ecesch.pdf)
+- VTU_2022_7th_Sem_ECE_Official_Syllabus.pdf (https://vtu.ac.in/pdf/2022_3to8/7ecesyll.pdf)
+- BEC702_Official_Syllabus_2022_Scheme.pdf   (Extracted pages 6–10 from official syllabus)
+
+================================================================================
+COURSE OBJECTIVES
+================================================================================
+This course will enable students to:
+1. Understand the layering architecture of OSI reference model and TCP/IP protocol suite.
+2. Understand the protocols associated with each layer.
+3. Learn the different networking architectures and their representations.
+4. Learn the various routing techniques and the transport layer services.
+
+================================================================================
+DETAILED THEORY SYLLABUS (MODULE-WISE)
+(Section numbers in parentheses refer to Forouzan, 5th Edition)
+================================================================================
+
+--------------------------------------------------------------------------------
+MODULE 1: Introduction, Network Models & Data-Link Layer Intro
+--------------------------------------------------------------------------------
+- Introduction:
+  * Data communication: Components, Data representation, Data flow.
+  * Networks: Network criteria, Physical Structures.
+  * Network types: LAN, WAN, Switching, The Internet.
+- Network Models:
+  * TCP/IP Protocol Suite: Layered Architecture, Layers in TCP/IP suite,
+    Description of layers, Encapsulation and Decapsulation, Addressing,
+    Multiplexing and Demultiplexing.
+  * The OSI Model: OSI Versus TCP/IP.
+- Data-Link Layer: Introduction:
+  * Nodes and Links, Services, Two Categories of link, Sublayers.
+  * Link Layer addressing: Types of addresses, ARP.
+[Text Book Sections: 1.1, 1.2, 1.3.1 to 1.3.4, 2.2, 2.3, 9.1, 9.2.1, 9.2.2]
+Teaching-Learning Process: Chalk and Talk, YouTube videos | RBT Level: L1, L2, L3
+
+--------------------------------------------------------------------------------
+MODULE 2: Data Link Control, MAC, Connecting Devices & Wired/Wireless LANs
+--------------------------------------------------------------------------------
+- Data Link Control (DLC) services:
+  * Framing, Flow and Error Control.
+- Media Access Control (MAC):
+  * Random Access: ALOHA, CSMA, CSMA/CD, CSMA/CA.
+- Connecting Devices:
+  * Hubs, Switches.
+  * Virtual LANs (VLANs): Membership, Configuration, Communication between
+    Switches, Advantages.
+- Wired and Wireless LANs:
+  * Ethernet Protocol, Standard Ethernet.
+  * Introduction to wireless LAN: Architectural Comparison, Characteristics,
+    Access Control.
+[Text Book Sections: 11.1, 12.1, 13.1, 13.2.1 to 13.2.5, 15.1, 17.1, 17.2]
+Teaching-Learning Process: Chalk and Talk, YouTube videos | RBT Level: L1, L2, L3
+
+--------------------------------------------------------------------------------
+MODULE 3: Network Layer, IPv4/IPv6 & Unicast Routing
+--------------------------------------------------------------------------------
+- Network Layer:
+  * Introduction, Network Layer services: Packetizing, Routing and Forwarding,
+    Other services.
+  * Packet Switching: Datagram Approach, Virtual Circuit Approach.
+  * IPv4 Addresses: Address Space, Classful Addressing, Classless Addressing,
+    DHCP, Network Address Resolution (NAT).
+- Network Layer Protocols:
+  * Internet Protocol (IP): Datagram Format, Fragmentation, Options, Security
+    of IPv4 Datagrams.
+  * IPv6 addressing and Protocol.
+- Unicast Routing:
+  * Introduction, Routing Algorithms: Distance Vector Routing, Link State
+    Routing, Path Vector Routing.
+[Text Book Sections: 18.1 (excluding 18.1.3), 18.2, 18.4, 19.1, 20.1, 20.2,
+ 22.1 and 22.2]
+Teaching-Learning Process: Chalk and Talk, YouTube videos | RBT Level: L1, L2, L3
+
+--------------------------------------------------------------------------------
+MODULE 4: Transport Layer, UDP & TCP
+--------------------------------------------------------------------------------
+- Transport Layer:
+  * Introduction: Transport Layer Services, Connectionless and Connection-
+    oriented Protocols.
+  * Transport Layer Protocols: Simple protocol, Stop-and-Wait protocol,
+    Go-Back-N Protocol, Selective Repeat protocol, Piggybacking.
+- Transport-Layer Protocols in the Internet:
+  * User Datagram Protocol (UDP): User Datagram, UDP Services, UDP Applications.
+  * Transmission Control Protocol (TCP): TCP Services, TCP Features, Segment,
+    Connection, State Transition diagram, Windows in TCP, Error control,
+    TCP congestion control.
+[Text Book Sections: 23.1, 23.2.1, 23.2.2, 23.2.3, 23.2.4, 23.2.5, 24.2,
+ 24.3.1, 24.3.2, 24.3.3, 24.3.4, 24.3.6, 24.3.8, 24.3.9]
+Teaching-Learning Process: Chalk and Talk, YouTube videos | RBT Level: L1, L2, L3
+
+--------------------------------------------------------------------------------
+MODULE 5: Application Layer & Quality of Service (QoS)
+--------------------------------------------------------------------------------
+- Application Layer:
+  * Introduction: Providing services, Application-layer paradigms.
+  * Standard Client-Server Protocols:
+    - Hyper Text Transfer Protocol (HTTP)
+    - FTP: Two connections, Control Connection, Data Connection
+    - Electronic Mail: Architecture
+    - Domain Name System (DNS): Name space, DNS in Internet, Resolution,
+      DNS Messages, Registrars, DDNS, Security of DNS
+- Quality of Service (QoS)
+  [Syllabus lists sections 30.1, 30.2: Data-flow characteristics and
+   Traffic/Flow control to improve QoS]
+[Text Book Sections: 25.1, 26.1.2, 26.2, 26.3, 26.6, 30.1, 30.2]
+Teaching-Learning Process: Chalk and Talk, YouTube videos | RBT Level: L1, L2, L3
+
+================================================================================
+PRACTICAL COMPONENT OF IPCC (12 EXPERIMENTS)
+================================================================================
+
+PART A: Simulation Experiments (Using NS2 / NS3 / OPNET / NCTUNS / NetSim /
+        QualNet or any other equivalent tool)
+--------------------------------------------------------------------------------
+1. Implement a point-to-point network with four nodes and duplex links between
+   them. Analyze the network performance by setting the queue size and varying
+   the bandwidth.
+2. Implement a four-node point-to-point network with links n0-n2, n1-n2 and
+   n2-n3. Apply TCP agent between n0-n3 and UDP between n1-n3. Apply relevant
+   applications over TCP and UDP agents changing the parameter and determine
+   the number of packets sent by TCP/UDP.
+3. Implement Ethernet LAN using n (6-10) nodes. Compare the throughput by
+   changing the error rate and data rate.
+4. Implement Ethernet LAN using n nodes and assign multiple traffic to the
+   nodes and obtain congestion window for different sources/destinations.
+5. Implement ESS with transmission nodes in Wireless LAN and obtain the
+   performance parameters.
+6. Implementation of Link state routing algorithm.
+
+PART B: Programming Experiments (Using C / C++ etc.)
+--------------------------------------------------------------------------------
+7. Write a program for an HDLC frame to perform the following:
+   i) Bit stuffing   ii) Character stuffing.
+8. Write a program for distance vector algorithm to find suitable path for
+   transmission.
+9. Implement Dijkstra's algorithm to compute the shortest routing path.
+10. For the given data, use CRC-CCITT polynomial to obtain CRC code.
+    Verify the program for the cases: i) without error   ii) with error.
+11. Implementation of Stop and Wait Protocol and Sliding Window Protocol.
+12. Write a program for congestion control using leaky bucket algorithm.
+
+================================================================================
+COURSE OUTCOMES (COs)
+================================================================================
+At the end of the course the student will be able to:
+CO1: Understand the concepts of networking thoroughly.
+CO2: Identify the protocols and services of different layers.
+CO3: Distinguish the basic network configurations and standards associated with
+     each network.
+CO4: Discuss and analyze the various applications that can be implemented on
+     networks.
+
+================================================================================
+ASSESSMENT DETAILS (CIE & SEE FOR IPCC)
+================================================================================
+Weightage: CIE = 50% (50 Marks) | SEE = 50% (50 Marks, scaled from 100)
+
+Minimum Marks to Qualify / Pass:
+- CIE Minimum (to be eligible for SEE):
+  * Theory Component: 12 / 30 (40%)
+  * Practical Component: 08 / 20 (40%)
+  * Total CIE Minimum: 20 / 50 (40%)
+- SEE Minimum: 35 / 100 (35%, scaled down to 18 / 50)
+- Overall Passing Minimum (CIE + SEE): 40 / 100 (40%)
+
+CIE for Theory Component (30 Marks):
+- Two Tests of 20 marks each (1 hour duration):
+  * Test 1 at end of 5th week; Test 2 at end of 10th week.
+- Two Assignments of 10 marks each:
+  * Assignment 1 at end of 4th week; Assignment 2 at end of 9th week.
+- Scaled-down marks of two tests and two assignments = 30 marks.
+
+CIE for Practical Component (20 Marks):
+- Continuous evaluation of every lab experiment/report (10 marks per experiment,
+  all experiments added and scaled down to 15 marks).
+- End-of-semester Lab Test at end of 15th week / after completion of all
+  experiments (duration 03 hours, conducted for 50 marks, scaled down to 05 marks).
+- Total Practical CIE = 15 + 5 = 20 marks.
+
+SEE Question Paper Pattern (Important IPCC Rule):
+- Duration: 03 Hours | Max Marks: 100 (scaled to 50).
+- Total 10 full questions (20 marks each): 2 questions from each module
+  (with a maximum of 3 sub-questions, mixing topics under that module).
+- Students answer 5 full questions, choosing ONE full question from each module.
+- PRACTICAL QUESTIONS IN THEORY SEE: Although the lab portion is evaluated
+  under CIE only, questions from the practical component ARE included in the
+  Theory SEE question paper — maximum of 4/5 questions from the practical
+  component, totaling not more than 20 marks. (Observed directly in the
+  Dec.2025/Jan.2026 VTU paper: C programs for Bit Stuffing [5M], Byte Stuffing
+  [5M], and Distance Vector Routing [10M] totaled 20 marks.)
+
+================================================================================
+SUGGESTED LEARNING RESOURCES
+================================================================================
+Text Book:
+- Behrouz A. Forouzan, "Data Communications and Networking", 5th Edition,
+  McGraw Hill, 2016, ISBN: 1-25-906475-3.
+
+Reference Books:
+1. A. S. Tanenbaum, "Computer Networks", 4th Edition, PHI, 2003.
+2. James J. Kurose & Keith W. Ross, "Computer Networks" (A Top-Down Approach),
+   Pearson Education, 2013, ISBN: 0-273-76896-4.
+3. Wayne Tomasi, "Introduction to Data Communication and Networking",
+   Pearson Education, 2007, ISBN: 0130138282.
+   (Note: Printed with typo "Wayarles Tomasi" in official VTU syllabus PDF.)
+================================================================================

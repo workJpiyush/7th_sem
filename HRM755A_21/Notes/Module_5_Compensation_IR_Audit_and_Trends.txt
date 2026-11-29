@@ -1,0 +1,170 @@
+================================================================================
+MODULE 5 NOTES: COMPENSATION, INDUSTRIAL RELATIONS, HR AUDIT & EMERGING TRENDS
+Subject: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+Primary References: K. Aswathappa (HRM Text & Cases), Gary Dessler (HRM)
+================================================================================
+
+1. COMPENSATION MANAGEMENT: OBJECTIVES & COMPONENTS
+--------------------------------------------------------------------------------
+* Definition: Compensation refers to all forms of financial returns and tangible
+  services and benefits employees receive as part of an employment relationship.
+* Objectives: Attract talent, retain high performers, ensure Internal Equity (fairness
+  across roles inside firm) and External Equity (competitive with market), control
+  labor costs, and comply with statutory wage laws.
+
+Components of Pay Structure in India (Direct vs. Indirect Compensation):
+  +-----------------------------------------------------------------------------+
+  |                         TOTAL COMPENSATION (CTC)                            |
+  +-------------------------------------+---------------------------------------+
+  |       DIRECT COMPENSATION           |        INDIRECT COMPENSATION          |
+  | (Cash / Financial Payments)         | (Benefits, Perks & Social Security)   |
+  +-------------------------------------+---------------------------------------+
+  | - Basic Salary / Base Wage          | - Provident Fund (EPF) & Pension      |
+  | - Dearness Allowance (DA)           | - Gratuity (Payment of Gratuity Act)  |
+  | - House Rent Allowance (HRA)        | - ESI (Employee State Insurance)      |
+  | - Conveyance / Medical Allowances   | - Group Health & Life Insurance       |
+  | - Performance Incentives & Bonus    | - Paid Leaves (EL, CL, SL, Maternity) |
+  | - Profit Sharing & Commissions      | - Perquisites (Car, Housing, Club,    |
+  | - ESOPs (Employee Stock Options)    |   Subsidized Canteen, Laptop/Mobile)  |
+  +-------------------------------------+---------------------------------------+
+
+Factors Influencing Compensation:
+* Internal: Job evaluation worth, company ability to pay, business strategy, productivity.
+* External: Labor market demand/supply, prevailing industry rates, cost of living (CPI),
+  trade union bargaining power, statutory minimums (Minimum Wages Act).
+
+2. JOB EVALUATION & INCENTIVE PLANS
+--------------------------------------------------------------------------------
+* Job Evaluation: Systematic process of determining the relative worth of jobs inside
+  an organization to establish a fair, internally equitable pay structure. (Note: Job
+  evaluation evaluates the JOB, whereas Performance Appraisal evaluates the PERSON).
+
+Four Major Methods of Job Evaluation:
+A. Non-Analytical (Qualitative):
+   1. Ranking Method: Whole jobs ranked from highest to lowest worth (simple, small firms).
+   2. Job Grading / Classification: Pre-defined grades/classes created; jobs slotted
+      into matching grade descriptions (e.g., govt civil service grades).
+B. Analytical (Quantitative):
+   3. Point Rating Method (Most Widely Used): Jobs broken into compensable factors
+      (Skill, Effort, Responsibility, Working Conditions), each assigned weighted points;
+      total points determine pay grade.
+   4. Factor Comparison Method: Ranks key "benchmark" jobs factor-by-factor and assigns
+      monetary values to each factor.
+
+Wage & Incentive Plans:
+* Time-Rate vs. Piece-Rate: Time-rate pays per hour/month (good for quality/R&D);
+  Piece-rate pays per unit produced (good for standardized repetitive output).
+* Individual Incentive Plans:
+  1. Taylor's Differential Piece Rate: Two rates — lower piece rate below standard
+     output, higher piece rate at/above standard output.
+  2. Halsey 50-50 Plan: Guaranteed base hourly pay + bonus of 50% of time saved:
+     Earnings = (T x R) + 0.50 * (S - T) * R
+  3. Rowan Plan: Bonus proportional to % of time saved (caps excessive speed/risk):
+     Earnings = (T x R) + [(S - T) / S] * (T x R)
+     (Where S = Standard Time, T = Time Taken, R = Hourly Wage Rate).
+* Group / Organization-Wide Incentives:
+  - Scanlon Plan (labor-cost savings shared between company and employees + suggestion
+    committees), Profit Sharing, Gainsharing, and ESOPs (long-term ownership alignment).
+
+3. INDUSTRIAL RELATIONS (IR), TRADE UNIONS & COLLECTIVE BARGAINING
+--------------------------------------------------------------------------------
+* Industrial Relations (IR): Complex interrelations among workers, management, and
+  government concerning terms of employment, workplace harmony, and dispute resolution.
+* 3 Actors in IR (John Dunlop):
+  1. Workers and their Trade Unions
+  2. Employers / Management and their Associations
+  3. Government & Specialized Regulatory/Judicial Agencies
+
+Five Approaches to Industrial Relations:
+1. Unitary Approach: Firm viewed as one harmonious family with shared goals; conflict
+   seen as irrational or caused by troublemakers.
+2. Pluralist Approach: Organization has competing interest groups (management & unions)
+   with legitimate differing interests; conflict resolved via collective bargaining.
+3. Marxist / Radical Approach: Views conflict as inherent class struggle between capital
+   (owners) and labor; unions defend workers from exploitation.
+4. Dunlop's Systems Approach: IR as a subsystem governed by Actors, Contexts (tech,
+   market, power), Ideology, and a Web of Rules.
+5. Gandhian Trusteeship Approach: Management acts as trustees of wealth for society
+   and workers; emphasizes truth, non-violence, and mutual cooperation over strikes.
+
+Trade Unions & Collective Bargaining:
+* Why workers join unions: Job security, fair wages, protection from unfair dismissal,
+  collective voice, social belonging.
+* Collective Bargaining: Voluntary negotiation between employer and union representatives
+  to reach a binding Collective Bargaining Agreement (CBA) on wages, hours, & conditions.
+* Worker's Participation in Management (WPM): Works committees, Joint Management Councils,
+  Quality Circles, Worker Directors.
+
+4. EMPLOYEE WELFARE, GRIEVANCES, DISCIPLINE & INDIAN LABOUR LAWS
+--------------------------------------------------------------------------------
+* Employee Welfare:
+  - Statutory Welfare (Legally Mandatory, e.g., Factories Act 1948): Clean drinking
+    water, sanitation, first-aid boxes, washing/restrooms, canteen (>250 workers),
+    creche (>30 women workers), safety officer (>1000 workers).
+  - Non-Statutory (Voluntary): Transport, subsidized housing, education scholarships,
+    recreation/gym, mental wellness counseling.
+
+* Model Grievance Handling Procedure (Escalation Ladder):
+  1. Aggrieved worker submits grievance verbally to Immediate Supervisor (48 hrs reply).
+  2. Unresolved -> Departmental Representative / HOD (3 days reply).
+  3. Unresolved -> Grievance Committee (management + union reps; 7 days).
+  4. Unresolved -> Top Management / CEO (3 days).
+  5. Unresolved -> Voluntary Arbitration / Conciliation under IDA 1947.
+
+* Industrial Discipline & Red Hot Stove Rule (Douglas McGregor):
+  Effective discipline works like touching a hot stove:
+  1. Immediate (burn happens right away)
+  2. Forewarning (heat warns you beforehand = clear written rules)
+  3. Consistent (burns everyone who touches it equally)
+  4. Impersonal (burns without favoritism or personal anger)
+* Handling Difficult Employees: Progressive discipline (Counseling -> Oral warning ->
+  Written warning -> Suspension -> Discharge), EAP (Employee Assistance Programs).
+
+* Industrial Disputes Act (IDA), 1947 - Dispute Settlement Machinery:
+  [Preventive] -> Works Committee (joint management-worker body)
+       |
+       v
+  [Conciliation] -> Conciliation Officer (Govt) -> Board of Conciliation
+       |
+       v
+  [Investigation/Arbitration] -> Court of Inquiry / Voluntary Arbitration (Sec 10A)
+       |
+       v
+  [Adjudication (Binding Legal Award)]:
+    1. Labour Court (individual disputes, dismissals, standing orders)
+    2. Industrial Tribunal (state-level wages, bonus, working conditions)
+    3. National Tribunal (disputes of national importance / multi-state)
+
+* Other Key Indian Labour Laws: Minimum Wages Act 1948, Payment of Wages Act 1936,
+  Employees' Provident Funds Act 1952, Payment of Gratuity Act 1972 (5 yrs continuous
+  service), Maternity Benefit Act (26 weeks paid leave), POSH Act 2013.
+
+5. HR AUDIT & HR ACCOUNTING
+--------------------------------------------------------------------------------
+* HR Audit: Comprehensive, systematic, independent review of an organization's HR
+  policies, procedures, documentation, statutory compliance, and HR effectiveness.
+* Scope: Recruitment records, training ROI, appraisal fairness, pay equity, safety &
+  labor law compliance, attrition analysis.
+* Approaches: Comparative (benchmark vs best firms), Outside Authority, Statistical
+  (metrics/ratios), Compliance (legal check), MBO (audit against HR targets).
+* HR Accounting (HRA): Measuring and reporting the monetary value of human assets.
+  - Methods: Historical Cost, Replacement Cost, Opportunity Cost, Economic Value /
+    Lev & Schwartz Present Value of Future Earnings Model.
+
+6. EMERGING TRENDS IN HRM
+--------------------------------------------------------------------------------
+1. HRIS (Human Resource Information System): Integrated software (Workday, SAP
+   SuccessFactors, Darwinbox) automating payroll, leave, recruitment, and dashboards.
+2. e-HRM & AI in HR: AI resume screening, chatbots for onboarding, automated interview
+   scheduling, predictive attrition models.
+3. People / HR Analytics: Using statistical & ML analytics on workforce data for
+   evidence-based hiring, retention, and productivity decisions.
+4. Hybrid & Remote Work Models: Blending office collaboration with WFH flexibility;
+   requires outcome-based appraisal, digital wellness, & cybersecurity policies.
+5. Managing Multi-Generational Workforce: Harmonizing Baby Boomers, Gen X, Millennials,
+   and Gen Z (who value flexibility, purpose, rapid feedback, & digital tools).
+6. Green HRM: Eco-friendly HR practices—paperless onboarding, remote work reducing
+   commute carbon footprint, green rewards, sustainability training.
+7. Diversity, Equity & Inclusion (DEI) & Gig Workforce: Inclusive hiring across gender/
+   backgrounds and managing gig/freelance/contract talent.
+================================================================================

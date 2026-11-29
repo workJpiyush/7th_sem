@@ -1,0 +1,188 @@
+================================================================================
+MODULE 1 NOTES: INTRODUCTION TO HRM & JOB ANALYSIS
+Subject: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+Primary References: K. Aswathappa (HRM Text & Cases), Gary Dessler (HRM)
+================================================================================
+
+1. MEANING AND DEFINITIONS OF HRM
+--------------------------------------------------------------------------------
+* Meaning: Human Resource Management (HRM) is the process of acquiring, training,
+  appraising, and compensating employees, and of attending to their labor relations,
+  health and safety, and fairness concerns.
+* Gary Dessler's Definition:
+  "Human Resource Management is the policies and practices involved in carrying out
+  the 'people' or human resource aspects of a management position, including
+  recruiting, screening, training, rewarding, and appraising."
+* Edwin Flippo's Definition:
+  "HRM is planning, organizing, directing, and controlling of the procurement,
+  development, compensation, integration, maintenance, and separation of human
+  resources to the end that individual, organizational, and social objectives are
+  accomplished."
+
+2. NATURE, SCOPE, AND OBJECTIVES OF HRM
+--------------------------------------------------------------------------------
+A. Nature of HRM:
+1. Pervasive Force: Present in all enterprises and at every level of management.
+2. People-Oriented: Deals with human beings individually and in groups.
+3. Action-Oriented: Focuses on solving people problems through rational policies.
+4. Continuous Function: Not a one-time activity; ongoing throughout the employee
+   lifecycle.
+5. Development-Oriented: Aims at unlocking latent employee potential.
+6. Integrating Mechanism: Harmonizes organizational goals with employee aspirations.
+7. Multidisciplinary: Draws from psychology, sociology, economics, and labor law.
+
+B. Scope of HRM (Three Pillars - Indian Institute of Personnel Management):
+1. Personnel Aspect: Manpower planning, recruitment, selection, placement, transfer,
+   promotion, training & development, layoff, remuneration, productivity.
+2. Welfare Aspect: Working conditions and amenities (canteens, creches, rest rooms,
+   housing, transport, medical aid, education, health & safety).
+3. Industrial Relations Aspect: Union-management relations, joint consultation,
+   collective bargaining, grievance handling, disciplinary actions, dispute settlement.
+
+C. Objectives of HRM (Four Categories - Aswathappa):
+1. Societal Objectives: Be ethically and socially responsible to society's needs and
+   challenges (legal compliance, equal employment opportunity, CSR).
+2. Organizational Objectives: Assist the organization in achieving its primary goals
+   (higher productivity, talent retention, cost efficiency).
+3. Functional Objectives: Maintain the HR department's contribution at an appropriate
+   level suited to organizational needs.
+4. Personal Objectives: Assist employees in achieving personal goals (career growth,
+   fair pay, work-life balance, job satisfaction) so they stay motivated.
+
+3. EVOLUTION OF HRM & PERSONNEL MANAGEMENT vs. HRM
+--------------------------------------------------------------------------------
+Evolution Stages:
+1. Commodity Concept (Pre-1900): Labor treated as a commodity bought and sold.
+2. Factor of Production Concept (Taylor's Scientific Management): Workers treated like
+   machine parts optimized for efficiency.
+3. Paternalistic / Welfare Concept (1920s-30s): Employers acted as guardians providing
+   basic housing/health facilities.
+4. Humanitarian / Human Relations Concept (1930s-50s, Hawthorne Studies - Elton Mayo):
+   Recognized psychological and social needs of workers.
+5. Behavioral Science Concept (1950s-70s): Maslow, Herzberg, McGregor Theory X/Y.
+6. Human Resource Concept (1980s-90s): Employees viewed as valuable assets/capital.
+7. Strategic & Digital HRM (2000s-Present): HR as strategic business partner, HRIS,
+   AI, People Analytics, Hybrid Work.
+
+Comparison Table: Personnel Management vs. Human Resource Management (VERY IMPORTANT!)
++---------------------------+----------------------------+----------------------------+
+| Dimension                 | Personnel Management (PM)  | Human Resource Mgmt (HRM)  |
++---------------------------+----------------------------+----------------------------+
+| 1. Nature of Approach     | Traditional, reactive      | Modern, proactive, strategic|
+| 2. View of Workforce      | Expense / Cost center      | Valuable Asset / Investment|
+| 3. Focus                  | Rules, procedures, records | Culture, values, commitment|
+| 4. Decision Making        | Slow, centralized, rigid   | Fast, decentralized, agile |
+| 5. Job Design             | Division of labor (narrow) | Teamwork, enrichment       |
+| 6. Pay & Reward           | Job-evaluation & seniority | Performance-linked & skill |
+| 7. Communication          | Indirect (via unions)      | Direct, open, two-way      |
+| 8. Managerial Role        | Routine administrative     | Strategic business partner |
++---------------------------+----------------------------+----------------------------+
+
+HRM vs. HRD (Human Resource Development):
+* HRM is a broader umbrella covering procurement, maintenance, compensation, IR, and
+  development; HRD is a subset/process focused specifically on developing employee
+  competencies, learning, culture, and organizational development (OD).
+
+4. FUNCTIONS OF HRM (MANAGERIAL & OPERATIVE)
+--------------------------------------------------------------------------------
+               +------------------------------------------+
+               |           FUNCTIONS OF HRM               |
+               +------------------------------------------+
+                     |                              |
+                     v                              v
+      +-----------------------------+  +-----------------------------+
+      |    MANAGERIAL FUNCTIONS     |  |     OPERATIVE FUNCTIONS     |
+      +-----------------------------+  +-----------------------------+
+      | 1. Planning                 |  | 1. Procurement (HRP, JA,    |
+      | 2. Organizing               |  |    Recruitment, Selection)  |
+      | 3. Staffing                 |  | 2. Development (Training,   |
+      | 4. Directing / Leading      |  |    MDP, Career Planning)    |
+      | 5. Controlling              |  | 3. Compensation (Job Eval,  |
+      +-----------------------------+  |    Wages, Bonus, Incentives)|
+                                       | 4. Integration/Maintenance  |
+                                       |    (Welfare, Safety, IR)    |
+                                       | 5. Separation & Emerging    |
+                                       |    (Exit, HRIS, Audit)      |
+                                       +-----------------------------+
+
+5. ROLE OF HR MANAGER & LINE vs. STAFF ASPECTS (Dessler)
+--------------------------------------------------------------------------------
+* Line Manager: Has line authority to direct the work of subordinates and achieve core
+  operational goals (e.g., Production Manager, Engineering Lead).
+* Staff Manager: Has staff (advisory) authority to assist and advise line managers in
+  specialized areas (e.g., HR Manager).
+* Line Manager's HR Duties: Placing right person on right job, orienting new hires,
+  training on the job, improving performance, controlling labor costs, ensuring safety.
+* Four Key Roles of HR Manager (Dave Ulrich Model):
+  1. Strategic Partner (aligning HR strategy with business strategy)
+  2. Administrative Expert (re-engineering HR processes, HRIS)
+  3. Employee Champion (listening, engagement, morale)
+  4. Change Agent (managing organizational transformation & culture)
+* HR Competencies: Business acumen, HR technical expertise, communication & empathy,
+  ethical integrity, data/analytics literacy, legal compliance knowledge.
+
+6. MODELS OF HRM (Brief Overview)
+--------------------------------------------------------------------------------
+1. Michigan (Fombrun) Model ("Hard HRM"): Matches HR functions (Selection, Appraisal,
+   Rewards, Development) tightly to corporate strategy; views people as a resource
+   to be aligned with business structure.
+2. Harvard Model (Beer et al., "Soft HRM"): Emphasizes stakeholder interests +
+   situational factors influencing 4 HR policy choices (Employee influence, HR flow,
+   Reward systems, Work systems) -> 4 Cs (Commitment, Competence, Congruence, Cost-
+   effectiveness).
+3. Guest Model: Links HRM practices -> HRM outcomes -> Behavioral outcomes ->
+   Performance outcomes -> Financial outcomes.
+4. Warwick Model (Hendry & Pettigrew): Extends Harvard model by mapping external and
+   internal organizational context driving HR strategy.
+
+7. JOB ANALYSIS: PROCESS, METHODS, JD, JS & ROLE ANALYSIS
+--------------------------------------------------------------------------------
+* Definition (Dessler): Job Analysis is the procedure through which you determine the
+  duties of positions in the organization and the characteristics of the people to
+  hire for them.
+
+* Job Analysis Process (6 Steps):
+  Step 1: Determine how the information will be used (hiring, pay, training).
+  Step 2: Review relevant background info (org charts, process charts, old JDs).
+  Step 3: Select representative positions to analyze.
+  Step 4: Collect job data (using Observation, Interviews, Questionnaires, etc.).
+  Step 5: Verify job data with the worker and immediate supervisor.
+  Step 6: Develop Job Description (JD) and Job Specification (JS).
+
+* Methods of Collecting Job Analysis Data:
+  1. Observation: Analyst watches employee perform tasks (best for manual/repetitive jobs).
+  2. Interview: Individual, group, or supervisor interviews (clarifies hidden duties).
+  3. Questionnaire: Structured checklists (e.g., PAQ - Position Analysis Questionnaire)
+     filled by incumbents; fast and economical for large teams.
+  4. Employee Diary / Log: Worker records daily activities & time spent.
+  5. Technical Conference Method: Expert supervisors define job requirements.
+  6. Critical Incident Technique (CIT): Identifies key behaviors separating high vs.
+     low performers.
+
+* Outcomes of Job Analysis:
+  +---------------------------+---------------------------------------------------+
+  | JOB DESCRIPTION (JD)      | JOB SPECIFICATION (JS)                            |
+  | ("About the Job")         | ("About the Person Required")                     |
+  +---------------------------+---------------------------------------------------+
+  | - Job Title & Code        | - Educational Qualifications                      |
+  | - Location & Reporting to | - Prior Work Experience                           |
+  | - Job Summary             | - Technical & Functional Skills                   |
+  | - Duties & Responsibilities| - Physical & Mental Attributes                   |
+  | - Authority & Tools used  | - Emotional & Interpersonal Traits                |
+  | - Working Conditions      | - Certifications / Licenses required              |
+  +---------------------------+---------------------------------------------------+
+
+* Role Analysis: Focuses not just on static tasks (job) but on the dynamic expectations
+  of all role-set members (boss, peers, subordinates, clients) in modern team structures.
+
+8. JOB DESIGN CONCEPTS
+--------------------------------------------------------------------------------
+* Job Simplification: Breaking work into simple, standardized, repetitive tasks
+  (increases efficiency, risks boredom/monotony).
+* Job Rotation: Systematically moving employees from one job to another at the same
+  level (reduces boredom, develops multi-skilling).
+* Job Enlargement (Horizontal Loading): Adding more tasks of similar difficulty/level
+  to a job (widens scope without increasing authority).
+* Job Enrichment (Vertical Loading - Herzberg): Redesigning jobs to add autonomy,
+  decision-making responsibility, planning, and control (increases intrinsic motivation).
+================================================================================

@@ -1,0 +1,88 @@
+================================================================================
+VTU BEC702 (COMPUTER NETWORKS & PROTOCOLS) — SOLUTIONS & SOLVED GUIDES
+2022 Scheme (VII Semester ECE)
+================================================================================
+
+LOCALLY DOWNLOADED FILES IN THIS FOLDER & RELATED FOLDERS:
+1. Solutions/BEC702_Important_Questions_VTU_Academy.pdf
+   - Verified 15-page handwritten solved Assignment-01 / Important Questions PDF
+     from VTU Academy (Bit stuffing & unstuffing, Character/Byte stuffing &
+     unstuffing, ARP + packet format, TCP/IP protocol suite & logical
+     connections, Physical Topologies: Mesh, Star, Bus, Ring with neat figures).
+2. Notes/Lab_Manuals/BEC702_Lab_Manual_SJCIT_2025-26.pdf
+   - Verified 38-page SJCIT ECE BEC702 Lab Manual (2025-26) containing complete
+     implementations & code for all 12 experiments (NS2/simulation + C/C++
+     programs for Bit/Byte stuffing, Distance Vector, Dijkstra, CRC-CCITT,
+     Stop-and-Wait / Sliding Window, and Leaky Bucket — essential for the up-to-
+     20-mark practical questions in the Theory SEE exam!).
+
+--------------------------------------------------------------------------------
+VERIFIED SOLUTION LINKS (BEC702 & RELEVANT REFERENCE SCHEMES)
+--------------------------------------------------------------------------------
+
+=== VTU Academy BEC702 Handwritten Solved Important Questions PDF (Downloaded) ===
+URL: https://drive.google.com/file/d/1EOQni23o-EGxgAyYfiDyUu3oWu-zkDyb/view
+Source: VTU Academy Google Drive Folder (https://drive.google.com/drive/folders/10sk60zbeZouugq35DioasO0dFXgBpa_H?usp=drive_link)
+Type: Handwritten Solved Assignment / Important Questions PDF (15 pages, 5.4 MB)
+Module Coverage: Modules 1 and 2 (Topologies, TCP/IP layers, ARP, Bit & Character Stuffing)
+Notes: Downloaded locally as Solutions/BEC702_Important_Questions_VTU_Academy.pdf. Includes step-by-step neat diagrams suitable for 10-mark VTU answers.
+---
+
+=== KLS VDIT Haliyal BEC702 Model Question Paper Scheme & Handwritten Solution ===
+URL: https://www.scribd.com/document/923291552/BEC702-PMB
+Source: Scribd (KLS VDIT Haliyal, Dept. of ECE — Faculty Prof. P. M. B.)
+Type: Model Question Paper Scheme & Full Handwritten Solution
+Module Coverage: Modules 1 to 5 (BEC702 2022 Scheme, 2025-26)
+Notes: Starts with the complete 2025-26 BEC702 Model Question Paper followed by faculty-written step-by-step Scheme & Solution with Forouzan diagrams.
+---
+
+=== VTU Academy BEC702 Complete Video Lectures & Paper Solution Playlist ===
+URL: https://www.youtube.com/playlist?list=PL_7hVUUMi3eyxZkQAUGsV7UZ3IcyNF52P
+Source: YouTube — VTU Academy (@VTUAcademy_009)
+Type: Video Solutions, Module Explanations & Passing Package
+Module Coverage: Modules 1 to 5 (BEC702 2022 Scheme)
+Notes: Also see featured videos:
+- https://www.youtube.com/watch?v=05N56qZm5oE (Model Paper / Important Questions)
+- https://www.youtube.com/watch?v=mgS7GykfJRE (BEC702 Passing Package / Module walkthrough)
+Shared Drive folder in video descriptions: https://drive.google.com/drive/folders/10sk60zbeZouugq35DioasO0dFXgBpa_H?usp=drive_link (all PDFs already downloaded locally).
+---
+
+=== [2018 Scheme — 18EC71] March 2022 Question Paper with Full Faculty Solutions ===
+URL: https://www.scribd.com/document/696892701/VTU-Exam-Question-Paper-With-Solution-of-18EC71-Computer-Networks-March-2022-Richa-Tengshe-Eisha-Akanksha-Sharmila-KP
+Source: Scribd (Faculty authors: Richa Tengshe, Eisha Akanksha, Sharmila K P)
+Type: Solved Previous Year Question Paper (26 pages) — 2018 Scheme (18EC71)
+Module Coverage: Modules 1 to 5 (18EC71 March 2022 Paper)
+Notes: Very detailed diagrams and textbook-aligned solutions covering TCP/IP layers & encapsulation, Topologies, ARP, Ethernet, Bit/Byte stuffing, CSMA/CD, Wireless LAN, IPv4/DHCP/NAT, Go-Back-N, UDP/TCP, HTTP/Email/DNS. Exclude any 18EC71-only topics not listed in BEC702 Syllabus/Syllabus.txt.
+---
+
+=== [2018 Scheme — 18EC71] Feb/Mar 2022 Solved Question Paper (TIE) ===
+URL: https://www.scribd.com/document/698569712/18EC71-Solved-Qp-Tie
+Source: Scribd
+Type: Solved Previous Year Question Paper — 2018 Scheme (18EC71)
+Module Coverage: Modules 1 to 5
+Notes: Complete typed/diagrammatic solution guide for the 18EC71 Feb/Mar 2022 VTU examination paper. Cross-check module boundaries against Syllabus/Syllabus.txt.
+---
+
+=== Computer Networks Full Exam Solution Booklet (Part 2 — Concept Reference) ===
+URL: https://www.scribd.com/document/1077595361/CN-Full-Exam-Solution-Part2
+Source: Scribd
+Type: Exam Solution Booklet (5 pages, General / CSE CN Reference)
+Module Coverage: Selected Transport / Network / Application / Delay Q&A
+Notes: Concise 3–7 mark model answers (delay/loss/throughput, persistent vs non-persistent HTTP, TCP/IP stack, SMTP, etc.). Supplementary conceptual reference only.
+---
+
+=== BEC702 Practical Component (12 Lab Programs & Simulations — 20 Marks in SEE) ===
+URL: https://sjcit.ac.in/wp-content/uploads/2026/04/BEC702-Computer-Networks-and-Protocols-Lab.pdf
+Source: S.J.C. Institute of Technology (SJCIT), Dept. of ECE
+Type: Complete Lab Manual & C/Simulation Code Solutions (38 pages)
+Module Coverage: Practical Component Expts 1–12 (Bit/Byte Stuffing, DVR, Dijkstra, CRC-CCITT, Sliding Window, Leaky Bucket, NS2 simulations)
+Notes: Downloaded locally as Notes/Lab_Manuals/BEC702_Lab_Manual_SJCIT_2025-26.pdf. Also mirrored on GitHub for CSE-style C/NS2 lab references: https://github.com/qwertyhup/cnlabprograms
+---
+
+=== EXCLUDED / FLAGGED INCORRECT SEARCH RESULT (DO NOT USE) ===
+URL: https://www.scribd.com/document/1068923526/bec702-model-question-paper-solutions-computer-networks-protocols
+Source: Scribd
+Type: MISLABELED / INCORRECT DOCUMENT
+Module Coverage: N/A
+Notes: WARNING — Inspection of the page text proved this file is actually "Control system (Jnanavikas Institute of Technology)" mis-titled as BEC702 solutions. Do not use.
+---

@@ -1,0 +1,216 @@
+================================================================================
+VTU 2022 SCHEME - SUBJECT OVERVIEW & EXAM PREPARATION GUIDE
+Subject: Human Resource Management (BOES755A / HRM755A)
+Semester: 7th Semester Open Elective | Branch: All Branches (incl. ECE)
+================================================================================
+
+1. HIGH-LEVEL OVERVIEW OF THE SUBJECT
+--------------------------------------------------------------------------------
+Human Resource Management (HRM) is the strategic and coherent approach to managing an
+organization's most valuable asset—its people—who individually and collectively
+contribute to achieving organizational goals. For 7th-semester engineering students
+(such as ECE, CSE, ME, Civil, EEE) entering corporate R&D, IT, manufacturing, or
+management roles, this Open Elective builds essential literacy in how companies hire,
+train, appraise, compensate, motivate, and legally govern employees.
+
+Unlike heavy mathematical or circuit-design engineering subjects, HRM is a conceptual,
+process-oriented, and framework-driven management course. High scores in VTU exams
+depend on:
+  (a) Precise textbook definitions (especially K. Aswathappa & Gary Dessler),
+  (b) Clear step-by-step process flowcharts (HRP, Selection, TNA, MBO, Grievance),
+  (c) Structured comparison tables (HRM vs Personnel Mgmt, JD vs JS, OJT vs Off-JT),
+  (d) Practical corporate examples (IT firms, manufacturing plants, Indian statutes).
+
+Exam Note on Course Codes:
+* VTU's official VII-Sem Dec 2026/Jan 2027 Timetable schedules Open Electives under
+  the slot B**755* / B**715* on Monday, 21-12-2026 (2:00 PM - 5:00 PM).
+* In VTU 2022 Scheme, HRM appears as BAU755C (7th Sem OEC), BIP613D/BIM613D (6th Sem
+  PEC), and 22MBA21 (MBA Core). Your BOES755A / HRM755A 5-module syllabus draws its
+  theoretical core from K. Aswathappa and Gary Dessler across all 5 modules.
+
+--------------------------------------------------------------------------------
+2. KEY TOPICS AND CONCEPTS PER MODULE
+--------------------------------------------------------------------------------
+
+MODULE 1: Introduction to HRM & Job Analysis
+* Core Meaning: HRM = Acquisition, Development, Motivation, and Maintenance of HR.
+* Evolution: Commodity concept -> Factor of production -> Paternalistic -> Humanitarian
+  -> Human Resource -> Emerging Strategic/Digital HR.
+* HRM vs Personnel Management: Strategic/Proactive/People-as-Asset vs Routine/Reactive/
+  Cost-center view.
+* Managerial vs Operative Functions:
+  - Managerial: Plan, Organize, Direct, Control.
+  - Operative: Procure, Develop, Compensate, Integrate/Maintain, Separate.
+* Line vs Staff Authority: Line managers execute HR daily (hire, orient, appraise);
+  HR managers act in an advisory/staff capacity and coordinate systems.
+* Job Analysis (Foundation of all HR): Systematic study of tasks, duties, & skills.
+  -> Produces TWO key outputs:
+     1. Job Description (JD): "What the job is" (Title, Duties, Responsibilities, Tools).
+     2. Job Specification (JS): "Who can do the job" (Qualifications, Skills, Experience).
+* Job Design: Job Simplification, Job Rotation (lateral move), Job Enlargement
+  (horizontal loading - more tasks), Job Enrichment (vertical loading - autonomy).
+
+MODULE 2: HR Planning, Recruitment & Selection
+* Human Resource Planning (HRP): Right number & right kind of people at right place/time.
+* HRP Process: Business Plan -> Demand Forecasting -> Supply Forecasting -> Gap Analysis
+  -> Action Plans (Hire if shortage / VRS or Redeploy if surplus) -> Audit/Control.
+* Demand Forecasting Methods: Managerial Judgment, Ratio-Trend Analysis, Work Study,
+  Delphi Technique, Regression/Econometric Models.
+* Supply Forecasting: Skills Inventory, Management Inventory, Replacement Charts, Markov
+  Analysis (transition probability matrix).
+* Recruitment ("Positive Process" - attracting pool of candidates):
+  - Internal Sources: Promotion, Transfer, Internal Job Posting (IJP), Referrals.
+  - External Sources: Campus hiring, Job portals/LinkedIn, Agencies, Walk-ins, Ads.
+* Selection ("Negative Process" - screening & rejecting unsuitable candidates):
+  - 7-Step Flow: Preliminary Screening -> Application Blank -> Selection Tests ->
+    Employment Interview -> Reference/Background Check -> Medical Exam -> Job Offer.
+* Selection Tests: Intelligence (IQ), Aptitude, Personality (Big 5/MBTI), Achievement/
+  Trade, Psychometric, Integrity; Evaluated by Reliability & Validity.
+* Induction & Socialization: Welcoming new hires to culture, policies, team, & role.
+
+MODULE 3: Training and Development
+* Training vs Development vs Education:
+  - Training = Short-term, current job skills, non-managerial/technical.
+  - Development = Long-term, future roles, conceptual/leadership, managerial.
+  - Education = Broad theoretical foundation (university/general knowledge).
+* Training Needs Assessment (TNA): 3-Level Analysis (Organization, Task, Person).
+* Systematic Training (ADDIE): Analyze -> Design -> Develop -> Implement -> Evaluate.
+* On-the-Job (OJT) Methods: Coaching, Mentoring, Job Instruction Training (JIT),
+  Apprenticeship, Job Rotation, Understudy.
+* Off-the-Job Methods: Vestibule training (simulated setup), Lectures, Case Study,
+  Role Play, Management/Business Games, In-Basket Exercise, Sensitivity (T-Group),
+  Simulation, e-Learning/LMS.
+* Kirkpatrick's 4-Level Training Evaluation Model (HIGH EXAM PROBABILITY!):
+  1. Reaction (Did trainees like it? - Feedback forms)
+  2. Learning (Did they acquire knowledge/skills? - Pre/Post tests)
+  3. Behavior (Are they applying it on the job? - Supervisor observation 3-6 mo later)
+  4. Results (Did business KPIs improve? - Productivity, quality, ROI)
+
+MODULE 4: Performance Management, Appraisal & Career Planning
+* Performance Management (continuous cycle) vs Performance Appraisal (periodic review).
+* Traditional Appraisal Methods: Confidential Report, Ranking, Paired Comparison,
+  Forced Distribution (Bell Curve), Graphic Rating Scale, Checklist, Essay, Critical
+  Incident.
+* Modern Appraisal Methods (HIGH EXAM PROBABILITY!):
+  - MBO (Management by Objectives - Peter Drucker): Joint goal setting -> Action plan ->
+    Periodic review -> Final evaluation against measurable targets.
+  - 360-Degree Feedback: Multi-rater input from Boss, Peers, Subordinates, Self, &
+    Customers/Clients; reduces single-supervisor bias.
+  - BARS (Behaviorally Anchored Rating Scales): Combines graphic scales with concrete
+    behavioral incidents (highly accurate, reduces subjectivity).
+  - Assessment Centers: Multi-exercise evaluation for managerial potential.
+* Common Rating Errors: Halo effect, Horn effect, Central tendency, Leniency/Strictness,
+  Recency effect, Contrast error, Stereotyping.
+* Career Planning & Stages: Exploration -> Establishment -> Mid-Career -> Late-Career ->
+  Decline; Succession Planning (identifying & grooming replacements for key roles).
+* Mobility & Separation: Promotion (Merit vs Seniority), Transfer, Demotion, Layoff,
+  Retrenchment, VRS (Golden Handshake), Exit Interview.
+
+MODULE 5: Compensation, Industrial Relations, HR Audit & Emerging Trends
+* Compensation: Direct (Basic, DA, HRA, Incentives, Bonus, ESOP) + Indirect (PF, Gratuity,
+  ESI, Medical, Perks, Leave).
+* Job Evaluation (determines relative worth of jobs for internal pay equity):
+  - Qualitative: Ranking, Grading/Classification.
+  - Quantitative: Point Rating (most widely used), Factor Comparison.
+* Wage & Incentive Plans: Time-rate vs Piece-rate; Taylor Differential Piece Rate,
+  Halsey 50-50 Plan, Rowan Plan; Group plans (Scanlon, Profit Sharing, ESOPs).
+* Industrial Relations (IR): 3 Actors (Workers/Unions, Employers, Government).
+  Approaches: Unitary, Pluralist, Marxist, Dunlop's Systems Approach, Gandhian Trusteeship.
+* Grievances & Discipline: Model Grievance Procedure (time-bound escalation ladder);
+  McGregor's Red Hot Stove Rule (Immediate, Forewarning, Consistent, Impersonal).
+* Indian Labour Laws & Dispute Machinery (IDA 1947): Works Committee -> Conciliation
+  Officer -> Board of Conciliation -> Court of Inquiry -> Voluntary Arbitration ->
+  Adjudication (Labour Court, Industrial Tribunal, National Tribunal).
+* HR Audit: Comprehensive systematic review of HR policies, procedures, compliance, & ROI.
+* Emerging Trends: HRIS, e-HRM, People Analytics, AI in Hiring, Hybrid/Remote Work,
+  Multi-Generational Workforce (Gen Z/Millennials/Gen X), Green HRM, DEI, Gig Workforce.
+
+--------------------------------------------------------------------------------
+3. IMPORTANT FORMULAS, METRICS & FRAMEWORKS TO REMEMBER
+--------------------------------------------------------------------------------
+While HRM is primarily theoretical, quoting standard HR metrics/formulas in 8–10 mark
+answers sets your paper apart and shows quantitative engineering rigor:
+
+1. HRP Net Manpower Requirement:
+   Net HR Requirement = (Estimated Demand) - (Current Supply - Expected Attrition + Additions)
+
+2. Employee Turnover (Attrition) Rate:
+   Attrition Rate (%) = (Number of Separations during period / Avg. Number of Employees) x 100
+
+3. Absenteeism Rate:
+   Absenteeism Rate (%) = (Man-days lost due to absence / Total scheduled man-days) x 100
+
+4. Recruitment Yield Ratio (at any stage):
+   Yield Ratio = (Candidates moving to next stage / Candidates at current stage) x 100
+   Selection Ratio = (Number of Candidates Hired / Total Number of Applicants)
+
+5. Cost per Hire (CPH):
+   CPH = (Internal Recruiting Costs + External Recruiting Costs) / Total Hires
+
+6. Training ROI (Kirkpatrick Level 4 / Phillips Level 5):
+   ROI (%) = [ (Net Training Benefits - Cost of Training) / Cost of Training ] x 100
+
+7. Incentive Wage Formulas (Module 5):
+   - Halsey Plan: Earnings = (T x R) + 50% of [(S - T) x R]
+   - Rowan Plan:  Earnings = (T x R) + [(S - T) / S] x (T x R)
+     (where T = Time taken, S = Standard time, R = Hourly rate)
+
+8. Key Frameworks (MUST Draw Diagrams in Exam):
+   - HRM Functions Tree (Managerial vs Operative)
+   - Job Analysis -> JD & JS Flowchart
+   - HRP Demand-Supply Matching Flowchart
+   - 7-Step Selection Process ("Hurdle" Diagram)
+   - ADDIE Training Cycle + Kirkpatrick 4-Level Pyramid
+   - MBO 6-Step Loop & 360-Degree Feedback Star Diagram
+   - Industrial Disputes Settlement Machinery Flowchart
+
+--------------------------------------------------------------------------------
+4. VTU EXAM PREPARATION & ANSWER-WRITING TIPS
+--------------------------------------------------------------------------------
+1. Master the 5-Module Choice Rule:
+   In VTU 2022 Scheme, you get 2 questions per module (Q1/Q2 from Mod 1, Q3/Q4 from Mod 2,
+   etc.) and must answer 1 full question per module. Never skip an entire module!
+2. Structure Every 7–10 Mark Answer Like This:
+   - Step 1: Crisp 2-line Definition (attribute to K. Aswathappa or Gary Dessler).
+   - Step 2: Neat labeled block diagram / flowchart / cycle (always draw one!).
+   - Step 3: Numbered bullet points with bold subheadings (e.g., 6–8 clear points).
+   - Step 4: Brief real-world example (e.g., Infosys/TCS/Tata Motors/Toyota) + short
+     advantages/limitations conclusion.
+3. Memorize Comparison Tables (Guaranteed Questions in Every Exam!):
+   - Personnel Management vs HRM
+   - Job Description vs Job Specification
+   - Job Enlargement vs Job Enrichment vs Job Rotation
+   - Internal vs External Sources of Recruitment
+   - Training vs Development vs Education
+   - On-the-Job vs Off-the-Job Training
+   - Performance Appraisal vs Performance Management
+   - Traditional vs Modern Appraisal Methods (MBO vs 360-Degree vs BARS)
+   - Direct vs Indirect Compensation / Time Rate vs Piece Rate
+   - HR Audit vs Financial Audit / HRIS vs Traditional Record Keeping
+4. Time Management (180 Minutes for 5 Full Questions):
+   - Spend ~32 minutes per full question (20 marks), leaving 20 minutes for reading &
+     revision/diagrams.
+   - For a 10-mark sub-question: ~15–16 minutes (2 to 2.5 pages with diagram).
+   - For a 6–7 mark sub-question: ~10–11 minutes (1.5 pages).
+   - For a 3–4 mark sub-question: ~5 minutes (half page, concise definition + 4 bullets).
+
+--------------------------------------------------------------------------------
+5. RECOMMENDED STUDY APPROACH (5-DAY EXAM PREP PLAN)
+--------------------------------------------------------------------------------
+* Day 1: Module 1 + Module 2
+  Read Module_1 & Module_2 notes; practice drawing Job Analysis -> JD/JS table, HRP
+  flowchart, and 7-step Selection process; learn Personnel vs HRM table.
+* Day 2: Module 3 + Module 4
+  Read Module_3 & Module_4 notes; master Kirkpatrick 4-level model, OJT vs Off-JT,
+  MBO cycle, 360-degree feedback, BARS, Appraisal errors, & Career stages.
+* Day 3: Module 5
+  Read Module_5 notes; cover Compensation components, Job Evaluation (Point Rating),
+  Wage Incentives (Halsey/Rowan), IR Approaches, IDA 1947 machinery, HR Audit, &
+  Emerging Trends (HRIS, Green HRM, People Analytics, Hybrid Work).
+* Day 4: Model Papers & PYQ Practice
+  Solve Model_Question_Paper_Set1 & Set2 under timed conditions; review Solutions/ files
+  and Important_Questions_and_Answers_Bank.txt; check VTU 22MBA21 PYQs for pattern.
+* Day 5: Rapid Revision
+  Revise only definitions, diagrams, comparison tables, and formulas from Subject_Overview.txt
+  and the Important Q&A Bank.
+================================================================================

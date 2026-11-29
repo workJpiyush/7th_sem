@@ -1,0 +1,73 @@
+# VTU 2022 Scheme - BEC701 Solutions & Video Walkthroughs Links
+# Local downloaded PDFs in this folder:
+#   - BEC701_KLS_VDIT_Model_Question_Paper_Scheme_and_Solutions.pdf (16 pages, Full Q1-Q10 Scheme & Handwritten Solutions)
+#   - BEC701_Microwave_MQP_Problems_Solutions_VTUAcademy.pdf (18 pages, Handwritten Numerical Solutions Mod 1-5)
+#   - BEC701_Solved_Important_Numerical_Problems_VTUAcademy.pdf (6 pages, Handwritten Solved Assignment/Important Problems)
+
+=== KLS VDIT Haliyal - BEC701 Model Question Paper Complete Scheme & Solutions ===
+URL: https://drive.google.com/uc?export=download&id=1xdtw766IksnUFwd-8QO4pVSfe4xT1xJ3
+Source: KLS Vishwanathrao Deshpande Institute of Technology, Haliyal (via BEC701 Google Drive Folder: https://drive.google.com/drive/folders/1G70s9uspjYH4CCGtvFugbYF9zgFj4WOL?usp=sharing)
+Type: Complete Model Question Paper Scheme & Handwritten Solutions (VTU 2022 Scheme BEC701)
+Module Coverage: Modules 1 to 5 (All Questions 1a to 10b with diagrams, derivations, numericals, and mark splits)
+Notes: Prepared by Prof. Pooja C. Shindhe (Dept. of ECE, KLS VDIT, dated 03/07/2025). Downloaded locally as BEC701_KLS_VDIT_Model_Question_Paper_Scheme_and_Solutions.pdf (16 pages).
+---
+
+=== VTU Academy - BEC701 Model Question Paper Numerical Solutions (Modules 1-5) ===
+URL: https://drive.google.com/uc?export=download&id=16cKE11OKHHcan61aMIT-d_kCvlXpB18P
+Source: VTU Academy YouTube BEC701 Drive Folder (https://drive.google.com/drive/folders/1TsPwOyqSWbqK0q5mKrBFdUdgqdoMN6br?usp=drive_link)
+Type: Handwritten Solved Model Paper Numericals (2022 Scheme BEC701 / MQP 1 & MQP 2)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as BEC701_Microwave_MQP_Problems_Solutions_VTUAcademy.pdf (18 pages). Covers MQP-1, MQP-2, and additional numerical problems step-by-step.
+---
+
+=== VTU Academy - BEC701 Solved Important Numerical Problems ===
+URL: https://drive.google.com/uc?export=download&id=1SKT6bNTl1AkZ8PZTQ9dvZ_lbhI6bUD3b
+Source: VTU Academy YouTube BEC701 Drive Folder (https://drive.google.com/drive/folders/1TsPwOyqSWbqK0q5mKrBFdUdgqdoMN6br?usp=drive_link)
+Type: Handwritten Solved Assignment / Important Numericals (2022 Scheme BEC701)
+Module Coverage: Module 1+ (Gunn diode drift velocity/current density/negative mobility, transmission line Z0 & gamma calculations, etc.)
+Notes: Downloaded locally as BEC701_Solved_Important_Numerical_Problems_VTUAcademy.pdf (6 pages).
+---
+
+=== VTU Exam Question Paper with Solution - BEC701 Jan 2026 (Abhishek Javali & Suganya J) ===
+URL: https://www.scribd.com/document/1073462384/VTU-exam-Question-Paper-with-Solution-of-BEC701-Microwave-Engineering-and-Antenna-Theory-Jan-2026-Abhishek-Javali-Suganya-J
+Source: Scribd
+Type: Solved University Exam Paper (VTU 2022 Scheme - BEC701 Jan 2026)
+Module Coverage: Modules 1 to 5
+Notes: Online solved PDF for the Jan 2026 BEC701 university exam covering network losses, antenna power density, directivity, radiation patterns, and horn/antenna constructions. Requires Scribd account to download.
+---
+
+=== VTU Academy - Complete Model Question Paper Solutions YouTube Playlist (20 Videos) ===
+URL: https://youtube.com/playlist?list=PL_7hVUUMi3eyOc23ucEktWSgMi7MD1SgW
+Source: VTU Academy (@VTUAcademy_009 on YouTube)
+Type: Video Solutions Playlist (MQP 1, MQP 2, Additional Problems, Passing Package & QP Analysis)
+Module Coverage: Modules 1 to 5
+Notes: Individual verified question-by-question solution video links:
+  - Passing Package IMP Questions: https://www.youtube.com/watch?v=QVZhtVifSdM
+  - Question Paper Analysis (7th Sem 22 Scheme): https://www.youtube.com/watch?v=T403WFCvRz0
+  - Module 1 (MQP 1: 1a, 1b, 2c): https://www.youtube.com/watch?v=3kWnyCO8WZ8
+  - Module 1 (MQP 1: 1c; MQP 2: 1b): https://www.youtube.com/watch?v=7qqQGyPWKzk
+  - Module 1 (MQP 2: 1a, 2a): https://www.youtube.com/watch?v=4WSiEvjg4gI
+  - Module 2 (MQP 1: 3a, 3b, 3c): https://www.youtube.com/watch?v=DJUjZkPImWc
+  - Module 2 (MQP 1: 4a; MQP 2: 2c): https://www.youtube.com/watch?v=aNzkWaPnKLc
+  - Module 2 (MQP 1: 4b): https://www.youtube.com/watch?v=C2yVPTc-xio
+  - Module 2 & 4 (MQP 1: 4c, 7a; MQP 2: 3a, 7a, 7c): https://www.youtube.com/watch?v=dkI53Ci9Jh8
+  - Module 2 (MQP 2: 3b, 3c, 4b): https://www.youtube.com/watch?v=CqLJlbyNs0s
+  - Module 3 (MQP 1: 5b): https://www.youtube.com/watch?v=9TVHpXvE6wQ
+  - Module 3 (MQP 1: 2b, 6a, 6b; MQP 2: 5a): https://www.youtube.com/watch?v=MyVo3WoQfTQ
+  - Module 3 (MQP 2: 5b, 6a, 6c): https://www.youtube.com/watch?v=SbxFsaVr8GE
+  - Module 4 (MQP 1: 8a, 8b; MQP 2: 7b, 8a): https://www.youtube.com/watch?v=ESgMNvyqRWQ
+  - Module 5 (MQP 1 & 2: 9a): https://www.youtube.com/watch?v=jHCR_VbqHGw
+  - Module 5 (MQP 1 & 2: 10a): https://www.youtube.com/watch?v=eiL5B9TtLa0
+  - Additional Problems Part 1: https://www.youtube.com/watch?v=i8s91zHHCto
+  - Additional Problems Part 2: https://www.youtube.com/watch?v=qqlTlyQue4E
+  - Additional Problems Part 3: https://www.youtube.com/watch?v=XL9kfEsuxko
+  - Additional Problems Part 4: https://www.youtube.com/watch?v=Rp9t-5vrFUs
+---
+
+=== Additional BEC701 Important Questions Walkthrough Videos ===
+URL: https://www.youtube.com/watch?v=kuSr6yTMuC8
+Source: YouTube (also https://www.youtube.com/watch?v=LPZh9BOjkQs and https://www.youtube.com/watch?v=IHZwWFHWa-w)
+Type: Video Walkthroughs (Important Questions & MQP Explanations)
+Module Coverage: Modules 1 to 5
+Notes: Additional video walkthroughs for BEC701 exam preparation and important topics.
+---

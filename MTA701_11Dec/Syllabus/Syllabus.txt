@@ -1,0 +1,205 @@
+================================================================================
+VTU 2022 SCHEME - OFFICIAL SYLLABUS
+Subject Code: BEC701
+Subject Name: Microwave Engineering and Antenna Theory
+Semester: 7 (B.E. Electronics and Communication Engineering)
+Course Type: IPCC (Integrated Professional Core Course)
+================================================================================
+
+1. COURSE OVERVIEW & SCHEME DETAILS
+--------------------------------------------------------------------------------
+- University: Visvesvaraya Technological University (VTU), Belagavi
+- Scheme: 2022 Scheme
+- Semester: 7
+- Course Code: BEC701
+- Course Title: Microwave Engineering and Antenna Theory
+- Credits: 04 (Official VTU Syllabus IPCC Template @#Nov2024)
+  (Note: Some third-party VTU portals mistakenly list 3 credits; official VTU
+   document specifies 04 Credits with L:T:P:S = 3:0:2:0)
+- Teaching Hours/Week (L:T:P:S): 3:0:2:0
+- Total Hours of Pedagogy: 40 hours Theory + 8-10 Lab slots
+- CIE Marks: 50 (25 Theory + 25 Practical)
+- SEE Marks: 50 (100 Marks SEE paper scaled down to 50)
+- Total Marks: 100
+- Exam Hours: 3 Hours
+- Examination Nature (SEE): Theory
+- Official VTU PDF Source: https://vtu.ac.in/pdf/2022_3to8/5ecesch.pdf (Pages 1-5)
+- Local Extracted Official PDF: Syllabus/BEC701_Official_Syllabus_2022.pdf
+
+2. COURSE OBJECTIVES
+--------------------------------------------------------------------------------
+This course will enable students to:
+1. Describe the microwave properties and its transmission media.
+2. Describe the microwave devices for several applications.
+3. Understand the basic concepts of antenna theory.
+4. Identify antenna types for specific applications.
+
+3. THEORY SYLLABUS - MODULE-WISE BREAKDOWN
+--------------------------------------------------------------------------------
+
+MODULE-1: Microwave Sources & Microwave Transmission Lines
+----------------------------------------------------------
+Topics:
+- Microwave Sources: Introduction, Gunn Diode
+  [Textbook 2 (Samuel Y. Liao): Sections 7.1, 7.1.1, 7.1.2]
+- Microwave Transmission Lines:
+  * Microwave frequencies, Microwave devices, Microwave systems
+  * Transmission line equations and solutions
+  * Reflection Coefficient and Transmission Coefficient
+  * Standing wave and Standing Wave Ratio (VSWR)
+  * Smith chart
+  * Single stub matching
+  [Textbook 2 (Samuel Y. Liao): Sections 0.1, 0.2, 0.3, 3.1, 3.2, 3.3, 3.5, 3.6
+   (except double stub matching)]
+Teaching-Learning Process: Chalk and Talk for quantitative analysis; videos of basic device principles.
+RBT Level: L1, L2, L3
+
+MODULE-2: Microwave Network Theory & Microwave Passive Devices
+--------------------------------------------------------------
+Topics:
+- Microwave Network Theory: Introduction, S matrix representation of multi-port networks
+  [Textbook 1 (Annapurna Das & Sisir K. Das): Sections 6.1, 6.3, 6.3.1, 6.3.2]
+- Microwave Passive Devices:
+  * Coaxial connectors and Adapters
+  * Attenuators
+  * Phase shifters
+  * Waveguide Tees (E-plane Tee, H-plane Tee)
+  * Magic Tee
+  * Circulator
+  * Isolator
+  [Textbook 1 (Annapurna Das & Sisir K. Das): Sections 6.4.2, 6.4.14, 6.4.15, 6.4.16, 6.4.17 A, B]
+Teaching-Learning Process: Chalk and Talk, PowerPoint Presentation.
+RBT Level: L1, L2, L3
+
+MODULE-3: Strip Lines & Antenna Basics
+--------------------------------------
+Topics:
+- Strip Lines: Introduction, Microstrip lines, Parallel Strip lines
+  [Textbook 2 (Samuel Y. Liao): Sections 11.1, 11.2]
+- Antenna Basics:
+  * Introduction, Basic Antenna Parameters
+  * Radiation Patterns
+  * Beam Area
+  * Radiation Intensity
+  * Beam Efficiency
+  * Directivity and Gain
+  * Antenna Aperture and Effective Height
+  * Bandwidth
+  * Radio Communication Link (Friis Transmission Formula)
+  * Antenna Field Zones
+  [Textbook 3 (John D. Krauss et al.): Sections 2.1-2.7, 2.9-2.11, 2.13]
+Teaching-Learning Process: Chalk and talk method, Power point presentation and videos.
+RBT Level: L1, L2, L3
+
+MODULE-4: Point Sources and Arrays & Electric Dipole
+----------------------------------------------------
+Topics:
+- Point Sources and Arrays:
+  * Introduction, Point Sources, Power Patterns, Power Theorem
+  * Radiation Intensity
+  * Arrays of 2 isotropic point sources
+  * Pattern multiplication
+  * Linear arrays of n isotropic sources of equal amplitude and spacing
+  [Textbook 3 (John D. Krauss et al.): Sections 5.1-5.6, 5.9, 5.13]
+- Electric Dipole:
+  * Introduction, Short Electric Dipole
+  * Fields of a short dipole
+  * Radiation resistance of a short dipole
+  * Thin linear antenna (field analysis)
+  [Textbook 3 (John D. Krauss et al.): Sections 6.1-6.5]
+Teaching-Learning Process: Chalk and talk method, Power point presentation and videos.
+RBT Level: L1, L2, L3
+
+MODULE-5: Loop and Horn Antenna & Antenna Types
+-----------------------------------------------
+Topics:
+- Loop and Horn Antenna:
+  * Introduction: Small loop
+  * Comparison of far fields of small loop and short dipole
+  * Radiation resistance of small loop
+  * Horn Antennas
+  * Rectangular antennas
+  [Textbook 3 (John D. Krauss et al.): Sections 7.1, 7.2, 7.4, 7.6, 7.7, 7.8, 7.19, 7.20]
+- Antenna Types:
+  * Yagi-Uda array
+  * Parabolic Reflector
+  * Microstrip Antennas
+  * Features of Microstrip Antennas
+  [Textbook 3 (John D. Krauss et al.): Sections 8.8, 9.5, 14.1, 14.2]
+Teaching-Learning Process: Chalk and talk method, Power point presentation and videos.
+RBT Level: L1, L2, L3
+
+4. PRACTICAL COMPONENT OF IPCC (LIST OF EXPERIMENTS)
+--------------------------------------------------------------------------------
+1. Measurement of frequency, guide wavelength, power and attenuation in a microwave Test bench.
+2. Measurement of VSWR and reflection coefficient and attenuation in a microwave test bench setup.
+3. To measure unknown impedance using Smith chart through test bench setup.
+4. Study of characteristics of E plane Tee / H plane Tee.
+5. Study of characteristics of Magic Tee.
+6. Determination of resonance characteristics of microstrip ring resonator and computation of dielectric constant of the substrate.
+7. Coupling and Isolation characteristics of microstrip directional coupler.
+8. Determination of power division of microstrip power divider.
+9. To plot a 2D and 3D radiation pattern of dipole Antenna (Use any simulation software).
+10. Obtain the radiation pattern of a Yagi-Uda Antenna array and calculate its directivity.
+
+5. COURSE OUTCOMES (COURSE SKILL SET)
+--------------------------------------------------------------------------------
+At the end of the course the student will be able to:
+CO1: Describe the use and advantages of microwave transmission.
+CO2: Analyze various parameters related to transmission lines.
+CO3: Identify microwave devices for several applications.
+CO4: Analyze various antenna parameters and their significance in building the RF system.
+CO5: Identify various antenna configurations for suitable applications.
+
+6. ASSESSMENT DETAILS (CIE & SEE FOR IPCC)
+--------------------------------------------------------------------------------
+Weightage & Qualifying Marks:
+- CIE Weightage: 50% (50 Marks = 25 Theory + 25 Practical)
+  * Minimum CIE qualifying mark overall: 40% (20 out of 50)
+  * Minimum Theory CIE: 40% of 25 = 10 marks
+  * Minimum Practical CIE: 40% of 25 = 10 marks
+- SEE Weightage: 50% (100 Marks exam scaled down to 50 Marks)
+  * Minimum SEE passing mark: 35% of max marks (18 out of 50 / 35 out of 100)
+- Overall Pass Criterion: Minimum 40% (40 marks out of 100) in (CIE + SEE) taken together.
+
+Theory CIE (25 Marks):
+- 15 Marks: Two Internal Assessment Tests (each 15 Marks, 01-hour duration), scaled down.
+  * Test 1 after 40-50% syllabus coverage; Test 2 after 85-90% syllabus coverage.
+- 10 Marks: Other assessment methods as per 22OB4.2.
+
+Practical CIE (25 Marks):
+- 15 Marks: Continuous evaluation of experiment conduction, viva-voce (same day), and lab record
+  (each experiment report evaluated for 10 marks, summed and scaled down to 15).
+- 10 Marks: Laboratory test (2-3 hours duration) conducted after completion of all experiments
+  for 50 marks and scaled down to 10.
+
+SEE Exam Pattern (03 Hours, 100 Marks scaled to 50):
+- 10 full questions total, each set for 20 marks.
+- 2 full questions from each module (with a maximum of 3 sub-questions having a mix of topics).
+- Student must answer 5 full questions, selecting ONE full question from each module.
+- IMPORTANT IPCC RULE: Although the lab component is evaluated in CIE, questions from the
+  practical component MAY be included in the Theory SEE paper (maximum of 04/05 sub-questions
+  from the practical component, totaling not more than 20 marks).
+
+7. TEXT BOOKS & REFERENCE BOOKS
+--------------------------------------------------------------------------------
+Text Books:
+1. Microwave Engineering - Annapurna Das, Sisir K Das, TMH Publication, 2nd Edition, 2010.
+2. Microwave Devices and Circuits - Samuel Y Liao, Pearson Education.
+3. Antennas and Wave Propagation - John D Krauss, Ronald J Marhefka, Ahmad S Khan,
+   4th Edition, McGraw Hill Education, 2013.
+
+Reference Books:
+1. Microwave Engineering - David M Pozar, John Wiley India Pvt Ltd., 3rd Edition, 2008.
+2. Microwave Engineering - Sushrut Das, Oxford Higher Education, 2nd Edn, 2015.
+3. Antennas and Wave Propagation - Harish and Sachidananda, Oxford University Press, 2007.
+
+Web Links and Video Lectures (Official Syllabus e-Resources):
+1. https://www.tutorialspoint.com/antenna_theory/antenna_theory_horn.html
+2. http://www.antenna-theory.com/antennas/smallLoop.php
+
+Related Older VTU Scheme Equivalent Courses (useful for additional PYQs/Notes):
+- VTU 2021 Scheme: 21EC62 - Microwave Theory and Antennas (6th Sem ECE)
+- VTU 2017/2015 CBCS Scheme: 17EC71 / 15EC71 - Microwave and Antennas (7th Sem ECE)
+  (Note: 18EC71 in 2018 scheme was Computer Networks; do NOT confuse 18EC71 with BEC701.)
+================================================================================

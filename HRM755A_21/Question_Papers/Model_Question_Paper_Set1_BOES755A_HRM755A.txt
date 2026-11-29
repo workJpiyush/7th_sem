@@ -1,0 +1,120 @@
+================================================================================
+CURATED MODEL QUESTION PAPER - SET 1 (VTU 2022 SCHEME OEC PATTERN)
+================================================================================
+USN: [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]          Course Code: BOES755A / HRM755A
+
+          Seventh Semester B.E. / B.Tech. Degree Examination
+            HUMAN RESOURCE MANAGEMENT (Open Elective)
+                        (2022 Scheme)
+
+Time: 3 Hrs.                                                    Max. Marks: 100
+
+Note: 1. Answer any FIVE full questions, choosing ONE full question from each module.
+      2. M: Marks, L: Bloom's Level, C: Course Outcomes.
+      3. Marks scored will be scaled down proportionately to 50 for SEE.
+
+================================================================================
+                                MODULE - 1
+================================================================================
+Q.01  a) Define Human Resource Management (HRM). Explain its nature,
+         scope, and key objectives.                                 [07 M | L2 | CO1]
+      b) Differentiate clearly between Personnel Management and
+         Human Resource Management (HRM).                           [06 M | L2 | CO1]
+      c) What is Job Analysis? Explain the systematic process of
+         Job Analysis and distinguish between Job Description and
+         Job Specification with suitable examples.                  [07 M | L3 | CO1]
+
+                                  OR
+
+Q.02  a) Explain the Managerial and Operative functions of HRM with
+         a neat block diagram.                                      [08 M | L2 | CO1]
+      b) Discuss the evolution of HRM and the changing role of an
+         HR Manager (Line vs. Staff aspects).                       [06 M | L2 | CO1]
+      c) Describe the major methods of collecting Job Analysis data
+         (Observation, Interview, Questionnaire, Diary/Log).        [06 M | L2 | CO1]
+
+================================================================================
+                                MODULE - 2
+================================================================================
+Q.03  a) What is Human Resource Planning (HRP)? Explain its
+         objectives, importance, and step-by-step HRP process with
+         a flowchart.                                               [08 M | L2 | CO2]
+      b) Explain Internal and External sources of Recruitment along
+         with their merits and demerits.                            [07 M | L2 | CO2]
+      c) What is Induction (Orientation)? Explain its objectives and
+         phases in socializing a new employee.                      [05 M | L2 | CO2]
+
+                                  OR
+
+Q.04  a) Sketch a neat diagram of the Employee Selection Process and
+         explain each step in detail.                               [10 M | L3 | CO2]
+      b) Explain the different types of Selection Tests and
+         Employment Interviews used in corporate hiring.            [06 M | L2 | CO2]
+      c) Discuss the major barriers to effective Human Resource
+         Planning and measures to overcome them.                    [04 M | L2 | CO2]
+
+================================================================================
+                                MODULE - 3
+================================================================================
+Q.05  a) Differentiate between Training, Development, and Education.
+         Explain how Training Needs Assessment (TNA) is conducted
+         at Organization, Task, and Person levels.                  [08 M | L2 | CO3]
+      b) Discuss Donald Kirkpatrick's Four-Level Training Evaluation
+         Model with appropriate evaluation metrics for each level.  [07 M | L3 | CO3]
+      c) Write a short note on Executive / Management Development
+         Programs (MDP).                                            [05 M | L2 | CO3]
+
+                                  OR
+
+Q.06  a) Distinguish between On-the-Job Training (OJT) and Off-the-Job
+         Training methods. Explain any four methods under each.     [10 M | L2 | CO3]
+      b) Explain the Systematic Approach to Training (ADDIE Model)
+         with a neat diagram.                                       [06 M | L2 | CO3]
+      c) Discuss the importance and benefits of Training to both
+         the organization and employees.                            [04 M | L2 | CO3]
+
+================================================================================
+                                MODULE - 4
+================================================================================
+Q.07  a) Define Performance Appraisal. Distinguish between Performance
+         Management and Performance Appraisal, and outline the steps
+         in the appraisal process.                                  [07 M | L2 | CO4]
+      b) Explain 360-Degree Feedback in detail, highlighting its
+         raters, advantages, and limitations.                       [07 M | L3 | CO4]
+      c) What is Career Planning? Explain the five stages of an
+         employee's career cycle.                                   [06 M | L2 | CO4]
+
+                                  OR
+
+Q.08  a) Explain Management by Objectives (MBO) as a modern appraisal
+         tool. Outline Peter Drucker's MBO steps and its merits.    [08 M | L3 | CO4]
+      b) Discuss common Rating Biases / Errors in performance
+         appraisal (Halo, Horn, Central Tendency, Recency, Leniency)
+         and ways to minimize them.                                 [06 M | L2 | CO4]
+      c) Differentiate between Promotion, Transfer, Lay-off, and
+         Retrenchment. What is the role of Exit Interviews?         [06 M | L2 | CO4]
+
+================================================================================
+                                MODULE - 5
+================================================================================
+Q.09  a) Explain the objectives of Compensation Management and list
+         the Direct and Indirect components of a pay structure in
+         India.                                                     [07 M | L2 | CO5]
+      b) Who are the actors in Industrial Relations? Explain the
+         Unitary, Pluralist, Marxist, and Systems approaches to IR. [07 M | L2 | CO5]
+      c) What is HR Audit? Discuss its objectives, scope, and
+         significance in modern organizations.                      [06 M | L2 | CO5]
+
+                                  OR
+
+Q.10  a) Explain the Industrial Disputes settlement machinery under the
+         Industrial Disputes Act, 1947 (Conciliation, Arbitration,
+         and Adjudication).                                         [07 M | L2 | CO5]
+      b) Explain the Model Grievance Handling Procedure with a neat
+         escalation ladder diagram.                                 [06 M | L2 | CO5]
+      c) Discuss Emerging Trends in HRM: (i) HRIS & People Analytics,
+         (ii) Hybrid Work Model, and (iii) Green HRM.               [07 M | L4 | CO5]
+
+================================================================================
+(Note: Complete solved answers are in Solutions/Model_Question_Paper_Set1_Solutions.txt)
+================================================================================

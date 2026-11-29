@@ -1,0 +1,160 @@
+================================================================================
+MODULE 4 NOTES: PERFORMANCE MANAGEMENT AND APPRAISAL
+Subject: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+Primary References: K. Aswathappa (HRM Text & Cases), Gary Dessler (HRM)
+================================================================================
+
+1. PERFORMANCE MANAGEMENT vs. PERFORMANCE APPRAISAL
+--------------------------------------------------------------------------------
+* Performance Appraisal (PA): A formal, periodic (usually annual/semi-annual)
+  evaluation of an employee's past job performance and future potential against
+  established standards.
+* Performance Management (PM): A continuous, year-round strategic process of
+  identifying, measuring, and developing the performance of individuals and teams
+  and aligning performance with the strategic goals of the organization.
+
+Comparison:
+* PA is an isolated annual event/form filled by HR/manager (backward-looking).
+* PM is an ongoing cycle: Goal Setting -> Continuous Coaching & Feedback ->
+  Appraisal -> Rewards & Development Plans (forward-looking & strategic).
+
+Objectives & Uses of Performance Appraisal:
+1. Administrative Uses: Salary increments, bonuses, promotions, transfers, layoffs.
+2. Developmental Uses: Identifying training needs, career counseling, coaching.
+3. Strategic Uses: Aligning individual KPIs/OKRs with corporate objectives.
+4. Legal / Documentation Uses: Defensible records for promotions or terminations.
+
+2. THE PERFORMANCE APPRAISAL PROCESS (6 STEPS)
+--------------------------------------------------------------------------------
+  [1. Establish Performance Standards (KPIs/KRAs from Job Analysis)]
+                                |
+                                v
+  [2. Communicate Standards Clearly to Employees]
+                                |
+                                v
+  [3. Measure Actual Performance (Observation, Metrics, Reports)]
+                                |
+                                v
+  [4. Compare Actual Performance with Standards]
+                                |
+                                v
+  [5. Discuss Appraisal Results & Conduct Feedback Interview]
+                                |
+                                v
+  [6. Initiate Corrective Action, Rewards, Training & Career Plans]
+
+3. METHODS OF PERFORMANCE APPRAISAL (TRADITIONAL vs. MODERN)
+--------------------------------------------------------------------------------
+A. TRADITIONAL (PAST-ORIENTED) METHODS:
+1. Confidential Report (CR): Secret report written by supervisor (mostly in govt/PSUs;
+   lacks transparency and feedback).
+2. Straight Ranking Method: Ranks employees from best (#1) to worst (#N). Simple for
+   small teams, unfair when differences are small.
+3. Paired Comparison: Compares every employee with every other employee in pairs
+   using formula N(N-1)/2 comparisons; more systematic than straight ranking.
+4. Forced Distribution (Bell Curve): Forces raters to place fixed percentages into
+   categories (e.g., Top 10% Exceeds, 20% Above Avg, 40% Meets, 20% Needs Imp, 10% Poor).
+   Reduces leniency bias, but can demotivate strong teams.
+5. Graphic Rating Scale: Lists traits/criteria (quality, teamwork, attendance) on a
+   1-to-5 scale; quick and standardized, prone to subjective bias.
+6. Checklist Method: Rater checks Yes/No against descriptive behavioral statements
+   (weighted checklist assigns hidden scores).
+7. Essay Method: Rater writes a narrative describing strengths, weaknesses, & potential.
+8. Critical Incident Method: Supervisor keeps a continuous log of unusually good or
+   undesirable employee behaviors/events throughout the year (reduces recency bias).
+
+B. MODERN (FUTURE-ORIENTED) METHODS: (HIGH EXAM PRIORITY!)
+
+1. MANAGEMENT BY OBJECTIVES (MBO) - Coined by Peter Drucker (1954):
+   * Concept: Manager and subordinate jointly set specific, measurable, attainable,
+     relevant, time-bound (SMART) goals and evaluate performance against goal attainment.
+   * 6-Step MBO Process:
+     Step 1: Set organizational goals.
+     Step 2: Set departmental goals.
+     Step 3: Discuss departmental goals & jointly set individual SMART targets.
+     Step 4: Define expected results & action plans.
+     Step 5: Conduct periodic performance reviews (measure progress).
+     Step 6: Provide feedback, rewards, and reset goals for next cycle.
+   * Merits: Objective, participative, boosts motivation & role clarity.
+   * Demerits: Paperwork-heavy, focuses too much on short-term quantitative targets.
+
+2. 360-DEGREE FEEDBACK (MULTI-RATER APPRAISAL):
+   * Concept: Holistic performance data collected anonymously from ALL stakeholders
+     interacting with the employee:
+                     [Immediate Supervisor]
+                              |
+       [Peers/Colleagues] -- (EMPLOYEE) -- [Subordinates/Direct Reports]
+                             / \
+                [Self-Appraisal] [Customers / Clients]
+   * (720-Degree Appraisal = 360-degree done twice: pre- and post-intervention, or
+     adding external stakeholders like suppliers/investors/family).
+   * Merits: Eliminates single-boss bias, powerful for leadership development, teamwork
+     awareness, and customer focus.
+   * Demerits: Time-consuming, costly, risk of peer collusion or retaliation if
+     anonymity fails.
+
+3. BEHAVIORALLY ANCHORED RATING SCALES (BARS):
+   * Concept: Combines Graphic Rating Scales with Critical Incidents. Each numerical
+     rating (e.g., 1 to 7) is "anchored" with specific, observable behavioral examples.
+   * 5 Steps to Build BARS (Dessler):
+     (1) Generate critical incidents -> (2) Cluster into performance dimensions ->
+     (3) Retranslate/verify incidents -> (4) Scale incidents (1-7) -> (5) Build final tool.
+   * Merits: High accuracy, clear behavioral standards, constructive feedback, defensible.
+   * Demerits: Expensive and time-consuming to construct for each job role.
+
+4. ASSESSMENT CENTERS:
+   * Concept: Multi-day, multi-assessor evaluation using simulations (In-basket, Leaderless
+     Group Discussions, Business Games, Role Plays, Psychometric Tests) primarily for
+     POTENTIAL APPRAISAL and managerial promotions.
+
+5. HUMAN RESOURCE ACCOUNTING (HRA) METHOD: Evaluates employee contribution vs cost
+   to the firm in monetary terms.
+
+4. RATING ERRORS / BIASES IN APPRAISAL & HOW TO MINIMIZE THEM
+--------------------------------------------------------------------------------
+1. Halo Effect: Rating an employee high on ALL traits due to excellence in ONE trait.
+2. Horn Effect: Rating low on all traits due to one negative incident/trait.
+3. Leniency / Strictness Bias: Consistently rating everyone too high or too low.
+4. Central Tendency Error: Clustering everyone near the middle ("3 out of 5") to
+   avoid conflict or justification.
+5. Recency Effect: Judging the entire year based only on the last 1-2 months.
+6. Contrast Error: Comparing an employee to the previous candidate rather than standards.
+7. Stereotyping / Similar-to-Me Bias: Favoring people with similar backgrounds.
+* Remedies: Train raters, use Critical Incident logs & BARS, implement 360-degree
+  feedback, conduct calibration sessions across managers.
+
+5. APPRAISAL INTERVIEW APPROACHES (Norman Maier)
+--------------------------------------------------------------------------------
+1. Tell-and-Sell: Manager states rating and persuades employee to improve (good for new hires).
+2. Tell-and-Listen: Manager gives rating, then listens patiently to employee's perspective.
+3. Problem-Solving: Manager acts as coach; mutually solves performance barriers (best
+   for development & growth).
+
+6. CAREER PLANNING, SUCCESSION PLANNING & INTERNAL MOBILITY
+--------------------------------------------------------------------------------
+* Career Planning: Deliberate process through which an employee becomes aware of
+  personal skills, interests, & values and plans career goals & paths with HR support.
+* Five Career Stages (Super / Aswathappa):
+  1. Exploration (Age ~15-24): Exploring options, college, first internships.
+  2. Establishment (Age ~25-44): Getting first job, learning, proving competence, advancing.
+  3. Mid-Career (Age ~45-54): Peak productivity, or plateauing/mentoring others.
+  4. Late-Career (Age ~55-64): Shifting to advisory/elder-statesman roles.
+  5. Decline / Retirement (Age 65+): Preparing for exit, retirement, legacy handover.
+* Succession Planning: Identifying, assessing, and developing internal high-potential
+  talent to fill critical leadership/technical roles when incumbents leave or retire.
+
+Internal Mobility & Separations:
+* Promotion: Upward move with higher status, responsibility, and pay (Basis: Merit vs
+  Seniority vs Merit-cum-Seniority).
+* Transfer: Lateral shift to another job/location without major change in pay/rank
+  (Types: Production, Replacement, Versatility, Shift, Remedial).
+* Demotion: Downward move with reduced status/pay (due to incompetence or restructuring).
+* Employee Separations:
+  - Layoff: Temporary inability of employer to provide work (lack of raw material/orders).
+  - Retrenchment: Permanent termination of surplus staff for economic/restructuring reasons.
+  - VRS (Voluntary Retirement Scheme / "Golden Handshake"): Attractive financial package
+    to encourage voluntary exit during right-sizing.
+  - Resignation / Retirement / Dismissal (Termination for misconduct).
+  - Exit Interview: Structured conversation with departing employees to uncover root
+    causes of turnover and improve retention.
+================================================================================

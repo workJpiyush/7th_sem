@@ -1,0 +1,219 @@
+================================================================================
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY (VTU), BELAGAVI
+2022 SCHEME - VII SEMESTER B.E. / B.Tech. OPEN ELECTIVE COURSE (OEC)
+================================================================================
+
+Course Title       : HUMAN RESOURCE MANAGEMENT
+Course Code        : BOES755A (also referenced as HRM755A)
+Semester           : VII Semester (Open Elective - Applicable to all branches including ECE)
+Scheme             : 2022 Scheme
+Credits            : 03
+Teaching Hours/Week: 3-0-0 (L:T:P) / 40 Hours Total Pedagogy
+Exam Duration      : 3 Hours
+Assessment Weight  : CIE = 50 Marks | SEE = 50 Marks | Total = 100 Marks
+Exam Schedule Note : Scheduled under VTU 2022 Scheme VII-Sem OEC slot B**755* / B**715*
+                     (21-12-2026, 2:00 PM - 5:00 PM per VTU Circular RTT_UG_VII_D26J27_04_11_2026.pdf)
+
+--------------------------------------------------------------------------------
+VTU 2022 SCHEME COURSE CODE CROSS-REFERENCE NOTE
+--------------------------------------------------------------------------------
+* In the official VTU 2022 Scheme B.E. syllabus repository (vtu.ac.in), Open Elective
+  courses under the B**755x slot are hosted by individual BoS/departments. Specifically:
+  - BAU755C (Automobile Engg. BoS): "Human Resource Management" (7th Sem OEC, 3 Credits)
+    -> Official VTU PDF saved as: VTU_2022_Scheme_BAU755C_HRM_OEC_Syllabus.pdf (pp. 109-111)
+  - BIP613D / BIM613D (IPE / IEM BoS): "Human Resource Management" (6th Sem PEC, 3 Credits)
+    -> Official VTU PDF saved as: VTU_2022_Scheme_BIP613D_HRM_Syllabus.pdf (pp. 108-110)
+  - 22MBA21 (MBA 2022 Scheme): "Human Resource Management" (Core Course, 4 Credits)
+    -> Official VTU PDF saved as: VTU_2022_Scheme_22MBA21_HRM_Syllabus.pdf
+* Your institution/branch reference code BOES755A / HRM755A follows the 5-module Open
+  Elective structure detailed below, combining core engineering-elective HRM units with
+  modern evaluation/appraisal topics from Aswathappa & Gary Dessler.
+
+--------------------------------------------------------------------------------
+COURSE OBJECTIVES
+--------------------------------------------------------------------------------
+1. To understand the fundamental concepts, nature, scope, evolution, and functions
+   of Human Resource Management (HRM) in modern organizations.
+2. To apply Human Resource Planning (HRP), Job Analysis, Recruitment, Selection, and
+   Induction processes effectively.
+3. To analyze Training Needs Assessment (TNA), training/development methods, and
+   evaluate training effectiveness using models such as the Kirkpatrick Model.
+4. To evaluate employee performance using traditional and modern appraisal methods
+   (360-degree feedback, MBO, BARS) and design career planning paths.
+5. To understand Compensation Management, Industrial Relations, statutory welfare
+   measures, HR Audit, and emerging trends in HRM.
+
+--------------------------------------------------------------------------------
+DETAILED MODULE-WISE SYLLABUS
+--------------------------------------------------------------------------------
+
+MODULE 1: INTRODUCTION TO HUMAN RESOURCE MANAGEMENT (8 Hours)
+-------------------------------------------------------------
+* Introduction to HRM: Meaning, Definition, Nature, Scope, Objectives, and Importance of HRM.
+* Evolution of HRM: Transition from Personnel Management to HRM and Strategic HRM (SHRM);
+  Difference between Personnel Management, HRM, and HRD.
+* Functions of HRM:
+  - Managerial Functions: Planning, Organizing, Staffing, Directing/Leading, Controlling.
+  - Operative Functions: Procurement, Development, Compensation, Maintenance/Integration,
+    Separation & Emerging Functions.
+* Organization of the HR Department & Role of HR Manager: Line vs. Staff aspects of HRM,
+  HR competencies, qualities of an effective HR manager, ethics in HRM.
+* HRM Models (overview): Harvard Model, Guest Model, Michigan Model, Warwick Model.
+* Job Analysis: Meaning, uses, and systematic process of Job Analysis; Methods of collecting
+  job analysis data (Observation, Interview, Questionnaire, Diary/Log, Technical Conference).
+* Outcomes of Job Analysis:
+  - Job Description (JD) vs. Job Specification (JS); Role Analysis.
+  - Job Design concepts: Job Enlargement, Job Rotation, Job Enrichment, Job Simplification.
+
+MODULE 2: HR PLANNING, RECRUITMENT AND SELECTION (8 Hours)
+----------------------------------------------------------
+* Human Resource Planning (HRP): Meaning, objectives, importance, and benefits of HRP.
+* HRP Process: Organizational objectives -> HR demand forecasting -> HR supply forecasting ->
+  Estimating net HR requirements -> Action plans (recruitment/redeployment/downsizing) ->
+  Control & review.
+* Demand & Supply Forecasting Techniques: Managerial judgment, Ratio-trend analysis, Work
+  study, Delphi technique, Markov analysis, Replacement charts, Skills inventory.
+* Factors affecting HRP & Barriers to effective HRP.
+* Recruitment: Meaning, definition, factors affecting recruitment (internal & external),
+  constraints and challenges.
+* Sources of Recruitment:
+  - Internal Sources: Transfers, promotions, internal job postings, employee referrals,
+    rehiring former employees.
+  - External Sources: Advertisements, campus recruitment, employment exchanges, placement
+    agencies/headhunters, walk-ins, e-recruitment, social media/LinkedIn, gamification.
+* Selection: Meaning, significance, and step-by-step Selection Process (Preliminary screening,
+  application blank, selection tests, employment interview, reference/background checks,
+  medical examination, job offer).
+* Selection Tests & Interviews:
+  - Types of Tests: Intelligence, Aptitude, Personality, Achievement/Trade, Interest,
+    Psychometric, Integrity/Honesty tests; Reliability & Validity of tests.
+  - Types of Interviews: Structured, Unstructured, Stress, Panel, Behavioral/Situational;
+    Common interviewing errors; Group Discussions (GD).
+* Placement, Induction (Orientation), and Socialization: Meaning, objectives, formal vs.
+  informal induction programs, onboarding checklist, barriers to effective selection.
+
+MODULE 3: TRAINING AND DEVELOPMENT (8 Hours)
+--------------------------------------------
+* Concepts & Distinctions: Training vs. Development vs. Education; Importance and benefits
+  of training to organization and employees.
+* Training Needs Assessment (TNA): Organizational Analysis, Task/Job Analysis, Person/Individual
+  Analysis; Systematic Approach to Training (ADDIE framework: Analysis, Design, Development,
+  Implementation, Evaluation).
+* Training Methods:
+  - On-the-Job Training (OJT): Job Instruction Training (JIT), Coaching, Mentoring,
+    Apprenticeship, Job Rotation, Understudy, Committee assignments.
+  - Off-the-Job Training: Vestibule training, Classroom lectures, Case studies, Role-playing,
+    Business/Management games, Simulation, In-basket exercise, Sensitivity (T-group)
+    training, Programmed instruction, e-Learning / CBT / LMS.
+* Executive / Management Development Programs (MDP): Concept, objectives, and approaches
+  (Coaching, Action learning, Transactional analysis, Assessment centers).
+* Evaluation of Training Programs: Criteria for evaluation; Donald Kirkpatrick's Four-Level
+  Training Evaluation Model (Level 1: Reaction, Level 2: Learning, Level 3: Behavior,
+  Level 4: Results) + Return on Training Investment (ROI).
+* Training Budget and Administration.
+
+MODULE 4: PERFORMANCE MANAGEMENT AND APPRAISAL (8 Hours)
+--------------------------------------------------------
+* Performance Management vs. Performance Appraisal: Meaning, definitions, objectives,
+  importance, and systematic process of performance appraisal.
+* Methods of Performance Appraisal:
+  - Traditional Methods: Confidential reports, Straight ranking, Paired comparison, Forced
+    distribution, Graphic rating scales, Checklist method, Essay method, Critical incident.
+  - Modern Methods: Management by Objectives (MBO) - Peter Drucker (process, pros/cons),
+    Behaviorally Anchored Rating Scales (BARS), 360-Degree Feedback (multi-rater appraisal
+    by supervisor, peers, subordinates, self, customers), 720-Degree Appraisal, Assessment
+    Centers, Human Resource Accounting (HRA) method, Psychological appraisals.
+* Appraisal Biases & Common Rating Errors: Halo/Horn effect, Leniency/Strictness, Central
+  tendency, Recency bias, Contrast error, Stereotyping; How to make appraisals effective.
+* Appraisal Interview / Feedback & Potential Appraisal.
+* Career Planning and Development: Meaning, career stages (Exploration, Establishment,
+  Mid-career, Late-career, Decline), individual vs. organizational career planning, Career
+  paths, Succession Planning.
+* Internal Mobility & Separations: Promotion (merit vs. seniority), Transfer (types & policy),
+  Demotion, Lay-off, Retrenchment, VRS, Resignation, Dismissal, Exit Interviews, Right-sizing.
+
+MODULE 5: COMPENSATION MANAGEMENT AND INDUSTRIAL RELATIONS (8 Hours)
+--------------------------------------------------------------------
+* Compensation Management: Meaning, objectives, principles of wage & salary administration,
+  factors influencing compensation levels (internal & external equity).
+* Components of Compensation:
+  - Direct Compensation: Basic pay, Dearness Allowance (DA), House Rent Allowance (HRA),
+    Other allowances, Incentives, Bonus, Profit-sharing, ESOPs.
+  - Indirect Compensation: Perquisites (Perks), Fringe benefits, Provident Fund (PF),
+    Gratuity, ESI, Medical/Insurance, Paid leave, Retirement benefits.
+* Job Evaluation: Meaning, objectives, methods (Non-analytical: Ranking, Job Grading/
+  Classification; Analytical: Point Rating, Factor Comparison).
+* Wage Theories & Incentive Plans: Individual incentives (Taylor's Differential Piece Rate,
+  Halsey, Rowan), Group incentives (Scanlon, Rucker, Improshare), Executive compensation.
+* Industrial Relations (IR): Meaning, scope, objectives, actors in IR (Employees/Unions,
+  Employers/Associations, Government), Approaches to IR (Unitary, Pluralist, Marxist,
+  Dunlop's Systems Approach, Gandhian Approach).
+* Trade Unions & Collective Bargaining: Objectives, functions, reasons workers join unions,
+  Collective bargaining process & types; Worker's Participation in Management (WPM).
+* Employee Welfare, Grievances, & Discipline: Statutory vs. non-statutory welfare facilities,
+  Model Grievance Handling Procedure, Industrial Discipline (Red Hot Stove Rule), Handling
+  difficult employees.
+* Overview of Indian Labour Laws (Essentials): Factories Act 1948, Industrial Disputes Act
+  1947 (Settlement Machinery: Works Committee, Conciliation, Arbitration, Labour Court,
+  Industrial Tribunal, National Tribunal), Payment of Wages Act, Minimum Wages Act.
+* HR Audit & HR Accounting: Meaning, objectives, scope, approaches & process of HR Audit;
+  Methods of HR Accounting (Historical Cost, Replacement Cost, Lev & Schwartz model).
+* Emerging Trends in HRM: HRIS (Human Resource Information System), e-HRM, People/HR
+  Analytics, AI in Recruitment & HR, Hybrid/Remote Work Models, Multi-Generational Workforce
+  Management, Green HRM, Workforce Diversity & Inclusion (DEI), Gig Economy & Work-Life Balance.
+
+--------------------------------------------------------------------------------
+COURSE OUTCOMES (COs)
+--------------------------------------------------------------------------------
+At the end of the course, the student will be able to:
+CO1: Explain the evolution, functions, principles, and strategic role of HRM and conduct
+     Job Analysis to prepare Job Descriptions and Job Specifications.
+CO2: Apply Human Resource Planning forecasting techniques and design effective recruitment,
+     selection, placement, and induction procedures.
+CO3: Identify training needs, select appropriate on-the-job and off-the-job training
+     methods, and evaluate training effectiveness using the Kirkpatrick Model.
+CO4: Analyze employee performance using modern appraisal tools (360-degree feedback, MBO,
+     BARS) and design career and succession planning frameworks.
+CO5: Formulate fair compensation/incentive structures, manage industrial relations &
+     grievances, conduct HR audits, and evaluate emerging HR trends.
+
+--------------------------------------------------------------------------------
+ASSESSMENT & QUESTION PAPER PATTERN (VTU 2022 SCHEME)
+--------------------------------------------------------------------------------
+* Continuous Internal Evaluation (CIE): 50 Marks
+  - Internal Assessment Tests: 25 Marks (2 tests of 25 marks each, averaged)
+  - Assignments / Case Studies / Quizzes: 25 Marks
+  - Minimum passing in CIE: 40% (20 out of 50 marks)
+* Semester End Examination (SEE): 50 Marks (Paper set for 100 Marks, scaled to 50)
+  - Duration: 3 Hours
+  - Minimum passing in SEE: 35% (18 out of 50 marks / 35 out of 100)
+  - Overall passing (CIE + SEE): 40% (40 out of 100 marks)
+* SEE Question Paper Pattern:
+  - Total 10 full questions (2 full questions from each of the 5 modules).
+  - Each full question carries 20 marks (maximum 3 sub-questions a, b, c covering
+    topics across that module).
+  - Students must answer ANY 5 full questions, selecting ONE full question from
+    each module.
+
+--------------------------------------------------------------------------------
+PRESCRIBED TEXTBOOKS & REFERENCE BOOKS
+--------------------------------------------------------------------------------
+TEXTBOOKS:
+1. K. Aswathappa, "Human Resource Management: Text and Cases", McGraw Hill Education
+   (Latest / 8th or 9th Edition).
+2. Gary Dessler and Biju Varkkey, "Human Resource Management", Pearson Education
+   (15th / 16th Edition).
+
+REFERENCE BOOKS:
+3. V.S.P. Rao, "Human Resource Management: Text and Cases", Excel Books.
+4. P. Subba Rao, "Personnel and Human Resource Management", Himalaya Publishing House.
+5. C.B. Mamoria & S.V. Gankar, "Personnel Management / Human Resource Management", HPH.
+6. David A. DeCenzo & Stephen P. Robbins, "Fundamentals of Human Resource Management", Wiley.
+7. John M. Ivancevich, "Human Resource Management", McGraw Hill.
+8. Arun Monappa, "Industrial Relations", Tata McGraw Hill.
+
+ONLINE E-RESOURCES (CITED IN OFFICIAL VTU SYLLABI):
+* NPTEL - Human Resource Management I: https://nptel.ac.in/courses/110105069
+* NPTEL - Principles of Human Resource Management: https://nptel.ac.in/courses/122105020
+* VTU Official UG Syllabus Portal: https://vtu.ac.in/en/b-e-scheme-syllabus/
+================================================================================

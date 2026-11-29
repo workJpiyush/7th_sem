@@ -1,0 +1,66 @@
+# VTU Previous Year Question Papers (PYQs) Links - BEC701 (2022 Scheme) & Related Schemes
+# Local downloaded PDFs in this folder:
+#   - BEC701_VTU_PYQ_Dec2025_Jan2026.pdf (2 pages, watermark-free Acharya DSpace scan)
+#   - BEC701_VTU_PYQ_JuneJuly2026.pdf (2 pages, EPCET clean scan)
+
+=== VTU BEC701 Dec 2025 / Jan 2026 University Question Paper (Clean Scan - Acharya DSpace) ===
+URL: http://13.232.72.61:8080/jspui/bitstream/123456789/10167/9/Microwave%20Engineering%20and%20Antenna%20Theory-%20BEC701.pdf
+Source: Acharya Institutes DSpace Institutional Repository (http://13.232.72.61:8080/jspui/handle/123456789/10167)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5 (Full 100 Marks, Q1-Q10)
+Notes: Downloaded locally as BEC701_VTU_PYQ_Dec2025_Jan2026.pdf (2 pages, crisp watermark-free scan of official VTU Dec 2025/Jan 2026 exam paper).
+---
+
+=== VTU BEC701 Dec 2025 / Jan 2026 Question Paper (VTUMate Mirror) ===
+URL: https://drive.google.com/file/d/1Isu8WK_U4d8uBuj9BfmAWYqWa538LgrJ/view?usp=drivesdk
+Source: VTUMate (CMRIT Library scan)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Alternate clean scan of the Dec 2025 / Jan 2026 BEC701 paper (same exam paper as Acharya DSpace copy; not duplicated locally).
+---
+
+=== VTU BEC701 Dec 2025 / Jan 2026 Question Paper (VTUSync Mirror) ===
+URL: https://drive.google.com/uc?export=download&id=13yHlHxlL-3ysZRpRuB7bFhAIYk9cOzfv
+Source: VTUSync (https://vtusync.in)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Alternate scan with VTUSYNC watermark of the Dec 2025 / Jan 2026 BEC701 exam paper.
+---
+
+=== VTU BEC701 June / July 2026 University Question Paper (EPCET Mirror) ===
+URL: https://drive.google.com/uc?export=download&id=1-lI2pigjtWdwMLR-wGDSue-L4so8Bb5t
+Source: VTUMate / East Point College of Engineering & Technology (EPCET Archive: https://epcet.edu.in/wp-content/uploads/2026/11/ECE-QP-2026.zip)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5 (Full 100 Marks, Q1-Q10)
+Notes: Downloaded locally as BEC701_VTU_PYQ_JuneJuly2026.pdf (2 pages, crisp EPCET scan of official VTU June/July 2026 exam paper).
+---
+
+=== VTU BEC701 June / July 2026 Question Paper (VTUMate Mirror) ===
+URL: https://drive.google.com/file/d/1TFPStOoB_Cd-LeNf4YqJGioH-ChLtiI4/view?usp=drivesdk
+Source: VTUMate (https://vtumate.in)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Alternate scan of the June / July 2026 BEC701 exam paper (same exam paper as EPCET copy).
+---
+
+=== VTU BEC701 June / July 2026 Question Paper (VTUSync Mirror) ===
+URL: https://drive.google.com/uc?export=download&id=1K5vIMj9WEGuwCZe2UKwGjKnbPJZugVCE
+Source: VTUSync (https://vtusync.in)
+Type: Previous Year Question Paper (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Alternate Acharya Library scan of the June / July 2026 BEC701 exam paper.
+---
+
+=== VTU 17EC71 Microwave and Antennas Question Papers Archive (Older 2017 CBCS Scheme) ===
+URL: https://www.vturesource.com/vtu-question-papers/EC/2017/17EC71/Microwave-and-Antennas
+Source: VTUResource
+Type: Previous Year Question Papers Hub (VTU 2017 CBCS Scheme - 17EC71, Related Reference)
+Module Coverage: Modules 1 to 5 (Overlapping Transmission Lines, S-Parameters, Passive Devices, Antenna Arrays, Wire/Loop/Horn/Yagi-Uda/Microstrip Antennas)
+Notes: Archive containing related older-scheme 17EC71 question papers (useful for extra practice on antenna derivations and microwave passive devices; note 17EC71 includes microwave tubes omitted in BEC701):
+  - Jan 2019: https://www.vturesource.com/vtu/7530135491/Microwave-and-Antennas/17EC71/Jan-2019
+  - Aug 2021: https://www.vturesource.com/vtu/1113914882/Microwave-and-Antennas/17EC71/Aug-2021
+  - Mar 2022: https://www.vturesource.com/vtu/8118228640/Microwave-and-Antennas/17EC71/Mar-2022
+  - Aug 2022: https://www.vturesource.com/vtu/5643057730/Microwave-and-Antennas/17EC71/Aug-2022
+  - Jul 2023: https://www.vturesource.com/vtu/6883582915/Microwave-and-Antennas/17EC71/Jul-2023
+  (Note: Do NOT confuse with 18EC71, which was Computer Networks under the 2018 scheme.)
+---

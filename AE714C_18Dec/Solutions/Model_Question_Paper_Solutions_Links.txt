@@ -1,0 +1,28 @@
+# BEC714C - Automotive Electronics (VTU 2022 Scheme)
+# Model Question Paper & Question Bank Solutions
+
+=== BEC714C Model Question Paper Scheme & Solutions (KLS VDIT, Prof. Deepak Sharma, AY 2025-26) ===
+URL: https://takeiteasyengineers.com/bec714c/bec714c-practice-mqp-automotive-electronics-tie/
+Direct PDF URL: https://drive.google.com/file/d/1t3UZ88Sq0Qy11QELKNM_vmJyMYGKktD4/view
+Local File: BEC714C_Model_QP_Scheme_and_Solutions_KLS_VDIT_2025.pdf (46 pages, 6.3 MB)
+Source: Take It Easy Engineers (TIE) / Department of ECE, KLS Vishwanathrao Deshpande Institute of Technology (VDIT), Haliyal
+Type: Complete Handwritten Scheme & Solutions to BEC714C Model Question Paper
+Module Coverage: Modules 1-5 (Q1A/B through Q10A/B, 100 Marks)
+Notes: Verified and downloaded complete 46-page PDF dated 15/07/2025 with clear handwritten explanations, block diagrams, and circuit/system sketches for all 10 full questions (with internal choices). Question paper pages (1-2) are also saved separately in Question_Papers/BEC714C_Model_Question_Paper_KLS_VDIT_2025.pdf.
+---
+
+=== Automotive Electronics Question Paper Solutions (Scribd) ===
+URL: https://www.scribd.com/document/1016409407/Automotive-Electronics-Question-Paper-Solutions
+Source: Scribd
+Type: Solved Question Paper / Scheme Solutions
+Module Coverage: Modules 1-5
+Notes: Additional compiled Automotive Electronics question paper solutions on Scribd (requires Scribd access to download directly).
+---
+
+=== Reference Textbook & Faculty Notes for Self-Solving PYQs ===
+URL: https://vtusync.in/automotive-electronics-bec714c-notes-2-sjbit/
+Source: VTUSync / SJBIT ECE Faculty Notes & Ribbens 6th Ed. Textbook (downloaded in Notes/)
+Type: Textbook & Detailed Faculty Notes
+Module Coverage: Modules 1-5
+Notes: Since VTU 2022 scheme (BEC714C) solved PYQ sets are relatively limited online, pair Question_Papers/18EC742_VTU_PYQ_Feb_2023.pdf and 18EC742_VTU_PYQ_Jan_2024.pdf with Notes/VTUSync_SJBIT_Module1..5.pdf and Notes/BEC714C_Textbook_VTUSync.pdf (William B. Ribbens, 6th Ed.) which contain direct step-by-step answers and diagrams for almost all 18EC742 & BEC714C exam questions.
+---

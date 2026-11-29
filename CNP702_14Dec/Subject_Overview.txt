@@ -1,0 +1,289 @@
+================================================================================
+VTU 2022 SCHEME — SUBJECT OVERVIEW & EXAM PREPARATION GUIDE
+Subject: COMPUTER NETWORKS & PROTOCOLS (BEC702 / BTE702)
+Semester: VII Semester B.E. (ECE) | Credits: 04 | Type: IPCC (3:0:2:0)
+================================================================================
+
+1. HIGH-LEVEL OVERVIEW OF THE SUBJECT
+--------------------------------------------------------------------------------
+Computer Networks and Protocols (BEC702) is an Integrated Professional Core
+Course (IPCC) for 7th Semester Electronics & Communication Engineering under
+the VTU 2022 CBCS Scheme. It teaches how data travels from a physical bit stream
+on a wired/wireless link all the way up to end-user Internet applications such as
+HTTP, FTP, Email, and DNS.
+
+Because BEC702 is an IPCC (3L : 0T : 2P : 0S), theory and laboratory concepts
+are tightly integrated:
+- Primary Textbook: Behrouz A. Forouzan, "Data Communications and Networking"
+  (5th Edition, McGraw Hill, 2016). Almost every theory module, diagram, and
+  question directly follows Forouzan 5th Edition chapters and terminology.
+- Evaluation Split:
+  * CIE = 50 Marks (30 Theory [Tests + Assignments] + 20 Practical [Lab Records
+    15 + Lab Test 5]). Minimum required: 12/30 Theory + 8/20 Practical = 20/50.
+  * SEE = 50 Marks (100-mark 3-hour theory exam scaled to 50; min 35/100 to pass).
+  * CRITICAL IPCC RULE: Up to 4–5 questions (maximum 20 marks total) in the
+    Theory SEE exam paper are asked directly from the 12 Lab Experiments
+    (especially the C/C++ programs: Bit Stuffing, Byte/Character Stuffing,
+    Distance Vector Routing, Dijkstra's Algorithm, CRC-CCITT, Stop-and-Wait /
+    Sliding Window, and Leaky Bucket).
+
+================================================================================
+2. KEY TOPICS & CONCEPTS PER MODULE (WITH FOROUZAN 5TH ED. MAPPING)
+================================================================================
+
+MODULE 1: Introduction, TCP/IP vs OSI & Data-Link Layer Intro
+(Forouzan Sections: 1.1, 1.2, 1.3.1–1.3.4, 2.2, 2.3, 9.1, 9.2.1, 9.2.2)
+- Data Communication Fundamentals:
+  * 5 components: Message, Sender, Receiver, Transmission Medium, Protocol.
+  * Data representation (text, numbers, images, audio, video) and Data flow
+    (Simplex, Half-Duplex, Full-Duplex).
+- Network Basics & Physical Structures:
+  * Criteria: Performance (transit/response time, throughput, delay),
+    Reliability, Security.
+  * Connection types (point-to-point vs multipoint) & Physical Topologies
+    (Mesh, Star, Bus, Ring — advantages, disadvantages, cable/port counts).
+  * Network types: LAN, WAN (point-to-point vs switched), Switching (circuit vs
+    packet switching), The Internet.
+- Protocol Layering & Network Models:
+  * 5-layer TCP/IP Protocol Suite (Physical, Data-Link, Network, Transport,
+    Application): functions, PDUs (bits, frame, datagram/packet, segment,
+    message), logical host-to-host / process-to-process connections, and role of
+    link-layer switches (2 layers) vs routers (3 layers).
+  * Encapsulation & Decapsulation across hosts and intermediate nodes.
+  * Four-level Addressing, Multiplexing & Demultiplexing.
+  * 7-layer OSI Reference Model vs TCP/IP comparison.
+- Data-Link Layer Intro & ARP:
+  * Nodes & links, DLC services, point-to-point vs broadcast links, DLC vs MAC
+    sublayers.
+  * Link-layer addressing (unicast, multicast, broadcast).
+  * ARP (Address Resolution Protocol): mapping 32-bit IPv4 to 48-bit MAC,
+    broadcast ARP Request + unicast ARP Reply, and complete ARP packet format.
+
+MODULE 2: Data Link Control, MAC, Connecting Devices & Wired/Wireless LANs
+(Forouzan Sections: 11.1, 12.1, 13.1, 13.2.1–13.2.5, 15.1, 17.1, 17.2)
+- DLC Services (11.1):
+  * Framing: Character-oriented (Byte stuffing with FLAG + ESC) vs Bit-oriented
+    (HDLC flag 01111110 + Bit stuffing after five consecutive 1s).
+  * Flow Control and Error Control basics (note: Lab Expt 10 covers CRC-CCITT).
+- Random Access MAC Protocols (12.1):
+  * ALOHA (Pure ALOHA & Slotted ALOHA — vulnerable time & throughput problems).
+  * CSMA: 1-persistent, non-persistent, p-persistent methods & flowcharts.
+  * CSMA/CD: collision detection, minimum frame size rule, jamming signal,
+    exponential backoff, efficiency.
+  * CSMA/CA: hidden/exposed terminal issues, IFS (DIFS/SIFS), Contention
+    Window (backoff timer), RTS/CTS/ACK, 3 strategies to avoid collisions.
+- Ethernet (13.1, 13.2.1–13.2.5):
+  * IEEE Project 802, Ethernet evolution, Standard Ethernet (10 Mbps): MAC
+    frame format (Preamble, SFD, Dest MAC, Src MAC, Length/Type, Data [46–1500B],
+    CRC [4B]), addressing, slot time (512 bits / 51.2 us), min 64B / max 1518B.
+- Connecting Devices & VLANs (17.1, 17.2):
+  * Hubs (physical layer), Link-layer switches (self-learning MAC table,
+    forwarding/filtering), Loop problem & Spanning Tree Algorithm (BPDU/root).
+  * Virtual LANs (VLANs): membership criteria (interface, MAC, IP, multicast),
+    configuration (manual/semi-auto/auto), inter-switch trunking (802.1Q tag),
+    advantages (broadcast domain isolation, security, flexibility).
+- Wireless LANs (15.1):
+  * Architectural Comparison: Wired vs Wireless LANs (medium, host mobility,
+    hidden/exposed stations, signal fading), Characteristics (attenuation,
+    interference, multipath), Access Control, IEEE 802.11 BSS & ESS.
+
+MODULE 3: Network Layer, IPv4/IPv6 & Unicast Routing
+(Forouzan Sections: 18.1 [excl. 18.1.3], 18.2, 18.4, 19.1, 20.1, 20.2, 22.1, 22.2)
+- Network Layer Services & Packet Switching (18.1, 18.2):
+  * Packetizing, Routing & Forwarding (routing table vs forwarding table),
+    Error/Flow/Congestion control at network layer.
+  * Datagram approach (connectionless, forwarding table by dest addr) vs
+    Virtual-Circuit approach (connection-oriented: Setup, Data Transfer,
+    Teardown phases; VCI label swapping).
+- IPv4 Addressing, DHCP & NAT (18.4):
+  * 32-bit address space, Classful (Classes A, B, C, D, E + default masks +
+    limitations) vs Classless (CIDR slash notation /n, block allocation rules,
+    subnet design numericals).
+  * DHCP (Dynamic Host Configuration Protocol): DORA process (Discover, Offer,
+    Request, Ack), 4-state transition/port 67-68.
+  * NAT (Network Address Translation): private IP ranges (10/8, 172.16/12,
+    192.168/16), translation table, NAPT with port numbers.
+- IPv4 & IPv6 Protocols (19.1, 22.1, 22.2):
+  * IPv4 Datagram format (20–60 byte header: Ver, HLEN, Services, Total Len,
+    Identification, Flags [D, M], Fragment Offset, TTL, Protocol, Header
+    Checksum, Src/Dest IP, Options).
+  * IPv4 Fragmentation numericals (MTU, offset in 8-byte units) & Options.
+  * Security of IPv4 Datagrams (packet sniffing, modification, IP spoofing;
+    IPsec intro).
+  * IPv6 Addressing (128-bit colon-hex, zero compression, address types) and
+    IPv6 Packet Format (fixed 40-byte base header, Next Header, Hop Limit,
+    extension headers).
+- Unicast Routing Algorithms (20.1, 20.2):
+  * Distance Vector Routing (Bellman-Ford equation, vector sharing with
+    neighbors, Count-to-Infinity / split horizon / poison reverse).
+  * Link State Routing (LSP flooding, link-state database, Dijkstra's shortest
+    path tree worked numericals).
+  * Path Vector Routing (AS paths, loop prevention in BGP/inter-domain).
+
+MODULE 4: Transport Layer, UDP & TCP
+(Forouzan Sections: 23.1, 23.2.1–23.2.5, 24.2, 24.3.1–24.3.4, 24.3.6, 24.3.8, 24.3.9)
+- Transport Layer Basics & Flow/Error Protocols (23.1, 23.2.1–23.2.5):
+  * Process-to-process delivery (port numbers), Connectionless vs
+    Connection-oriented services.
+  * Protocol evolution with FSMs & timelines: Simple Protocol -> Stop-and-Wait
+    (1-bit seq/ack, FSM, inefficiency on high-BDP links) -> Go-Back-N
+    (sliding send window size W_s < 2^m, cumulative ACK, receive window = 1,
+    proof why 2^m fails) -> Selective Repeat (send & receive windows <= 2^(m-1),
+    NAK/selective retransmission) -> Piggybacking.
+- UDP (24.2):
+  * User Datagram format (8-byte header: Src Port, Dest Port, Length, Checksum
+    + pseudo-header calculation for checksum), connectionless unreliable
+    services, applications (DNS, SNMP, real-time multimedia).
+- TCP (24.3.1–24.3.4, 24.3.6, 24.3.8, 24.3.9):
+  * TCP Services (stream delivery, full-duplex, multiplexing, reliable, flow &
+    congestion control) & Features (numbering system: byte number/seq no/ack
+    no, flow control, error control).
+  * TCP Segment format (20–60B header, 6 control flags: URG, ACK, PSH, RST,
+    SYN, FIN).
+  * TCP Connection Management: 3-way handshake setup, data transfer, 3/4-way
+    tear-down (half-close).
+  * Complete TCP State Transition Diagram (CLOSED, LISTEN, SYN_SENT, SYN_RCVD,
+    ESTABLISHED, FIN_WAIT_1/2, TIME_WAIT, CLOSE_WAIT, LAST_ACK, etc.).
+  * Windows in TCP (Send window, Receive window, Zero window / probing) &
+    Error control (checksum, ACK, retransmission timers, fast retransmit).
+  * TCP Congestion Control (Slow Start [exponential cwnd], Congestion Avoidance
+    [AIMD linear], Congestion Detection / Fast Recovery — Tahoe vs Reno).
+
+MODULE 5: Application Layer & Quality of Service (QoS)
+(Forouzan Sections: 25.1, 26.1.2, 26.2, 26.3, 26.6, 30.1, 30.2)
+- Application Layer Paradigms (25.1):
+  * Providing services, Client-Server vs Peer-to-Peer (P2P) paradigms, logical
+    connection at application layer, socket concept.
+- Standard Client-Server Protocols:
+  * HTTP (26.1.2): Persistent vs Non-persistent connections, HTTP Request &
+    Response message formats, status codes, methods (GET, POST, HEAD, PUT),
+    cookies, conditional GET.
+  * FTP (26.2): Two-connection architecture — Control connection (port 21,
+    persistent, NVT ASCII commands) vs Data connection (port 20 / passive,
+    transferring files).
+  * Electronic Mail (26.3): Architecture (User Agent, Message Transfer Agent
+    [SMTP], Message Access Agent [POP3 / IMAP4]), 3 phases of mail transfer
+    (connection establishment, mail transfer, termination), MIME.
+  * DNS (26.6): Hierarchical Domain Name Space (root, generic/country/inverse
+    TLDs), DNS in the Internet, Recursive vs Iterative Resolution, DNS Message
+    format (query & response), Resource Records, Registrars, DDNS, DNS Security
+    (DNSSEC).
+- Quality of Service (QoS) (30.1, 30.2):
+  * Data-flow characteristics (Reliability, Delay, Jitter, Bandwidth).
+  * Flow control to improve QoS: Scheduling (FIFO, Priority, Weighted Fair
+    Queuing), Traffic Shaping (Leaky Bucket & Token Bucket algorithms — ties
+    directly to Lab Expt 12!), Resource Reservation, Admission Control.
+
+================================================================================
+3. IMPORTANT FORMULAS, NUMERIC RULES & CONCEPTS TO REMEMBER
+================================================================================
+- Mesh Topology Links:
+  * Simplex/directed physical links = n(n - 1)
+  * Full-duplex links = n(n - 1) / 2 ; I/O ports per node = (n - 1)
+- Delay & Bandwidth-Delay Product (BDP):
+  * Transmission delay: T_fr = L / B   (L = frame size in bits, B = bandwidth in bps)
+  * Propagation delay: T_p = d / v   (d = distance, v = propagation speed, ~2e8 m/s in copper/fiber)
+  * BDP (bits in flight) = B * T_p
+  * Stop-and-Wait efficiency: eta = T_fr / (T_fr + 2*T_p) = 1 / (1 + 2a), where a = T_p / T_fr
+- Random Access MAC (Module 2):
+  * Pure ALOHA: Vulnerable time = 2 * T_fr ; Throughput S = G * e^(-2G) ; Max S = 1/(2e) = 0.184 (18.4%) at G = 0.5
+  * Slotted ALOHA: Vulnerable time = T_fr ; Throughput S = G * e^(-G) ; Max S = 1/e = 0.368 (36.8%) at G = 1
+    (Remember: Offered load G = lambda * T_fr = (frames/sec * frame_bits) / bandwidth_bps)
+  * CSMA/CD Minimum Frame Length: T_fr >= 2 * T_p => L_min = Bandwidth * (2 * T_p)
+    (Standard 10 Mbps Ethernet slot time = 512 bits = 64 bytes => 51.2 us)
+  * Ethernet Efficiency: eta = 1 / (1 + 6.44 * a), where a = T_p / T_fr
+- IPv4 Addressing & Subnetting (Module 3):
+  * Classful first-octet / leading bits:
+    - Class A (0xxxxxxx): 0–127, /8    | Class B (10xxxxxx): 128–191, /16
+    - Class C (110xxxxx): 192–223, /24 | Class D (1110): 224–239 (Multicast)
+    - Class E (1111): 240–255 (Reserved)
+  * CIDR block size N = 2^(32 - n); First address = (addr AND mask);
+    Last address = (addr OR NOT mask); Usable hosts = N - 2.
+  * IPv4 Fragmentation Offset: byte_offset / 8 (each non-final fragment payload
+    must be a multiple of 8 bytes). HLEN = header_bytes / 4 (min 5 => 20 bytes).
+- Transport Layer Window Limits & Checksum (Module 4):
+  * Go-Back-N: Max Send Window Size <= 2^m - 1 (must be < 2^m), Receive Window = 1.
+  * Selective Repeat: Max Send Window = Receive Window <= 2^(m - 1).
+  * TCP Sequence Numbering: Seq_next = Seq_curr + bytes_in_segment; SYN & FIN each consume 1 sequence number.
+  * UDP Header Hex Decoding: 16-bit Src Port | 16-bit Dest Port | 16-bit Total Len (header 8B + data) | 16-bit Checksum.
+- Standard Port Numbers to Memorize:
+  * FTP Data: 20 | FTP Control: 21 | TELNET: 23 | SMTP: 25 | DNS: 53 |
+    DHCP Server/Client: 67/68 | HTTP: 80 | POP3: 110 | IMAP4: 143 | HTTPS: 443.
+
+================================================================================
+4. EXAM PREPARATION TIPS (BASED ON ACTUAL 2025–2026 VTU BEC702 PAPERS)
+================================================================================
+1. DO NOT SKIP THE C PROGRAMS FROM LAB EXPT 7–12:
+   In the Dec.2025/Jan.2026 BEC/BTE702 SEE paper, 20 full marks (the maximum
+   allowed under IPCC rules!) came directly from C lab code:
+   - Q3c: C program for Bit stuffing (5 Marks)
+   - Q4c: C program for Byte/Character stuffing (5 Marks)
+   - Q6b: Distance Vector Routing explanation + C program (10 Marks)
+   Always be ready to write clean C code for: Bit & Byte stuffing, CRC-CCITT,
+   Distance Vector Routing, Dijkstra's Shortest Path, Stop-and-Wait / Sliding
+   Window, and Leaky Bucket! (Refer to Notes/Lab_Manuals/BEC702_Lab_Manual_SJCIT_2025-26.pdf.)
+
+2. Diagrams Are Mandatory for High Marks:
+   Almost every 10-mark question in Dec.2025/Jan.2026 and June/July 2026 asks
+   explicitly for a "neat diagram" or "flow diagram":
+   - TCP/IP logical connections & Encapsulation/Decapsulation
+   - Physical Topologies (Mesh, Star, Bus, Ring)
+   - ARP operation + ARP packet format (word-aligned 32-bit rows)
+   - CSMA 3 persistence methods, CSMA/CD & CSMA/CA flowcharts
+   - Ethernet 802.3 Frame format (with byte counts)
+   - Virtual Circuit 3 phases & NAT translation
+   - IPv4 Datagram header & TCP Segment header (32-bit grid with bit offsets 0–31)
+   - TCP State Transition Diagram (make sure states and arrows match Forouzan!)
+   - Go-Back-N & Selective Repeat sliding window diagrams + window size proof
+   - FTP dual connection (Control 21 vs Data 20), Email architecture (UA/MTA/MAA),
+     HTTP Request/Response format, Recursive/Iterative DNS resolution.
+
+3. Check Your Scheme & Module Order When Using Older Notes:
+   - Note that `ATME_Notes` in VTUSync follows an older module ordering (e.g.,
+     its Module 3 covers Wireless LANs, Module 4 covers Network Layer, Module 5
+     covers Transport Layer). Cross-check EVERY note file against Syllabus.txt!
+   - `SCE_Notes` (P. Agalya), `MITE_Notes`, `VTU_Academy`, and `AZDocuments`
+     align directly with the BEC702 5-module sequence.
+   - Some question banks (like VTUSync's generic QB Q23–25 mentioning
+     Public Key Cryptography / Digital Signatures / Firewalls) mix in older
+     18EC71 syllabus topics — verify against `Syllabus.txt` before spending
+     exam revision time on Cryptography/Firewalls (NOT in BEC702 Module 5,
+     which ends at DNS + QoS!).
+
+4. Practice Numericals for Full-Score Safety:
+   - Slotted ALOHA & Pure ALOHA throughput (e.g., 200-bit frames on 200 kbps)
+   - CSMA/CD minimum frame size & Ethernet efficiency
+   - Classless IPv4 subnet design / address block calculation (like `/24` split
+     into 120, 60, 10 host subblocks)
+   - Dijkstra shortest-path table & Distance Vector iteration tables
+   - Go-Back-N `W < 2^m` justification example & UDP hex header decoding.
+
+================================================================================
+5. RECOMMENDED STUDY APPROACH
+================================================================================
+- Phase 1 (Core Structure & Easy Scoring — Modules 1 & 5):
+  Start with Module 1 (Topologies, TCP/IP vs OSI, Encapsulation, ARP) and
+  Module 5 (HTTP, FTP, Email/SMTP-POP3-IMAP, DNS, QoS/Leaky Bucket). Both are
+  highly visual, straightforward to master, and guaranteed 40 marks in the exam.
+  Use `VTU_Academy` handwritten notes + video lectures + `SCE_Notes` for crisp
+  exam-ready diagrams.
+
+- Phase 2 (Algorithms, Packet Formats & Numericals — Modules 3 & 4):
+  Move to Module 3 (Datagram/VC switching, IPv4/CIDR/DHCP/NAT, IPv4 & IPv6
+  headers, Distance Vector & Dijkstra) and Module 4 (Stop-and-Wait, Go-Back-N,
+  Selective Repeat, UDP, TCP Segment, State Diagram, Congestion Control). Solve
+  worked examples from `Forouzan 5th Edition` (`MITE_Notes` is very thorough
+  for diagrams and textbook examples).
+
+- Phase 3 (MAC Layer & Wireless Details — Module 2 + Practical C Programs):
+  Cover Module 2 (Framing/Stuffing, ALOHA/CSMA/CD/CA, Standard Ethernet,
+  Switches/Spanning Tree/VLANs, Wireless LAN comparison), AND simultaneously
+  practice writing the 6 C programs (Expts 7–12) from `BEC702_Lab_Manual_SJCIT`
+  on paper without syntax errors.
+
+- Phase 4 (Exam Simulation & PYQ Revision):
+  Attempt both actual 2025–2026 VTU BEC/BTE702 SEE papers (`Dec.2025/Jan.2026`
+  and `June/July 2026`) plus the `KLS VDIT Model Question Paper & Solution`
+  and relevant `21EC53` / `18EC71` papers under a 3-hour timer, verifying your
+  diagrams and byte-level header layouts against Forouzan 5th Edition.
+================================================================================

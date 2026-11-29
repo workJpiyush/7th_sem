@@ -1,0 +1,172 @@
+================================================================================
+MODULE 2 NOTES: HR PLANNING, RECRUITMENT AND SELECTION
+Subject: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+Primary References: K. Aswathappa (HRM Text & Cases), Gary Dessler (HRM)
+================================================================================
+
+1. HUMAN RESOURCE PLANNING (HRP)
+--------------------------------------------------------------------------------
+* Definition (Vetter): "HRP is the process by which management determines how an
+  organization should move from its current manpower position to its desired manpower
+  position."
+* Simple Formula: Right Number + Right Kind of People + Right Place + Right Time.
+
+Objectives & Importance of HRP:
+1. Ensure optimum utilization of existing human resources.
+2. Forecast future talent shortages or surpluses well in advance.
+3. Align workforce skills with business expansion, automation, and tech shifts.
+4. Control labor costs and estimate recruitment & training budgets accurately.
+5. Facilitate succession planning for key leadership and technical positions.
+
+2. THE HRP PROCESS (STEP-BY-STEP FLOWCHART)
+--------------------------------------------------------------------------------
+  [1. Organizational Objectives & Strategic Plans]
+                        |
+                        v
+  +---------------------------------------------+
+  | 2. HR Demand Forecasting  | 3. HR Supply    |
+  | (Manpower Requirements)   | Forecasting     |
+  +---------------------------------------------+
+                        |
+                        v
+  [4. Net HR Gap Analysis (Demand - Supply)]
+       /                               \
+      v (Shortage)                      v (Surplus)
+  [5a. Action Plan:                [5b. Action Plan:
+   Recruitment, Training,           Redeployment, Hiring Freeze,
+   Overtime, Outsourcing]           VRS / Golden Handshake, Layoff]
+       \                               /
+        v                             v
+  [6. Implementation, Monitoring, Control & Review]
+
+3. DEMAND & SUPPLY FORECASTING TECHNIQUES
+--------------------------------------------------------------------------------
+A. HR Demand Forecasting (How many people & skills will we need?):
+1. Managerial Judgment (Bottom-up or Top-down estimates by experienced managers).
+2. Ratio-Trend Analysis: Studying past ratios (e.g., Production Volume : Operators,
+   or Sales Revenue : Sales Staff) to project future headcount.
+3. Work Study / Work-Load Analysis: Measuring standard man-hours required per unit
+   of output (Total Work Load / Standard Output per Worker).
+4. Delphi Technique: Iterative anonymous questionnaires sent to a panel of experts
+   until consensus is reached (avoids groupthink).
+5. Regression / Econometric Models: Statistical equations linking headcount to
+   multiple business variables (output, sales, capacity).
+
+B. HR Supply Forecasting (Where will candidates come from?):
+- Internal Supply:
+  1. Skills Inventory / Manpower Inventory: Database of current employees' skills,
+     education, certifications, and performance.
+  2. Replacement Charts / Succession Maps: Visual org charts showing incumbents and
+     ready-now / ready-later backups.
+  3. Markov Analysis (Transition Matrix): Probabilistic tracking of historical movement
+     (promotions, transfers, exits) across job grades year-over-year.
+- External Supply: Labor market demographics, engineering college output, unemployment
+  rates, competitor hiring trends.
+
+C. Barriers to Effective HRP:
+1. Top management lack of support (seeing HRP as mere paperwork).
+2. Rapid technological & market uncertainty (AI/automation disrupts 3-5 yr plans).
+3. Inaccurate HRIS / personnel records.
+4. Resistance from trade unions or line managers.
+5. Time-consuming and expensive forecasting processes.
+
+4. RECRUITMENT: MEANING, FACTORS & SOURCES
+--------------------------------------------------------------------------------
+* Definition (Flippo): "Recruitment is the process of searching for prospective
+  employees and stimulating them to apply for jobs in the organization."
+* Known as a POSITIVE process (aims to attract a large pool of qualified applicants).
+
+Factors Affecting Recruitment:
+* Internal Factors: Recruitment policy, size of firm, HR budget, growth/expansion
+  plans, pay package, employer brand image.
+* External Factors: Supply-demand in labor market, unemployment rate, competitor
+  packages, labor laws (reservation/equal opportunity), socio-cultural factors.
+
+Sources of Recruitment:
+A. INTERNAL SOURCES (Filling vacancies from within the company):
+   1. Transfers (lateral shift without pay/status change).
+   2. Promotions (vertical upward move with higher pay & responsibility).
+   3. Internal Job Postings (IJP) / Job Bidding on company intranet.
+   4. Employee Referrals (current staff recommend candidates; high retention).
+   5. Rehiring Former Employees / Retirees (boomerang employees).
+   * Merits: Cheaper, faster, high morale, known performance track record.
+   * Demerits: Inbreeding of ideas ("no fresh blood"), internal politics, limited pool.
+
+B. EXTERNAL SOURCES (Hiring from outside the organization):
+   1. Campus Recruitment (Engineering/MBA colleges - great for entry-level talent).
+   2. Job Portals & Social Recruiting (Naukri, LinkedIn, Indeed, Glassdoor).
+   3. Print/Online Advertisements & Career Pages.
+   4. Placement Agencies, Consultants & Headhunters (executive search).
+   5. Employment Exchanges (statutory for certain public-sector roles).
+   6. Walk-ins, Write-ins & Labor Contractors (for blue-collar/urgent roles).
+   7. Modern / Emerging Approaches: Poaching/Raiding, Virtual Job Fairs, AI Sourcing,
+      and Gamification (interactive coding/case challenges to attract Gen-Z talent).
+   * Merits: Fresh talent & innovation, wider choice, avoids internal bias.
+   * Demerits: Costly, time-consuming, longer onboarding, risk of wrong hire.
+
+5. SELECTION: PROCESS, TESTS & INTERVIEWS
+--------------------------------------------------------------------------------
+* Definition: Selection is the process of choosing from among the candidates (within
+  or outside the organization) the most suitable person for the current or future
+  position.
+* Known as a NEGATIVE process (screens out unsuitable candidates at each hurdle).
+
+7-Step Employee Selection Process (Standard Diagram):
+  [Pool of Applicants]
+         |
+         v
+  (1) Preliminary Screening / Resume Shortlisting -> (Reject unqualified)
+         |
+         v
+  (2) Application Blank / Online Form             -> (Collect standardized data)
+         |
+         v
+  (3) Selection Tests (Aptitude, Tech, Psychometric)-> (Reject below cutoff)
+         |
+         v
+  (4) Employment Interview (HR + Technical Panel) -> (Assess fit & depth)
+         |
+         v
+  (5) Reference & Background Verification         -> (Verify credentials)
+         |
+         v
+  (6) Medical / Physical Examination              -> (Ensure fitness for job)
+         |
+         v
+  (7) Final Job Offer & Contract Appointment      -> [Selected Candidate]
+
+Types of Selection Tests:
+1. Intelligence (IQ) / Cognitive Ability Tests: Memory, reasoning, verbal, numerical.
+2. Aptitude Tests: Potential to learn specific new skills (coding, mechanical, spatial).
+3. Achievement / Trade Tests: Measure current proficiency (e.g., live coding, CAD test).
+4. Personality Tests: Measure traits like Big Five (OCEAN), MBTI, emotional stability.
+5. Interest Tests: Match candidate preferences with career types.
+6. Psychometric & Integrity/Honesty Tests: Measure behavioral tendencies & ethics.
+* Key Test Metrics (Dessler):
+  - Reliability: Consistency of scores obtained by the same person on retesting.
+  - Validity: Accuracy with which a test measures what it claims to measure (predictive
+    validity = test score correlates with future job performance).
+
+Types of Employment Interviews:
+1. Structured (Directive) Interview: Pre-set standardized questions (highest validity).
+2. Unstructured (Non-directive) Interview: Free-flowing conversational style.
+3. Behavioral / Situational Interview: "Tell me about a time when..." (STAR method)
+   or hypothetical job scenarios.
+4. Stress Interview: Deliberately tests composure under pressure/criticism.
+5. Panel / Board Interview: Multiple interviewers (HR + Tech Leads) evaluate together.
+6. Group Discussion (GD): Evaluates communication, leadership, & teamwork in a group.
+
+Barriers to Effective Selection: Perception biases (halo, stereotyping), halo effect
+in interviews, unreliable tests, pressure to fill vacancies fast, weak reference checks.
+
+6. PLACEMENT, INDUCTION (ORIENTATION) & SOCIALIZATION
+--------------------------------------------------------------------------------
+* Placement: Assigning a selected candidate to the specific job/department matched to
+  their qualifications (Right Person -> Right Job). Reduces early attrition.
+* Induction / Orientation: Formal process of welcoming and introducing a new employee
+  to the organization's history, vision, policies, culture, peers, and job duties.
+* Socialization: Ongoing process through which new hires adapt to organizational norms
+  and values (3 Stages: Pre-arrival -> Encounter -> Metamorphosis).
+* Benefits of Proper Induction: Reduces "first-day anxiety" (reality shock), speeds up
+  time-to-productivity, lowers early 90-day turnover, builds commitment.
+================================================================================

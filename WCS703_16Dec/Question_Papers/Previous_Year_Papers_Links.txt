@@ -1,0 +1,112 @@
+================================================================================
+VTU 2022 SCHEME - WIRELESS COMMUNICATION SYSTEMS (BEC703)
+PREVIOUS YEAR QUESTION PAPERS LINKS (2022 SCHEME + RELEVANT OLDER SCHEMES)
+================================================================================
+
+--------------------------------------------------------------------------------
+PART A: VTU 2022 SCHEME - BEC703 OFFICIAL QUESTION PAPERS
+--------------------------------------------------------------------------------
+
+=== VTU BEC703 Dec 2025 / Jan 2026 Question Paper (CMRIT Scan - Downloaded Locally) ===
+URL: https://drive.google.com/file/d/1iCspGNfB0Rj47BTYILI36W8M8CZCk_Mb/view?usp=drivesdk
+Source: VTUMATE (CMRIT Library Archive)
+Type: Previous Year Question Paper (PDF, downloaded as VTU_BEC703_Dec2025_Jan2026_QP.pdf)
+Module Coverage: Modules 1 to 5 (Full 100-Mark VTU SEE Paper)
+Notes: Clean 2-up scan of the Dec 2025 / Jan 2026 VTU exam. Includes Rayleigh fading derivation + numerical (Pt=20dB, Pr>10dB), RMS delay spread, PN sequences, CDMA advantages, OFDM example, MIMO-OFDM transmitter, GSM/IP-Flat/LTE architectures, Multi-antenna techniques, MIMO system model, ZF receiver derivation + 3x2 H matrix numerical, MMSE receiver, LTE design/channels, OFDM frame structure, Uplink SC-FDMA.
+---
+
+=== VTU BEC703 Dec 2025 / Jan 2026 Question Paper (Acharya DSpace Mirror) ===
+URL: http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/10167/11/Wireless%20Communication%20Systems-%20BEC703.pdf
+Source: Acharya Institutes DSpace (http://lrc.acharyainstitutes.in:8080/jspui/handle/123456789/10167)
+Type: Previous Year Question Paper (PDF, 2 pages)
+Module Coverage: Modules 1 to 5
+Notes: Institutional library scan of the exact same Dec 2025 / Jan 2026 BEC703 VTU examination paper.
+---
+
+=== VTU BEC703 Dec 2025 / Jan 2026 Question Paper (VTUSync PYQFinder Mirror) ===
+URL: https://drive.google.com/file/d/1FBPSzXBxGPPv3-eGcHEczQCH2pDtN5_g/preview
+Source: VTUSync PYQFinder (https://vtusync.in/question-papers/2022-scheme/electronics-and-communication-engineering/7/bec703-wireless-communication-systems/)
+Type: Previous Year Question Paper
+Module Coverage: Modules 1 to 5
+Notes: Note - the direct Drive download file from this mirror had a corrupt/zero-padded PDF trailer at download time; use the CMRIT or Acharya DSpace copy saved locally instead.
+---
+
+=== VTU BEC703 June / July 2026 Question Paper (KLS VDIT - Downloaded Locally) ===
+URL: https://klsvdit.edu.in/question_papers/Question%20Paper/Question%20Paper/EC/BEC703.pdf
+Source: KLS Vishwanathrao Deshpande Institute of Technology (klsvdit.edu.in)
+Type: Previous Year Question Paper (PDF, 2 pages, downloaded as VTU_BEC703_June_July_2026_QP.pdf)
+Module Coverage: Modules 1 to 5 (Full 100-Mark VTU SEE Paper)
+Notes: Clean official scan of the June / July 2026 VTU BEC703 exam. Covers Rayleigh fading, wireless channel modelling, Doppler impact, coherence time, CDMA correlation/mechanism, MIMO-OFDM, SC-FDMA, 1G/2G/GSM/OFDMA, MIMO system model, MIMO beamforming, SVD & MIMO capacity, Radio Interface Architecture, Uplink SC-FDMA, LTE design & Downlink OFDMA resources.
+---
+
+=== VTU BEC703 June / July 2026 Question Paper (VTUSync PYQFinder Mirror) ===
+URL: https://drive.google.com/uc?export=download&id=1ZBCAhPxJsRwVztKi5n4rXr37sAi2Y5Iq
+Source: VTUSync PYQFinder (https://vtusync.in/vtu-pyqfinder/)
+Type: Previous Year Question Paper (PDF Mirror)
+Module Coverage: Modules 1 to 5
+Notes: Verified identical content to VTU_BEC703_June_July_2026_QP.pdf (Acharya Library watermark).
+---
+
+=== VTU BEC703 June / July 2026 Question Paper (VTUMATE KLS VDIT & EPCET Mirrors) ===
+URL: https://drive.google.com/file/d/1O3eix_ItFqJnK82E2vUlCQk7H1RClgEl/view?usp=drivesdk
+URL_2: https://drive.google.com/file/d/11Rw1oMWTNZIoL9NiLAdponl01GZRDmXf/view?usp=drivesdk
+URL_3: https://epcet.edu.in/wp-content/uploads/2026/11/ECE-QP-2026.zip
+Source: VTUMATE / EPCET Archive
+Type: Previous Year Question Paper Mirrors
+Module Coverage: Modules 1 to 5
+Notes: Additional verified mirrors for the June / July 2026 BEC703 VTU exam paper (EPCET ZIP contains all 2026 ECE question papers).
+---
+
+=== Scribd Mirrors of BEC703 Question Papers ===
+URL: https://www.scribd.com/document/982198509/WC-BEC703-qp
+URL_2: https://www.scribd.com/document/1074272981/BEC703
+Source: Scribd
+Type: Previous Year Question Papers (Online Preview)
+Module Coverage: Modules 1 to 5
+Notes: Online Scribd copies of the BEC703 university exam question papers (Dec 2025/Jan 2026 and June/July 2026).
+---
+
+--------------------------------------------------------------------------------
+PART B: RELEVANT OLDER SCHEME VTU QUESTION PAPERS (18EC81 / 17EC81)
+--------------------------------------------------------------------------------
+Note: Under VTU 2018 Scheme (18EC81: Wireless and Cellular Communication) and
+2017/2015 Scheme (17EC81 / 15EC81: Wireless Cellular and LTE 4G Broadband),
+VTU prescribed "Fundamentals of LTE" by Arunabha Ghosh et al. (the same Text Book 2
+as BEC703 Modules 3 & 5) along with wireless channel fading (delay spread, coherence
+bandwidth, Doppler spread, coherence time), GSM, CDMA, OFDM/PAPR, MIMO, OFDMA,
+SC-FDMA, and LTE architecture/channels. These older scheme papers are great extra
+practice for BEC703 Modules 1, 2, 3, 4, and 5!
+
+=== 18EC81 Wireless and Cellular Communication QP (2018 Scheme - Downloaded Locally) ===
+URL: http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/9687/1/Wireless%20and%20Cellular%20Communication-18EC81.pdf
+Source: Acharya Institutes DSpace
+Type: Previous Year Question Paper (2018 Scheme, downloaded as Older_18EC81_Acharya_QP.pdf)
+Module Coverage: Relevant to BEC703 Modules 1, 2, 3, 4, 5 (Delay spread, LTE, OFDMA, SC-FDMA, MIMO, GSM/CDMA)
+Notes: Clearly from 2018 Scheme (18EC81), NOT 2022 scheme. Useful for extra practice on fading metrics, LTE architecture, and multiple access.
+---
+
+=== 18EC81 Wireless and Cellular Communication Past Papers Collection (2018 Scheme) ===
+URL: https://www.vturesource.com/vtu-question-papers/EC/2018/18EC81/Wireless-and-Cellular-Communication
+Source: VTUResource
+Type: Previous Year Question Papers Index (Aug 2022, Jul 2023, July 2024)
+Module Coverage: Relevant to BEC703 Modules 1-5 (especially LTE & fading)
+Notes: 2018 Scheme archive on vturesource.com; check individual session links for PDFs.
+---
+
+=== 17EC81 Wireless Cellular and LTE 4G Broadband Past Papers Collection (2017 Scheme) ===
+URL: https://www.vturesource.com/vtu-question-papers/EC/2017/17EC81/Wireless-Cellular-and-LTE-4G-Broadband
+Source: VTUResource
+Type: Previous Year Question Papers Index
+Module Coverage: Relevant to BEC703 Modules 1, 2, 3, 4, 5 (uses same Ghosh LTE textbook!)
+Notes: 2017 Scheme archive on vturesource.com; LTE frame structure, OFDMA, SC-FDMA, and channel mapping questions overlap heavily with BEC703 Modules 3 & 5.
+---
+
+=== VTU PYQFinder & AZDocuments PYQ Hubs ===
+URL: https://vtusync.in/vtu-pyqfinder/
+URL_2: https://www.azdocuments.in/2026/05/vtu-previous-year-question-papers.html
+Source: VTUSync / AZDocuments
+Type: VTU Question Paper Portals
+Module Coverage: All Schemes / Semesters
+Notes: Search portals for VTU previous year papers across schemes.
+---
+================================================================================

@@ -1,0 +1,304 @@
+================================================================================
+SOLUTIONS TO CURATED MODEL QUESTION PAPER - SET 2
+Course: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+================================================================================
+
+--------------------------------------------------------------------------------
+                                MODULE - 1
+--------------------------------------------------------------------------------
+Q.01 a) Discuss the Harvard Model and Michigan (Fombrun) Model of HRM. [7 Marks]
+Ans:
+* Michigan / Fombrun Model ("Hard HRM" - 1984):
+  - Emphasizes tight strategic alignment between Organization Strategy, Structure, and
+    4 core HR functions: Selection, Appraisal, Rewards, and Development.
+  - Treats employees as a key resource to be optimized for business performance.
+* Harvard Model (Beer et al., "Soft HRM" - 1984):
+  - Balances Stakeholder Interests (shareholders, management, employees, govt, unions)
+    and Situational Factors (workforce traits, strategy, labor market, laws).
+  - Drives 4 HR Policy Choices: Employee Influence, HR Flow, Reward Systems, Work Systems.
+  - Produces 4 HR Outcomes ("4 Cs"): Commitment, Competence, Congruence, Cost-effectiveness
+    -> Long-term well-being (Individual, Organizational, Societal).
+
+Q.01 b) Job Design Techniques. [7 Marks]
+Ans:
+1. Job Simplification: Dividing work into narrow, repetitive standardized tasks (high
+   speed, low training cost, high boredom).
+2. Job Rotation: Periodic lateral movement across different tasks/departments at the
+   same level (reduces monotony, builds multi-skilling).
+3. Job Enlargement (Horizontal Loading): Adding more tasks of similar skill/authority
+   level to broaden scope without increasing decision power.
+4. Job Enrichment (Vertical Loading - Herzberg): Adding autonomy, planning, control,
+   and feedback responsibilities so the job becomes intrinsically motivating.
+
+Q.01 c) Core Competencies & Ethical Responsibilities of an HR Manager. [6 Marks]
+Ans:
+* Competencies: Business acumen, HR functional mastery, strategic thinking, data &
+  analytics literacy, empathy & active listening, negotiation & legal knowledge.
+* Ethics in HRM: Fair/unbiased hiring & appraisals, equal pay, data privacy (HRIS),
+  safe workplace, zero tolerance for harassment (POSH), honest communication.
+
+--- OR ---
+
+Q.02 a) Role Analysis & Why Job Analysis is the Cornerstone of HR. [7 Marks]
+Ans:
+* Role Analysis: Examines dynamic expectations held by role-set members (boss, peers,
+  subordinates, clients) rather than only static tasks.
+* Why Cornerstone of HR:
+  1. HRP & Recruitment: Defines what skills/headcount to hire (JD/JS).
+  2. Selection: Basis for test & interview criteria.
+  3. Training: Identifies KSA gaps in TNA.
+  4. Performance Appraisal: Provides KPIs/standards for evaluation.
+  5. Compensation: Basis for Job Evaluation & fair pay grades.
+  6. Health & Safety: Identifies workplace hazards.
+
+Q.02 b) Sample JD and JS for Graduate Engineer Trainee (ECE/IT). [7 Marks]
+Ans:
+* JOB DESCRIPTION (JD):
+  - Title: Graduate Engineer Trainee (GET) - Embedded/Software Systems
+  - Reports to: Senior Tech Lead | Location: Bengaluru
+  - Summary: Assist in designing, coding, testing, and debugging hardware/software.
+  - Key Duties: Write modular C/Python code, assist in PCB/firmware testing, document
+    test cases, collaborate in Agile sprints.
+* JOB SPECIFICATION (JS):
+  - Education: B.E./B.Tech in ECE/CSE/ISE (>= 65% or 7.0 CGPA, no active backlogs).
+  - Technical Skills: C/C++/Python, microcontrollers or networking, Git, Linux basics.
+  - Soft Skills: Problem-solving, teamwork, strong verbal & written communication.
+
+Q.02 c) Internal and External Environmental Factors Influencing HRM in India. [6 Marks]
+Ans:
+* External: Labor laws (Labour Codes, PF/ESI/POSH), globalization & MNC competition,
+  rapid tech/AI disruption, gig economy, demographic youth bulge, economic cycles.
+* Internal: Organizational strategy & culture, company size, leadership style, union
+  presence, financial health.
+
+--------------------------------------------------------------------------------
+                                MODULE - 2
+--------------------------------------------------------------------------------
+Q.03 a) Quantitative & Qualitative HRP Demand and Supply Forecasting. [8 Marks]
+Ans:
+* Demand Forecasting:
+  - Qualitative: Managerial Judgment (bottom-up/top-down), Delphi Technique (anonymous
+    iterative expert consensus).
+  - Quantitative: Ratio-Trend Analysis (historical ratio e.g. output:staff), Work Study
+    (Total Workload / Std Output per worker), Regression/Econometric modeling.
+* Supply Forecasting:
+  - Skills Inventory (database of internal skills/certifications), Replacement Charts
+    (key role backups), Markov Analysis (transition probability matrix predicting
+    promotions/transfers/exits across grades).
+
+Q.03 b) Modern/Emerging Approaches to Recruitment. [6 Marks]
+Ans:
+1. e-Recruitment: Company career portals, ATS (Applicant Tracking Systems), Naukri/Indeed.
+2. Social Recruiting: LinkedIn, GitHub/StackOverflow sourcing for tech talent.
+3. Gamification: Hackathons, coding challenges, simulated business games (engages Gen-Z).
+4. Employee Referral Programs: Bonus incentives to employees for referring qualified peers.
+5. AI-assisted Sourcing & Virtual Career Fairs.
+
+Q.03 c) Reliability, Validity & Psychometric Tests in Hiring. [6 Marks]
+Ans:
+* Reliability: Consistency of a test score when repeated over time (test-retest).
+* Validity: Accuracy with which a test measures what it intends to measure (Criterion/
+  Predictive validity = predicts actual job performance; Content validity).
+* Why Tech Firms Use Psychometric Tests: Objectively screen high applicant volumes,
+  assess cognitive agility, problem-solving, cultural fit, emotional stability (Big 5),
+  and integrity before costly technical/panel interviews.
+
+--- OR ---
+
+Q.04 a) Recruitment vs. Selection & Factors Affecting Recruitment. [7 Marks]
+Ans:
+* Recruitment (Positive Process): Attracts a large pool of applicants to apply.
+* Selection (Negative Process): Evaluates and rejects unsuitable candidates via hurdles.
+* Factors: Internal (firm image, pay policy, expansion, budget); External (labor
+  market supply, competitor offers, unemployment rate, labor laws).
+
+Q.04 b) Group Discussions (GD) & Structured Behavioral Interviews. [7 Marks]
+Ans:
+* GD: Evaluates communication clarity, active listening, teamwork, leadership, and
+  analytical thinking under peer pressure in campus hiring.
+* Structured Behavioral Interview: All candidates asked standardized past-behavior
+  questions ("Tell me about a time you resolved a team conflict") scored via STAR
+  (Situation, Task, Action, Result) rubrics; minimizes interviewer bias and maximizes
+  predictive validity.
+
+Q.04 c) Placement & Barriers to Effective Selection. [6 Marks]
+Ans:
+* Placement: Matching selected candidate to the exact role/team suited to their profile.
+* Barriers: Stereotyping/bias, halo effect, low test validity, rushing to fill seats,
+  incomplete background checks. Remedy: Standardized rubrics, trained interviewers,
+  valid psychometric + trade tests.
+
+--------------------------------------------------------------------------------
+                                MODULE - 3
+--------------------------------------------------------------------------------
+Q.05 a) Vestibule, Case Study, Role Playing & In-Basket Exercise. [8 Marks]
+Ans:
+1. Vestibule Training: Off-the-job simulated workstation using exact factory/lab
+   equipment so trainees learn safely without halting production or risking injury.
+2. Case Study: Trainees analyze real-world business problems in writing/discussion to
+   build analytical decision-making skills.
+3. Role Playing: Spontaneous acting out of interpersonal scenarios (e.g., handling
+   employee grievances or sales objections) to build empathy & communication.
+4. In-Basket Exercise: Trainee manages a realistic inbox of urgent emails, memos, &
+   crises within time limits—tests prioritization, delegation, & judgment.
+
+Q.05 b) Training Budget & Training ROI Calculation. [6 Marks]
+Ans:
+* Training Budget Components: Instructor/vendor fees, LMS/materials, facility/travel,
+  trainee wages during non-productive hours, evaluation costs.
+* Training ROI Formula (Phillips Level 5):
+  ROI (%) = [ (Net Monetary Training Benefits - Total Training Cost) / Total Training Cost ] x 100
+  (Benefits include higher output value, reduced scrap/rework, or lower attrition).
+
+Q.05 c) OJT Methods: Apprenticeship, Coaching, Mentoring, JIT. [6 Marks]
+Ans:
+1. Apprenticeship: Long-term classroom + hands-on craft training (Apprentices Act).
+2. Coaching: Continuous day-to-day skill guidance by immediate supervisor.
+3. Mentoring: Senior executive guides long-term career, culture, & growth of junior.
+4. JIT (Job Instruction Training): 4 steps — Prepare -> Present -> Try out -> Follow up.
+
+--- OR ---
+
+Q.06 a) Apply Kirkpatrick's 4-Level Model to a 2-Week Python & Cloud Training. [8 Marks]
+Ans:
+* Level 1 (Reaction): End-of-course survey (1-5 rating on trainer clarity, hands-on
+  labs, pace, relevance).
+* Level 2 (Learning): Pre-training vs. post-training Python coding quiz + live AWS/Cloud
+  deployment lab assessment (target >= 80% pass score).
+* Level 3 (Behavior): 90 days post-training audit of Git commits, cloud deployment PRs,
+  and manager observation checklists showing actual usage on client projects.
+* Level 4 (Results): Compare team KPIs pre vs post: 25% faster deployment cycle time,
+  30% fewer cloud configuration defects, and calculate Training ROI (%).
+
+Q.06 b) Sensitivity Training (T-Group) & Management Games. [6 Marks]
+Ans:
+* Sensitivity Training (T-Group): Small unstructured group discussions without agenda
+  to build self-awareness, emotional intelligence, & insight into how one affects others.
+* Management/Business Games: Competing teams run simulated enterprises over virtual
+  quarters making finance, marketing, & HR decisions—builds strategic thinking.
+
+Q.06 c) Adult Learning Principles (Andragogy) & Transfer of Training. [6 Marks]
+Ans:
+* Adult Learners: Need to know WHY they learn; self-directed; draw on prior work
+  experience; problem-centered; motivated by intrinsic growth.
+* Transfer Conditions: Supervisor support post-training, job relevance, opportunity
+  to practice immediately, reward systems reinforcing new behaviors.
+
+--------------------------------------------------------------------------------
+                                MODULE - 4
+--------------------------------------------------------------------------------
+Q.07 a) Traditional Appraisal Methods. [8 Marks]
+Ans:
+1. Graphic Rating Scales: Standardized 1-5 rating across traits (quality, teamwork).
+2. Paired Comparison: Each employee compared pairwise with every other; N(N-1)/2 pairs.
+3. Forced Distribution: Bell-curve quota (e.g., 10% top, 70% middle, 20% bottom).
+4. Critical Incident Method: Log of significant positive/negative work incidents over
+   the year (provides objective facts for feedback).
+
+Q.07 b) BARS (Behaviorally Anchored Rating Scales). [6 Marks]
+Ans:
+* Combines rating scales with concrete critical incident behavioral descriptions for
+  each score point (e.g., "Score 7: Proactively anticipates client outage & resolves").
+* 5 Steps: Collect critical incidents -> Group into dimensions -> Retranslate incidents
+  -> Assign numerical scale values -> Finalize BARS instrument.
+* Merits: Objective, accurate, clear behavioral targets, reduced bias.
+
+Q.07 c) Career Planning vs. Succession Planning. [6 Marks]
+Ans:
+* Career Planning: Individual-focused lifelong planning of career goals & progression.
+* Succession Planning: Organization-focused identification & grooming of internal
+  backups for critical executive/technical positions.
+* Importance: Prevents leadership vacuum during sudden exits/retirements, ensures
+  business continuity, and motivates high-potential employees to stay.
+
+--- OR ---
+
+Q.08 a) Assessment Centers & Potential Appraisal. [7 Marks]
+Ans:
+* Potential Appraisal evaluates what an employee CAN do in future higher roles (as
+  opposed to past performance).
+* Assessment Centers: 1-3 day standardized evaluations using In-basket exercises,
+  leaderless group discussions, role-plays, case analyses, and psychometric tests
+  scored by multiple trained assessors to predict managerial readiness accurately.
+
+Q.08 b) Appraisal Feedback Interview Approaches. [7 Marks]
+Ans:
+1. Tell-and-Sell: Manager states evaluation and persuades employee to follow plan
+   (best for young/new employees needing clear direction).
+2. Tell-and-Listen: Manager presents rating, then listens actively without interrupting
+   to understand employee challenges and reduce defensiveness.
+3. Problem-Solving: Collaborative coaching session focusing on future development &
+   removing bottlenecks without judgment (best for experienced professionals).
+
+Q.08 c) Short Notes: (i) 720-Degree Appraisal & (ii) VRS / Right-Sizing. [6 Marks]
+Ans:
+* (i) 720-Degree Appraisal: Conducts 360-degree feedback twice (initial baseline +
+  post-coaching follow-up) and/or includes external stakeholders (vendors, investors).
+* (ii) VRS (Golden Handshake) & Right-Sizing: Voluntary lump-sum financial incentive
+  offered to surplus/older employees to retire early, enabling organizations to
+  right-size workforce humanely without forced retrenchment or union conflict.
+
+--------------------------------------------------------------------------------
+                                MODULE - 5
+--------------------------------------------------------------------------------
+Q.09 a) Job Evaluation: Point Rating & Factor Comparison Methods. [7 Marks]
+Ans:
+* Job Evaluation: Systematic comparison of jobs to determine relative worth & internal
+  pay equity.
+* Point Rating Method: Identify compensable factors (Skill, Effort, Responsibility,
+  Working Conditions) -> Assign degree points -> Evaluate each job -> Convert total
+  points into salary bands. (Most objective & widely used).
+* Factor Comparison Method: Select key benchmark jobs -> Rank them factor-by-factor ->
+  Allocate prevailing wage across factors -> Evaluate other jobs against benchmark table.
+
+Q.09 b) Incentive Plans & Halsey/Rowan Numerical. [8 Marks]
+Ans:
+* Plans: Taylor Differential Piece Rate (2 piece rates below/above std), Halsey 50-50
+  Plan, Rowan Plan, Scanlon Plan (group cost-savings sharing).
+* Numerical Calculation:
+  Given: Standard Time (S) = 10 hrs, Time Taken (T) = 8 hrs, Rate (R) = Rs. 100/hr.
+  Time Saved (S - T) = 10 - 8 = 2 hrs.
+  (i) Halsey 50-50 Plan:
+      Earnings = (T x R) + 50% of [(S - T) x R]
+               = (8 x 100) + 0.50 x (2 x 100)
+               = 800 + 100 = Rs. 900.
+  (ii) Rowan Plan:
+      Earnings = (T x R) + [(S - T) / S] x (T x R)
+               = (8 x 100) + (2 / 10) x (8 x 100)
+               = 800 + (0.2 x 800) = 800 + 160 = Rs. 960.
+
+Q.09 c) HR Accounting (HRA) & Major Methods. [5 Marks]
+Ans:
+* HRA: Process of identifying, measuring, and reporting data about human resources
+  to communicate their economic value to stakeholders.
+* Methods: (1) Historical Cost (recruiting + training cost amortized), (2) Replacement
+  Cost (cost to replace an incumbent today), (3) Opportunity Cost (bidding value across
+  divisions), (4) Lev & Schwartz Model (present value of future earnings until retirement).
+
+--- OR ---
+
+Q.10 a) Statutory & Non-Statutory Welfare under Factories Act 1948. [7 Marks]
+Ans:
+* Statutory (Mandatory under Factories Act 1948): Washing facilities, facilities for
+  storing/drying clothes, sitting facilities, first-aid boxes (1 per 150 workers) &
+  ambulance room (>500 workers), shelters/restrooms/lunchrooms (>150), canteens
+  (>250), creches (>30 women), Welfare Officer (>500), Safety Officer (>1000).
+* Non-Statutory (Voluntary): Medical camps, housing/transport, subsidized education,
+  recreation clubs, cooperative credit societies, mental wellness programs.
+
+Q.10 b) Industrial Discipline: Red Hot Stove Rule & Handling Difficult Employees. [6 Marks]
+Ans:
+* Red Hot Stove Rule (McGregor): Discipline must be (1) Immediate, (2) With
+  Forewarning (clear rules), (3) Consistent, and (4) Impersonal.
+* Handling Difficult Employees: Identify root cause (skill vs attitude vs personal) ->
+  Counseling/EAP -> Progressive discipline (Verbal warning -> Written warning ->
+  Suspension -> Dismissal after domestic inquiry).
+
+Q.10 c) Trade Unions, Collective Bargaining & Multi-Generational / DEI Trends. [7 Marks]
+Ans:
+* Trade Unions & Collective Bargaining: Unions protect worker rights & wages; Collective
+  Bargaining follows: Preparation -> Demands -> Negotiation -> Binding CBA -> Admin.
+* Multi-Generational Workforce & DEI: Managing Gen X, Millennials, and Gen Z together
+  via flexible work, continuous digital feedback, inclusive hiring (DEI), reverse
+  mentoring, and customized benefits.
+================================================================================

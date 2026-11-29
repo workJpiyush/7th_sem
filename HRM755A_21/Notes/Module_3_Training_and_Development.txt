@@ -1,0 +1,146 @@
+================================================================================
+MODULE 3 NOTES: TRAINING AND DEVELOPMENT
+Subject: Human Resource Management (BOES755A / HRM755A) - VTU 2022 Scheme
+Primary References: K. Aswathappa (HRM Text & Cases), Gary Dessler (HRM)
+================================================================================
+
+1. CONCEPT & DISTINCTION: TRAINING vs. DEVELOPMENT vs. EDUCATION
+--------------------------------------------------------------------------------
+* Training (Flippo): "Training is the act of increasing the knowledge and skill of an
+  employee for doing a particular job."
+* Management/Executive Development: A systematic process of learning and growth by
+  which managerial personnel gain and apply knowledge, skills, attitudes, and
+  insights to manage work effectively for future responsibilities.
+
+Comparison Table: Training vs. Development vs. Education
++-----------------------+-------------------------+-------------------------+-------------------------+
+| Basis                 | Training                | Development             | Education               |
++-----------------------+-------------------------+-------------------------+-------------------------+
+| Target Audience       | Non-managerial / Tech   | Managerial / Executives | General students/all    |
+| Primary Focus         | Specific current job    | Future roles & career   | Broad conceptual base   |
+| Time Horizon          | Short-term              | Long-term               | Continuous / Academic   |
+| Content               | Technical/manual skills | Leadership, strategy    | Theoretical knowledge   |
+| Initiative            | Employer-driven         | Self + Employer-driven  | Individual / University |
++-----------------------+-------------------------+-------------------------+-------------------------+
+
+Need & Importance of Training:
+* For Organization: Higher productivity & quality, reduced scrap/accidents, lower
+  supervision cost, faster adaptation to new technology, reduced turnover.
+* For Employee: Skill upgradation, higher confidence & safety, better earning &
+  promotion prospects, higher employability.
+
+2. SYSTEMATIC APPROACH TO TRAINING (ADDIE MODEL)
+--------------------------------------------------------------------------------
+Gary Dessler highlights the 5-step ADDIE Training Process:
+
+  [1. ANALYZE (TNA)] -> [2. DESIGN] -> [3. DEVELOP] -> [4. IMPLEMENT] -> [5. EVALUATE]
+        ^                                                                      |
+        +------------------------------ Feedback Loop -------------------------+
+
+1. Analyze (Training Needs Assessment - TNA): Identify performance gaps and check
+   whether the issue is "Can't do" (training needed) or "Won't do" (motivation issue).
+2. Design: Set measurable learning objectives, instructional strategy, & budget.
+3. Develop: Create course content, slides, workbooks, videos, LMS modules.
+4. Implement: Deliver training using chosen OJT or Off-the-Job methods.
+5. Evaluate: Assess program success using Kirkpatrick's 4-Level Model.
+
+3. TRAINING NEEDS ASSESSMENT (TNA) - 3-LEVEL ANALYSIS
+--------------------------------------------------------------------------------
+To determine WHO needs WHAT training and WHY, HR conducts three levels of analysis:
+1. Organizational Analysis: Examines company goals, skill gaps from business strategy,
+   new product/tech launches, turnover/accident data, & training budget.
+2. Task / Job Analysis: Uses Job Descriptions & Job Specifications to identify the
+   exact knowledge, skills, and abilities (KSAs) needed for each role.
+3. Person / Individual Analysis: Evaluates individual performance appraisals, output
+   records, tests, and supervisor feedback to see which employees fall below standard.
+
+4. METHODS OF TRAINING (ON-THE-JOB vs. OFF-THE-JOB)
+--------------------------------------------------------------------------------
+A. ON-THE-JOB TRAINING (OJT) - "Learn while working at the actual workstation"
+1. Job Instruction Training (JIT): 4-step structured method (Prepare learner ->
+   Present operation -> Try out performance -> Follow up).
+2. Coaching: Direct, continuous one-on-one guidance by immediate supervisor.
+3. Mentoring: Senior, experienced leader guides a junior employee's career, culture
+   fit, and long-term growth (psychosocial + career support).
+4. Apprenticeship Training: Long-term blend of classroom theory + supervised shop-floor
+   practice (common for electricians, machinists, technicians).
+5. Job Rotation: Moving trainees systematically across departments/roles to build
+   cross-functional versatility (great for Management Trainees / GETs).
+6. Understudy Assignment: Trainee works as assistant to an incumbent manager to take
+   over the role in the future (succession training).
+7. Committee Assignments / Junior Boards: Trainees solve real organizational problems
+   in cross-functional committees.
+* OJT Pros: Low cost, zero transfer-of-learning gap, immediate output.
+* OJT Cons: Possible machine damage/errors, trainer may lack teaching skills, stress.
+
+B. OFF-THE-JOB TRAINING - "Learn away from the regular work environment"
+1. Vestibule Training: Training in a dedicated separate facility using simulated or
+   duplicate equipment identical to the factory floor (safe for costly machinery,
+   aircraft simulators, etc.).
+2. Classroom Lectures & Conferences: Cost-effective for conceptual knowledge to large
+   groups.
+3. Case Study Method (Harvard style): Trainees analyze real or realistic business
+   dilemmas to develop analytical and decision-making skills.
+4. Role Playing: Participants act out realistic interpersonal scenarios (e.g., handling
+   an angry customer, conducting an appraisal or disciplinary meeting).
+5. Business / Management Games: Teams compete in simulated market environments making
+   pricing, production, and HR decisions across virtual quarters.
+6. In-Basket Exercise: Trainee receives a realistic inbox of memos, emails, reports,
+   and crises to prioritize and resolve within a strict time limit.
+7. Sensitivity Training (T-Group): Unstructured small-group sessions to improve self-
+   awareness, empathy, and interpersonal dynamics.
+8. Programmed Instruction & e-Learning / LMS: Self-paced digital modules, interactive
+   quizzes, VR/AR training, microlearning.
+* Off-JT Pros: Zero production disruption, expert trainers, safe experimentation.
+* Off-JT Cons: Higher cost (travel/venue/trainer), artificial setting may limit transfer.
+
+5. EXECUTIVE / MANAGEMENT DEVELOPMENT PROGRAMS (MDP)
+--------------------------------------------------------------------------------
+* Aimed at middle and senior managers to sharpen strategic, conceptual, and people
+  leadership skills.
+* Common MDP Techniques:
+  - Action Learning (solving live company problems in cross-functional teams)
+  - Executive Coaching & Leadership Mentoring
+  - Assessment & Development Centers
+  - Transactional Analysis (Parent-Adult-Child ego states for communication)
+  - University Executive Programs (e.g., IIM/IIT short-term MDPs) & Job Rotation.
+
+6. EVALUATION OF TRAINING: KIRKPATRICK'S FOUR-LEVEL MODEL (CRITICAL EXAM TOPIC!)
+--------------------------------------------------------------------------------
+Developed by Donald Kirkpatrick (1959), this is the global gold standard for
+evaluating training effectiveness across four progressive levels:
+
+  +-------------------------------------------------------------------+
+  | LEVEL 4: RESULTS (Organizational Impact & ROI)                    |
+  | -> Productivity up? Defects down? Sales/Retention up? Training ROI|
+  +-------------------------------------------------------------------+
+  | LEVEL 3: BEHAVIOR (On-the-Job Transfer)                           |
+  | -> Is the employee applying learned skills 3-6 months post-train? |
+  +-------------------------------------------------------------------+
+  | LEVEL 2: LEARNING (Knowledge & Skill Gain)                        |
+  | -> Pre-test vs Post-test scores, hands-on skill demonstrations    |
+  +-------------------------------------------------------------------+
+  | LEVEL 1: REACTION (Trainee Satisfaction)                          |
+  | -> Immediate post-session feedback forms ("Smile Sheets")         |
+  +-------------------------------------------------------------------+
+
+Detailed Breakdown:
+* Level 1 - Reaction: Measures participant satisfaction with trainer, materials, pace,
+  and relevance. Tool: Feedback questionnaires immediately after training.
+* Level 2 - Learning: Measures improvement in knowledge, skills, or attitude. Tool:
+  Pre-training vs. post-training written tests, role-play evaluations, lab tests.
+* Level 3 - Behavior: Measures whether learning transferred to actual workplace tasks.
+  Tool: Supervisor observations, 360-feedback, KPI logs 3-6 months after training.
+* Level 4 - Results: Measures tangible business impact (lower scrap rate, faster
+  ticket resolution, higher sales, fewer safety incidents).
+* (Phillips Level 5 - ROI):
+  Training ROI (%) = [ (Monetary Benefits - Training Cost) / Training Cost ] x 100.
+
+7. TRAINING BUDGET & ADMINISTRATION
+--------------------------------------------------------------------------------
+* Training Budget covers: Trainer fees/salaries, trainee wages during training hours,
+  materials/LMS licenses, facility/travel costs, and evaluation costs.
+* Conditions for Effective Training: Top management commitment, accurate TNA, clear
+  objectives, motivating incentives, active participation, and supervisor reinforcement
+  on the job.
+================================================================================

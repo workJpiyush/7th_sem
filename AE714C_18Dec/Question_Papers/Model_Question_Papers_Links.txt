@@ -1,0 +1,71 @@
+# BEC714C - Automotive Electronics (VTU 2022 Scheme)
+# Model Question Papers & Practice Question Banks
+
+=== BEC714C Practice Model Question Paper (KLS VDIT, AY 2025-26) ===
+URL: https://takeiteasyengineers.com/bec714c/bec714c-practice-mqp-automotive-electronics-tie/
+Direct PDF URL: https://drive.google.com/file/d/1t3UZ88Sq0Qy11QELKNM_vmJyMYGKktD4/view
+Local File: BEC714C_Model_Question_Paper_KLS_VDIT_2025.pdf (Pages 1-2 extracted; full 46-page paper + solutions saved in Solutions/BEC714C_Model_QP_Scheme_and_Solutions_KLS_VDIT_2025.pdf)
+Source: Take It Easy Engineers (TIE) / KLS VDIT, Haliyal (Prof. Deepak Sharma)
+Type: Model Question Paper (100 Marks, Modules 1-5)
+Module Coverage: Modules 1-5
+Notes: Official BEC714C practice MQP dated 15/07/2025 (AY 2025-26). Covers 4-stroke cycle, spark pulse generation, brakes, suspension, microprocessor/ADC/DAC, Hall effect & VR crankshaft sensors, electronic engine & ignition control, engine performance terms, digital cruise control, throttle actuator, airbags, collision avoidance radar, TPMS, and signpost navigation. (Note: Microprocessor/ADC/DAC questions in Q3b-Q5a reflect supplementary/18EC742 topics included by faculty.)
+---
+
+=== KLS VDIT Model Question Paper for Automotive Electronics (BEC714C) [Scribd/Studocu Mirror] ===
+URL: https://www.scribd.com/document/1099514520/studocu-com-Model-Question-Paper-for-Automotive-Electronics-BEC714C-by-Deepak-Sharma-1
+Source: Scribd (mirror of Studocu upload by Deepak Sharma)
+Type: Model Question Paper
+Module Coverage: Modules 1-5
+Notes: Requires Scribd account/preview access; same KLS VDIT faculty paper as downloaded above.
+---
+
+=== BEC714C Automotive Electronics Question Bank (ODD 2025) ===
+URL: https://www.scribd.com/document/976055330/AE-Question-Bank-ODD-25-1
+Source: Scribd
+Type: Question Bank
+Module Coverage: Modules 1-5
+Notes: Module-wise question bank for BEC714C (ODD 2025) mapped with Bloom's Taxonomy and Course Outcomes (COs). Web viewer / Scribd access required.
+---
+
+=== Automotive Electronics Model Question Papers (Scribd) ===
+URL: https://www.scribd.com/document/962256074/AE-Modelquestion-Papers
+Source: Scribd
+Type: Model Question Paper Collection
+Module Coverage: Modules 1-5
+Notes: Practice model question paper compilation covering automotive systems, engine control, sensors, and actuators. Scribd access required.
+---
+
+=== BEC714C Assignment Guide (ASS2-25) ===
+URL: https://www.scribd.com/document/969426761/BEC714C-ASS2-25-AE
+Source: Scribd
+Type: Assignment Questions / Practice Set
+Module Coverage: Selected Modules (CIE Assignment)
+Notes: Assignment problems covering sensors and EV communication structures. Scribd access required.
+---
+
+=== VTU Official Model Question Paper Portal (2022 Scheme) ===
+URL: https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/
+Source: VTU Official Website (vtu.ac.in)
+Type: Official University Portal
+Module Coverage: All VTU B.E. Schemes
+Notes: Official VTU MQP page. Checked https://vtu.ac.in/pdf/QP/BEC714C.pdf and BEC755B.pdf (not separately published as standalone elective PDFs on vtu.ac.in as of Nov 2026); refer below to official aligned-scheme VTU MQPs hosted directly on vtu.ac.in.
+---
+
+=== VTU Official Reference MQP: 15EC561 - Automotive Electronics (2015 Scheme ECE Open Elective) ===
+URL: https://vtu.ac.in/pdf/QP/15ec561.pdf
+Local File: 15EC561_VTU_MQP_Reference.pdf (Trimmed to Automotive Electronics pages 1-2)
+Source: VTU Official Website (vtu.ac.in)
+Type: Official VTU Reference Model Question Paper (80 Marks CBCS, same Ribbens/Bosch syllabus)
+Module Coverage: Modules 1-5 (4-stroke cycle, performance terms, MAF, VR sensor, fuel injector, 7 fuel control modes, secondary air, control unit modules/software, CAN, LIN, MOST, digital cruise control, OBD, HUD, navigation)
+Notes: Direct PDF verified and downloaded. Note: VTU's raw 15ec561.pdf bundled 15EC562 & 15EC563 on pages 3-6; local copy cleanly retains only Pages 1-2 (15EC561 Automotive Electronics).
+---
+
+=== VTU Official Reference MQP Set 1 & Set 2: 15ME751 - Automotive Electronics (2015 Scheme ME) ===
+URL: https://vtu.ac.in/pdf/QP/15ME7511.pdf
+URL: https://vtu.ac.in/pdf/QP/15ME7512.pdf
+Local Files: 15ME751_VTU_MQP_Set1_Reference.pdf, 15ME751_VTU_MQP_Set2_Reference.pdf
+Source: VTU Official Website (vtu.ac.in)
+Type: Official VTU Reference Model Question Papers (80 Marks CBCS, closely aligned William B. Ribbens syllabus)
+Module Coverage: Modules 1-5 (Module 1 includes planetary gear/disc brakes from ME syllabus alongside core ignition, A/F ratio, performance terms, EGO, optical/Hall/VR crank sensors, TAS, EGR, 7 fuel modes, canister purge, CAN/LIN/MOST, digital cruise control, timing light, OBD, TPMS, dead-reckoning)
+Notes: Direct PDFs verified and downloaded. Very high overlap with BEC714C Modules 1-5.
+---

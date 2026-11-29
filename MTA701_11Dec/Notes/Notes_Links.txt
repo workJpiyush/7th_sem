@@ -1,0 +1,133 @@
+# VTU 2022 Scheme - BEC701 Study Notes, Lab Manuals & Lecture Links
+# Local downloaded PDFs in this folder (3 complete/clean BEC701-aligned sets + Passing Package):
+#   1. ATME College Comprehensive Printed Notes (Modules 1-5, 585 pages total)
+#   2. VTU Academy / Gourish Hegde Handwritten Notes (Modules 1-5, 93 pages total)
+#   3. Sapthagiri College of Engineering Concise Notes (Modules 1-4, 68 pages total)
+#   4. SearchCreators BEC701 Passing Package (3 pages)
+
+=== ATME College of Engineering (Mysuru) Complete BEC701 Notes - Prof. Guruprasad K N ===
+URL: https://vtusync.in/microwave-engineering-and-antenna-theory-bec701/
+Source: VTUSync (Notes 1 - ATME)
+Type: Comprehensive Printed / College Notes (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5 (Complete)
+Notes: Downloaded locally. Very thorough textbook-aligned explanations, derivations, diagrams, and numericals:
+  - Module 1 (31 pp): https://drive.google.com/uc?export=download&id=1dkWspfM3rOgGavnnJakZoeE5AnsYyAy7
+  - Module 2 (137 pp): https://drive.google.com/uc?export=download&id=1IF_YN6ArPZhWGh9T0-HycJkx7bNTm57W
+  - Module 3 (140 pp): https://drive.google.com/uc?export=download&id=18yFD9nZ8Jc4tlH55lIQhga_mid4chUo9
+  - Module 4 (153 pp): https://drive.google.com/uc?export=download&id=1Jxw7ukfIxuVcG3wLwLfXlhM6jpkAj9dU
+  - Module 5 (124 pp): https://drive.google.com/uc?export=download&id=1tOrVv3V8g8W8Fgq6YQiX9e0YeBUrvc48
+---
+
+=== VTU Academy / Gourish Hegde Handwritten BEC701 Notes ===
+URL: https://drive.google.com/drive/folders/1TsPwOyqSWbqK0q5mKrBFdUdgqdoMN6br?usp=drive_link
+Source: Google Drive (linked from VTU Academy YouTube BEC701 Playlist)
+Type: Handwritten Revision & Exam Notes (VTU 2022 Scheme - BEC701)
+Module Coverage: Modules 1 to 5 (Complete)
+Notes: Downloaded locally as VTUAcademy_GourishHegde_Module{1..5}_Notes.pdf. Very neat handwritten notebook scans tailored strictly to VTU 2022 BEC701:
+  - Module 1 (16 pp): https://drive.google.com/uc?export=download&id=1pp2XV2DzmVxzdzwid78iS1YfRRrjxouk
+  - Module 2 (15 pp): https://drive.google.com/uc?export=download&id=1aGhbheiFbRqVs5Gs8n9uzRctsQQDhhG9
+  - Module 3 (11 pp): https://drive.google.com/uc?export=download&id=1NdZ-gh5JaeYStr3Ow4RD4tW-AqSWnKg2
+  - Module 4 (38 pp): https://drive.google.com/uc?export=download&id=1AlFhO4g1ARnIY100URJrl1g97-8iY4Ay
+  - Module 5 (13 pp): https://drive.google.com/uc?export=download&id=11DUKuhbs4BD61sg1-usYvz6fxtQ5ftOA
+---
+
+=== Sapthagiri College of Engineering (SCE, Bangalore) Concise Notes ===
+URL: https://vtusync.in/microwave-engineering-and-antenna-theory-bec701/
+Source: VTUSync (Notes 2 - SCE)
+Type: Concise Printed College Notes (BEC701 + 21EC62/18EC63 overlapping sections)
+Module Coverage: Modules 1 to 4 (Module 1, Module 2, Module 3, Module 4 Important Questions)
+Notes: Downloaded locally as SCE_VTUSync_Module{1..4}_Notes.pdf. Compact exam summaries:
+  - Module 1 (20 pp, BEC701): https://drive.google.com/uc?export=download&id=1I6aG561Kq0gIY-IBhhouZxi-bHvUw4Hf
+  - Module 2 (19 pp, labeled 18EC63): https://drive.google.com/uc?export=download&id=1R9GvHb55-Df0oLrseIcs_1H_9PDEFyl3
+  - Module 3 (21 pp, BEC701): https://drive.google.com/uc?export=download&id=13nbjt21v4oQhXXSWnz5xMUuUW7B2xu1Q
+  - Module 4 (8 pp, 21EC62 Dipole Imp Qs): https://drive.google.com/uc?export=download&id=16wPu0uC2nes-p1q3g-pUOlU7A29dCyVe
+---
+
+=== SearchCreators BEC701 Passing Package (2022 Scheme) ===
+URL: https://searchcreators.org/vtu-notes/notes/133/bec701-microwave-engineering-and-antenna-passing-package-2022/
+Source: SearchCreators (Direct PDF: https://searchcreators.org/vtu-notes/notes/133/preview/324/)
+Type: Passing Package / Quick Prep Guide
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as BEC701_SearchCreators_Passing_Package_2022.pdf (3 pages).
+---
+
+=== NCE Hassan Handwritten Notes (Prof. Asha J) - VTUSync Notes 5 ===
+URL: https://vtusync.in/microwave-engineering-and-antenna-theory-bec701/
+Source: VTUSync (Notes 5)
+Type: Handwritten Notes (Older 21EC62/17EC71 scheme alignment; very useful for Modules 2-5)
+Module Coverage: Modules 1 to 5
+Notes: Direct Drive downloads verified (Module 1 covers legacy vacuum tubes; Modules 3 & 5 match Strip lines and Loop/Horn antennas cleanly):
+  - Module 1: https://drive.google.com/uc?export=download&id=1jZAh2Lf7__PxaW90cKtG8A79wulmveBD
+  - Module 2: https://drive.google.com/uc?export=download&id=1BC0YJ3-fyl6HPKuNfIw_Dkh42on94ETg
+  - Module 3: https://drive.google.com/uc?export=download&id=1tRtdWUuu0LiXhYLTDsr7c71YRafpJPLX
+  - Module 4: https://drive.google.com/uc?export=download&id=1mhy-OSfCjAe6IgEqyUVXcibvznFTAtX6
+  - Module 5: https://drive.google.com/uc?export=download&id=1TG7ND8au8Srhhunn4jv_3bS_--jyBR23
+---
+
+=== Additional VTUSync Notes Sets (Notes 3 & Notes 4) ===
+URL: https://vtusync.in/microwave-engineering-and-antenna-theory-bec701/
+Source: VTUSync
+Type: Printed / Compiled Notes
+Module Coverage: Modules 1 to 5
+Notes:
+  - Notes 3 Links:
+    M1: https://drive.google.com/uc?export=download&id=1CpGR0HuVBu1hjYuAgsUsJlgktkdziFo-
+    M2A: https://drive.google.com/uc?export=download&id=1LznwM9fOwN9xYtqyB3b2iL_koI-29G3k
+    M2B: https://drive.google.com/uc?export=download&id=1UQu2xb3aLfpEixcpSdhyVQV6u7v01FWP
+    M3: https://drive.google.com/uc?export=download&id=1BmHv0R8lNdnayXYqyInA72SGj4_m_-uI
+    M4A: https://drive.google.com/uc?export=download&id=1BRRGyeobRjMjioVx45G0hniXznK156gf
+    M4B: https://drive.google.com/uc?export=download&id=1s7czOhb9M_KCmDGIQngMq8631-WdKgjD
+    M5: https://drive.google.com/uc?export=download&id=1RDzp4Bid1h9mAok4xUzltOb-UGvN-lx4
+  - Notes 4 Links:
+    M1&2: https://drive.google.com/uc?export=download&id=1yX-eppMWabVSykdzZkeOHlfPFZcy67c_
+    M3: https://drive.google.com/uc?export=download&id=1C7j3pEKCWl6RqL7r6UwMQRd7a7fAickR
+    M4: https://drive.google.com/uc?export=download&id=112O_6EUDc7n5QqENVk-AYN80Gc3EccQE
+    M5: https://drive.google.com/uc?export=download&id=18ymm5wdpkgIcSLrKhWoMeGYPnil3s88w
+---
+
+=== VTUwise BEC701 Notes Portal ===
+URL: https://vtuwise.in
+Source: VTUwise
+Type: Notes & Reference Materials
+Module Coverage: Modules 1 to 5
+Notes: Individual BEC701 Drive download IDs listed on VTUwise:
+  - M1 (Set 1 / Set 2): 1sE7ltjc0xaTt_3K6CNDn8aJ-Zo8KgHQV , 1sANtouLaDkeGNBYv-xV8dtpfY5dBhEYF
+  - M2 (Set 1 / Set 2): 1CEVCxlMWANLA8IAB91BtxrzFkc8WZp8X , 1pt9fkBRz9RinM_rJC6Y7yAwuZPI0Lyyi
+  - M3 (Set 1 / Set 2): 1blVkSm-whvLfrqdKjBCrMRrdTtpMM9Wr , 1OH8HMxrtH-KUHLtfdfl7BShpWzSwlRHx
+  - M4 (Set 1 / Set 2): 1esaatSJPLO48Xpg6mVID_4duyPU4J5Ix , 1tBtCgrUQtfOF0DLfW_mM2zI06OUGqgk8
+  - M5: 12xHQo4KDL0jR3ULWgaO5beHjOZVnS0xU
+---
+
+=== VTUCore & VTUAdda BEC701 Notes Portals (Caution: Legacy MAA Slide Deck) ===
+URL: https://vtucore.in
+Source: VTUCore & VTUAdda (https://vtuadda.com/subject/BEC701)
+Type: Slide-Based Notes (Dated 10/13/2020 - MAA / Older Scheme Slides)
+Module Coverage: Listed under BEC701, but content reflects older MAA scheme modules
+Notes: During inspection of downloaded PDFs from VTUCore & VTUAdda, both sites host identical 2020 "MAA" slide decks (where Module 1-2 covers S-parameters/Couplers/Filters and Module 3 starts with Microwave Network Theory, differing from BEC701's syllabus). Use ATME or VTU Academy notes above for exact 2022 BEC701 alignment.
+  - VTUCore: M1-2 (1SBeZlwfMYBcGJRiH994k1QoBQ6guCvPS), M3 (1EzsIVQ4nBnjgpRa8FepaHdUxsqlyV6YB), M4 (1SHV6I_LL4-3EnUw79p_--xt8CP85bLNT), M5 (1R-ZBsPgOi2uTS2Xa5D-eqwyskZWx960T)
+  - VTUAdda: M1-2 (15nKjIb4_lbblU3_ZXzNYGNggdFA13NDY), M3 (1DDZsOWEoQ9Zh6Tzl1bD-bC3uQBeeJFFe), M4 (1x_nXFdiuLr3x5zEJIRMawvpJGkzPXpse), M5 (1segqF_YeRlCLDCn5_TcGteBwlBfmccF7)
+---
+
+=== BEC701 IPCC Laboratory Manuals (Online Reference - Scribd) ===
+URL: https://www.scribd.com/document/932378187/Microwave-Theory-and-Antennas-Lab-Manual-BEC701-IPCC-18-08-2025-8-61
+Source: Scribd (also Acharya Institute 2026-27 manual: https://www.scribd.com/document/1074203155/6-MWA-Lab-Manual-BEC-701-2026-2027-Docx)
+Type: Practical IPCC Lab Manual (10 Experiments)
+Module Coverage: Practical Component of BEC701 (Test bench VSWR/Smith chart, E/H/Magic Tee, Microstrip ring resonator/coupler/divider, Dipole & Yagi-Uda simulation)
+Notes: Useful for both lab CIE (25 marks) and SEE practical-based sub-questions (up to 20 marks in Theory SEE). Additional Scribd BEC701 notes: https://www.scribd.com/document/973219297/mwa-mod1
+---
+
+=== VTU Academy Complete BEC701 Lecture Video Playlist ===
+URL: https://youtube.com/playlist?list=PL_7hVUUMi3exBsFv0w-IDJYW8zoUthN7c
+Source: VTU Academy (@VTUAcademy_009 on YouTube)
+Type: Video Lectures Playlist (54 Videos)
+Module Coverage: Modules 1 to 5 (Gunn diode, transmission lines, Smith chart, S-parameters, passive devices, strip lines, antenna parameters, arrays, dipole, loop, horn, Yagi-Uda, reflector, microstrip patch)
+Notes: Matches VTUAcademy_GourishHegde_Module{1..5}_Notes.pdf directly.
+---
+
+=== Official VTU Syllabus e-Resources ===
+URL: https://www.tutorialspoint.com/antenna_theory/antenna_theory_horn.html
+Source: TutorialsPoint & Antenna-Theory.com (http://www.antenna-theory.com/antennas/smallLoop.php)
+Type: Online Web Tutorials (Listed in Official VTU 2022 Syllabus)
+Module Coverage: Module 5 (Horn Antennas & Small Loop Antennas)
+Notes: Directly cited under Web Links & Video Lectures in BEC701 Official VTU Syllabus.
+---

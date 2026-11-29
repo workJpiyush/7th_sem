@@ -1,0 +1,122 @@
+================================================================================
+BEC702 / BTE702 — TRANSCRIBED MODEL QUESTION PAPERS & 2025-26 PYQ QUESTIONS
+Compiled from Verified Online Sources & Downloaded Exam Papers
+================================================================================
+
+--------------------------------------------------------------------------------
+1. KLS VDIT HALIYAL — BEC702 MODEL QUESTION PAPER (2025-26, 2022 SCHEME)
+   Source: https://www.scribd.com/document/921387359/BEC-702-Model-Question-Paper
+   Solved Version: https://www.scribd.com/document/923291552/BEC702-PMB
+   Time: 3 hrs. | Max. Marks: 100 | Answer FIVE full questions (1 per module)
+--------------------------------------------------------------------------------
+MODULE - 1
+Q1 a) What is Data Communication? Explain Components of data communication. (10M)
+   b) With a neat diagram, explain the significance of layers in TCP/IP Protocol
+      suite. (10M)
+   OR
+Q2 a) Explain different data flow techniques for communication between two
+      devices. (10M)
+   b) With a neat diagram illustrate the concept of encapsulation and
+      decapsulation in internet. (10M)
+
+MODULE - 2
+Q3 a) Explain how collisions are avoided through the use of CSMA/CA's three
+      strategies with flow diagram.
+   b) A Slotted ALOHA network transmits 200-bit frames on a shared channel of
+      200 kbps. What is the throughput if the system (all stations together)
+      produces: a. 1000 frames/sec   b. 500 frames/sec   c. 250 frames/sec.
+   c) Explain the Ethernet frame format of Standard Ethernet.
+   OR
+Q4 a) Explain CSMA/CD working with help of flow chart. (10M)
+   b) Explain the architectural comparison of Wireless LANs and list the
+      characteristics of Wireless LANs. (10M)
+
+MODULE - 3
+Q5 a) Write a note on Security of IPv4 datagram. (10M)
+   b) With suitable diagram explain distance vector routing. (10M)
+   OR
+Q6 a) Explain with an example, Link state routing and also apply Dijkstra
+      algorithm to find least cost path tree. (10M)
+   b) Explain working of DHCP (Dynamic Host Configuration Protocol). (10M)
+
+MODULE - 4
+Q7 a) Describe the connectionless and connection-oriented services provided by
+      transport layer. (10M)
+   b) With a neat diagram, explain state transition diagram in TCP. (10M)
+   OR
+Q8 a) Explain Go-Back-N protocol along with sliding window diagram. (10M)
+   b) Describe general services provided by UDP. (10M)
+
+MODULE - 5
+Q9 a) Explain the following: i) HTTP   ii) FTP. (10M)
+   b) Explain DNS Name space, DNS in internet and resolution. (10M)
+   OR
+Q10 a) Explain the architecture of Electronic-mail with neat diagram. (10M)
+    b) Explain with an example, the working of HTTP (Hyper Text Transfer
+       Protocol). (10M)
+
+--------------------------------------------------------------------------------
+2. TU / VTU MODEL QUESTION PAPER — COMPUTER NETWORKS AND PROTOCOLS (BEC702/18EC71)
+   Source: https://www.scribd.com/document/973219382/BEC702-Model-QP-Questions
+--------------------------------------------------------------------------------
+MODULE 1
+- 1a. What is Physical Topology? With a neat diagram, explain the various types
+  of physical topologies available in computer networks.
+- 1b. With a neat diagram, explain the significance of layers in TCP/IP protocol suite.
+  OR
+- 2a. Explain LAN and WAN with the help of neat diagrams.
+- 2b. With a neat diagram, explain the five components of Data Communication.
+- 2c. Explain encapsulation and decapsulation in TCP/IP model with a neat diagram.
+
+MODULE 2
+- 3a. What is an ARP? Explain the operation of ARP and its packet format with
+  suitable diagrams.
+- 3b. Explain Stop and Wait protocol with a neat FSM diagram. Also explain how
+  sequence and acknowledgment numbers prevent duplication of frames.
+  OR
+- 4a. Slotted ALOHA 200-bit frames on 200 kbps channel numerical (1000 / 500 / 250 fps).
+- 4b. Explain CSMA/CA protocol with a flow diagram.
+- 4c. Explain the Ethernet Frame format of standard Ethernet.
+
+MODULE 3
+- 5a. Explain with a neat diagram, virtual circuit packet switched network and
+  its various phases of operation.
+- 5b. With a neat diagram explain IPv4 Datagram format.
+  OR
+- 6a. Explain with an example, the Distance Vector Routing algorithm.
+- 6b. Explain with an example, Link State Routing and apply Dijkstra algorithm
+  to find least cost path tree.
+
+MODULE 4
+- 7a. Explain connectionless and connection oriented protocols in transport layer.
+- 7b. With a neat diagram, explain state transition diagram of TCP.
+  OR
+- 8a. Explain Go-Back-N protocol along with sliding window diagrams.
+- 8b. Explain TCP connection establishment using three way handshaking.
+
+MODULE 5
+- 9a. Explain World Wide Web and Web documents with necessary diagrams.
+- 9b. Explain the Architecture of Electronic mail with a neat diagram.
+  OR
+- 10a. Explain with an example, the working of Hyper Text Transfer Protocol.
+- 10b. What is Name-address resolution? With a neat diagram, explain the various
+  types of resolution that are available.
+
+--------------------------------------------------------------------------------
+3. ACTUAL VTU 2022-SCHEME BEC/BTE702 SEE QUESTIONS (2025–2026) — SUMMARY
+   (Full original scanned PDFs are saved locally in Question_Papers/)
+--------------------------------------------------------------------------------
+Dec.2025 / Jan.2026 Highlights (Notice 20 marks of C Lab Programs in SEE!):
+- Mod 1: Physical topologies (10M), TCP/IP layers (10M) | LAN & WAN (10M), ARP + packet format (10M)
+- Mod 2: CSMA & 3 persistence methods (10M), Flow & Error control in DLL (5M), C program for Bit stuffing (5M) | CSMA/CA flowchart (10M), Standard Ethernet frame (5M), C program for Byte stuffing (5M)
+- Mod 3: DHCP (10M), Virtual circuit packet network & phases (10M) | IPv4 Datagram format (10M), Distance Vector Routing + C program (10M)
+- Mod 4: Connectionless & connection-oriented protocols (10M), Go-Back-N (10M) | TCP state transition diagram (10M), UDP services + Pseudo-header checksum diagram (10M)
+- Mod 5: WWW, HTTP, FTP diagrams (10M), Email architecture (10M) | DNS Name space & resolution (10M), TELNET remote logging (10M)
+
+June / July 2026 Highlights (Exam dated 30-05-2026):
+- Mod 1: TCP/IP layers & logical connections (10M), Physical topologies comparison (10M) | Encapsulation & decapsulation (10M), ARP request/reply example (10M)
+- Mod 2: Ethernet frame characteristics & format (10M), Wireless LAN characteristics & wired vs wireless comparison (10M) | Spanning tree algorithm with example (10M), Character-oriented vs bit-oriented framing (10M)
+- Mod 3: NAT address translation (10M), Classful & classless IPv4 addressing (10M) | IPv4 datagram format (10M), Distance vector algorithm with example (10M)
+- Mod 4: Go-Back-N send window < 2^m proof with example (10M), TCP segment format (10M) | TCP services (10M), Selective repeat protocol (10M)
+- Mod 5: HTTP request & response formats (10M), Three phases of transferring mail message (10M) | Logical connection at application layer (10M), Short notes: (i) Data flow characteristics (ii) DNS (10M)
+================================================================================

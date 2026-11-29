@@ -1,0 +1,100 @@
+# BEC714C - Automotive Electronics (VTU 2022 Scheme)
+# Study Notes, Textbooks, Video Lectures & Online Resource Links
+
+=== SJBIT Faculty Lecture Notes (Modules 1-5) - Dr. Supreeth H S G [DOWNLOADED] ===
+URL: https://vtusync.in/automotive-electronics-bec714c-notes-2-sjbit/
+Direct PDF URLs:
+- Module 1: https://drive.google.com/uc?export=download&id=1tQ48tQDEIdj9C_kID_7YkCkAdYYFoK5O (Local: VTUSync_SJBIT_Module1.pdf, 48 pgs)
+- Module 2: https://drive.google.com/uc?export=download&id=1ArbfZSNEe4iZcqWgOcYFJoiU0b-BSJLM (Local: VTUSync_SJBIT_Module2.pdf, 37 pgs)
+- Module 3: https://drive.google.com/uc?export=download&id=1Tc1Ebozvoxj2Uwft0cqfHunZ2Mziwsqj (Local: VTUSync_SJBIT_Module3.pdf, 44 pgs)
+- Module 4: https://drive.google.com/uc?export=download&id=1eroEw2cO52uJOO7iaXo8taubh2oXJRR_ (Local: VTUSync_SJBIT_Module4.pdf, 39 pgs)
+- Module 5: https://drive.google.com/uc?export=download&id=1j2XmdR3Emf4Lep6_MIbPUYtPc5RwioWm (Local: VTUSync_SJBIT_Module5.pdf, 30 pgs)
+Source: VTUSync / SJB Institute of Technology (SJBIT), Bengaluru - Dept. of ECE
+Type: Complete Printed College Lecture Notes (BEC714C, AY 2025-26 ODD)
+Module Coverage: Modules 1-5 (All 5 Modules Complete)
+Notes: Primary recommended study notes! Detailed syllabus-aligned notes prepared specifically for VTU 2022 Scheme BEC714C (7th Sem ECE, 2025-26 ODD) by Dr. Supreeth H S G, complete with block diagrams, characteristic curves, waveforms, and equations.
+---
+
+=== Prescribed Textbook 1: William B. Ribbens - Understanding Automotive Electronics (6th Ed.) [DOWNLOADED] ===
+URL: https://vtusync.in/automotive-electronics-bec714c-textbook/
+Direct PDF URL: https://drive.google.com/uc?export=download&id=1zKCC-mROxKxJfahje5UtjHtDTpARqiHg
+Local File: BEC714C_Textbook_VTUSync.pdf (481 pages, 27 MB)
+Source: VTUSync (vtusync.in)
+Type: Official Prescribed Textbook (PDF)
+Module Coverage: Modules 1, 2, 3, 4, 5 (Chapters 1, 5, 6, 7, 8, 10, 11)
+Notes: Exact prescribed Textbook 1 from official VTU BEC714C syllabus (Newnes / Elsevier Science, 6th Edition). Covers engine fundamentals, electronic engine control, sensors & actuators, digital engine control, cruise control/ABS, diagnostics/airbags, and future automotive systems.
+---
+
+=== VTUCore BEC714C Quick Revision Summary Notes (Modules 1-5) [DOWNLOADED] ===
+URL: https://vtucore.in/automotive-electronics-bec714c/
+Module Pages & Direct Google Drive Links:
+- Module 1: https://vtucore.in/bec714c-module-1-pdf/ | https://drive.google.com/file/d/13H1DbH12Mjyci-xFl3jWMY89eDbSfkVG/view (Local: VTUCore_Module1.pdf, 23 pgs)
+- Module 2: https://vtucore.in/bec714c-module-2-pdf/ | https://drive.google.com/file/d/1li9hpT2DnsEA6dVWIi4QJ9KDh-t-zxCl/view (Local: VTUCore_Module2.pdf, 18 pgs)
+- Module 3: https://vtucore.in/bec714c-module-3-pdf/ | https://drive.google.com/file/d/1UvYPXFvhuffZaVj4Z7IrNZcVebzA7yUT/view (Local: VTUCore_Module3.pdf, 7 pgs)
+- Module 4: https://vtucore.in/bec714c-module-4-pdf/ | https://drive.google.com/file/d/1Tkvrdfv01a9UbpsqGx-qg_-PohOd7bhO/view (Local: VTUCore_Module4.pdf, 19 pgs)
+- Module 5: https://vtucore.in/bec714c-module-5-pdf/ | https://drive.google.com/file/d/1yflYCcv5t_ER-OqSExlrKtPqZ9sC4ZcB/view (Local: VTUCore_Module5.pdf, 19 pgs)
+Source: VTUCore (vtucore.in)
+Type: Quick Revision Bullet-Point Notes
+Module Coverage: Modules 1-5
+Notes: Clean, watermark-free bullet-point revision notes ideal for last-minute revision after studying SJBIT notes and Ribbens textbook.
+---
+
+=== VTUSync BEC714C Hub & Notes 1 (Mirror Links) ===
+Hub URL: https://vtusync.in/automotive-electronics-bec714c/
+Notes 1 URL: https://vtusync.in/automotive-electronics-bec714c-notes-1/
+Direct PDF URLs:
+- Module 1: https://drive.google.com/uc?export=download&id=15QxwokgpR-d1r-3AiyQJ5lx6h0qDGO1h
+- Module 2: https://drive.google.com/uc?export=download&id=1-FK-WejRXPnU6vSF8A8vZFVhPnHWQOQM
+- Module 3: https://drive.google.com/uc?export=download&id=1hEf6VpWErYC4uKtb_sLsmjQYYYvKYknu
+- Module 4: https://drive.google.com/uc?export=download&id=1VyaWuYnJSx9Vq2fH54zJuetCc32uz_AO
+- Module 5: https://drive.google.com/uc?export=download&id=1OJb8WCKG9YXrnFRWAbTr0l66THu_qSkU
+Source: VTUSync (vtusync.in)
+Type: Quick Revision Notes (Mirror of VTUCore summary text with VTUSync watermark)
+Module Coverage: Modules 1-5
+Notes: Verified identical text content (Jaccard similarity = 1.00) to VTUCore_Module1..5.pdf; local duplicates omitted to avoid redundancy.
+---
+
+=== VTUAdda BEC714C Subject Portal (Mirror Links) ===
+URL: https://vtuadda.com/subject/BEC714C
+Module Pages & Direct Google Drive Links:
+- Module 1: https://vtuadda.com/subject/BEC714C/module/1 | https://drive.google.com/file/d/1tz3Sj2ABY-WiRIsNOGY-f6K2p_BZV-WO/view
+- Module 2: https://vtuadda.com/subject/BEC714C/module/2 | https://drive.google.com/file/d/13qxLvhsoXMH0IrdJZXqMemKJwa9o9A-a/view
+- Module 3: https://vtuadda.com/subject/BEC714C/module/3 | https://drive.google.com/file/d/1uk-yEyF5jxvBJTRX4GmYSQ5EUGh7JQV-/view
+- Module 4: https://vtuadda.com/subject/BEC714C/module/4 | https://drive.google.com/file/d/1srNra7IUVNkLMmgLiy2ZHqIStL2F6Hwf/view
+- Module 5: https://vtuadda.com/subject/BEC714C/module/5 | https://drive.google.com/file/d/1IjnaMr4K5fR4tLGaWuGPaMyTYFL7kp-k/view
+Source: VTUAdda (vtuadda.com)
+Type: Quick Revision Notes (Mirror of VTUCore summary text with VTUAdda watermark)
+Module Coverage: Modules 1-5
+Notes: Verified identical text content (Jaccard similarity = 1.00) to VTUCore_Module1..5.pdf; local duplicates omitted to avoid redundancy.
+---
+
+=== AZDocuments BEC714C & 18EC742 Resource Pages ===
+URL (2022 Scheme BEC714C): https://www.azdocuments.in/2025/10/automotive-electronics-bec714c.html
+URL (2018 Scheme 18EC742): https://www.azdocuments.in/2021/12/automotive-electronics-18ec742.html
+Source: AZDocuments (azdocuments.in)
+Type: Syllabus & Study Reference Pages
+Module Coverage: Modules 1-5
+Notes: Clean online syllabus reference with module-wise chapter mappings to Ribbens (6th Ed.) and Bosch (5th Ed.).
+---
+
+=== Scribd Module-Wise Notes & Supplementary Materials (BEC714C / 18EC742) ===
+- Module 1 Notes: https://www.scribd.com/document/938598631/Automotive-Electronics-BEC714C-Module-1-Notes-WM
+- Module 2 Notes: https://www.scribd.com/document/975119752/Automotive-Electronics-Module-2-Notes
+- Module 2 Overview (BEC714C): https://www.scribd.com/document/1066707878/BEC714C-Module-2
+- Module 4 (BEC714C): https://www.scribd.com/document/1066707882/BEC714C-Module-4
+- Module 5 (BEC714C): https://www.scribd.com/document/1066707874/BEC714C-Module-5
+Source: Scribd (scribd.com)
+Type: Online Document Notes
+Module Coverage: Modules 1, 2, 4, 5
+Notes: Viewable in browser (Scribd subscription/upload required for direct download).
+---
+
+=== YouTube Video Lectures & Exam Preparation Playlists ===
+- Simplified EEE Studies - Automotive Electronics VTU Playlist: https://www.youtube.com/playlist?list=PLTPYDbXKubN0
+- Automotive Electronics Module 1 (VTU 7th Sem ECE Concepts & Q&A): https://www.youtube.com/watch?v=VuTIjFmbXR8
+- Introduction to Electronics in Automotive Systems (Skill-Lync Tutorial): https://www.youtube.com/watch?v=etDnfS6REWc
+Source: YouTube
+Type: Video Lectures & Exam Revision
+Module Coverage: Modules 1-5 (Playlist & Conceptual Walkthroughs)
+Notes: Useful for visual animations of 4-stroke engine operation, Hall/VR sensors, closed-loop fuel control, and CAN/LIN/FlexRay bus protocols.
+---

@@ -1,0 +1,53 @@
+# VTU 2022 Scheme - BEC701 Model Question Papers & Question Banks Links
+# Local downloaded PDFs in this folder:
+#   - BEC701_KLS_VDIT_Model_Question_Paper_2025.pdf (3 pages, Modules 1-5)
+#   - BEC701_Question_Bank_VTUSync.pdf (3 pages, Modules 1-5)
+#   - 21EC62_VTU_Official_Model_Question_Papers_1_and_2_2021Scheme.pdf (5 pages, 2021 Scheme Equivalent)
+
+=== KLS VDIT Haliyal - BEC701 Model Question Paper (2022 Scheme) ===
+URL: https://drive.google.com/uc?export=download&id=1xdtw766IksnUFwd-8QO4pVSfe4xT1xJ3
+Source: Google Drive (linked via YouTube BEC701 Important Questions Drive Folder: https://drive.google.com/drive/folders/1G70s9uspjYH4CCGtvFugbYF9zgFj4WOL?usp=sharing)
+Type: Question Paper (Model Question Paper - VTU 2022 Scheme BEC701)
+Module Coverage: Modules 1 to 5 (Full 100 Marks, Q1 to Q10)
+Notes: Extracted pages 1-3 locally as BEC701_KLS_VDIT_Model_Question_Paper_2025.pdf. Complete 16-page Scheme & Solutions by Prof. Pooja C. Shindhe (KLS VDIT, Haliyal, dated 03/07/2025) is saved in Solutions/BEC701_KLS_VDIT_Model_Question_Paper_Scheme_and_Solutions.pdf.
+---
+
+=== BEC701 Question Bank (Adichunchanagiri Institute of Technology, Chikkamagaluru) ===
+URL: https://vtusync.in/microwave-engineering-antenna-theory-bec701-question-bank/
+Source: VTUSync (Direct PDF: https://drive.google.com/uc?export=download&id=1i1tKjq97rCAzTd_fmME3P80JZa-j0Bv_)
+Type: Question Bank (2022 Scheme BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as BEC701_Question_Bank_VTUSync.pdf (3 pages, module-wise VTU exam-oriented questions).
+---
+
+=== SearchCreators BEC701 Passing Package (2022 Scheme) ===
+URL: https://searchcreators.org/vtu-notes/notes/133/bec701-microwave-engineering-and-antenna-passing-package-2022/
+Source: SearchCreators (Direct PDF preview: https://searchcreators.org/vtu-notes/notes/133/preview/324/)
+Type: Passing Package / Important Questions Blueprint (2022 Scheme BEC701)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally to Notes/BEC701_SearchCreators_Passing_Package_2022.pdf (3 pages, module-wise high-probability 8/10-mark questions and exam strategy).
+---
+
+=== VTU Official 2021-Scheme Model Question Papers 1 & 2 (21EC62 - Microwave and Antennas) ===
+URL: https://drive.google.com/file/d/1VvcP0eWaOviMDYavOvz8jgwDKor-e59W/view
+Source: VTU Official / Google Drive (also mirrored at https://drive.google.com/file/d/1leEZ7VTNd--D9FEkTtVxF9sAuIlHCnGR/view?usp=sharing and VTU Academy BEC701 Drive folder https://drive.google.com/drive/folders/1TsPwOyqSWbqK0q5mKrBFdUdgqdoMN6br?usp=drive_link)
+Type: Official Model Question Paper (VTU 2021 Scheme - 21EC62, closely overlapping syllabus)
+Module Coverage: Modules 1 to 5 (Set 1 & Set 2, 100 Marks each)
+Notes: Downloaded locally as 21EC62_VTU_Official_Model_Question_Papers_1_and_2_2021Scheme.pdf. NOTE: Published for predecessor course 21EC62 (2021 scheme) — most Modules 2-5 topics and transmission line problems overlap directly with BEC701, though BEC701 Module 1 focuses on Gunn diode & single-stub matching rather than legacy microwave tubes. Used as the base MQP 1 & MQP 2 in VTU Academy's BEC701 solution playlist.
+---
+
+=== VTU Official Model Question Papers Portal ===
+URL: https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/
+Source: Visvesvaraya Technological University (vtu.ac.in)
+Type: Official University Model Question Papers Portal
+Module Coverage: All Schemes / Semesters
+Notes: Official VTU portal listing scheme-wise Model Question Papers (legacy 15/14-scheme archive; check for university circulars or updated 2022-scheme releases).
+---
+
+=== BEC701 Important Questions Drive Folder (VTU Academy & Community) ===
+URL: https://drive.google.com/drive/folders/1G70s9uspjYH4CCGtvFugbYF9zgFj4WOL?usp=sharing
+Source: Google Drive (linked from VTU BEC701 Important Questions YouTube video)
+Type: Question Papers Folder
+Module Coverage: Modules 1 to 5
+Notes: Contains KLS VDIT BEC701 Model Question Paper + Solutions (MA-modelQP.pdf) and VTU 21EC62 Model Question Papers 1 & 2 (21EC62.pdf).
+---

@@ -1,0 +1,109 @@
+# Study Notes & Textbooks Links for Human Resource Management (BOES755A / HRM755A - VTU 2022 Scheme)
+# Note: All 17 PDF files listed below as "Downloaded" are saved locally in this Notes/ folder,
+# alongside 5 curated BOES755A/HRM755A module-aligned revision notes (Module_1..5_*.txt).
+
+=== VTU 2022 Scheme (MITE Faculty Notes) - Module 1 to Module 6 PDFs ===
+URL: https://sites.google.com/mite.ac.in/mbamite/study-materials
+URL: https://drive.google.com/file/d/1Hq-Wl4-qZ_FCvtBK3rk7bU5aMRgYmfmw/view?usp=drive_link (Module 1 - 29 pages)
+URL: https://drive.google.com/file/d/1BRMMmXGtdC8cAh3Xw0UgX4rk5tMYpIuB/view?usp=drive_link (Module 2 HRP - 20 pages)
+URL: https://drive.google.com/file/d/115lymV27zXS91V1hffWi_ZgIKw8G8Flg/view?usp=drive_link (Module 3 Appraisal/Comp/IR - 58 pages)
+URL: https://drive.google.com/file/d/1XChoQYldWRLausoui5vvnzXNqUY4U6XG/view?usp=drive_link (Module 4 SMEs - 20 pages)
+URL: https://drive.google.com/file/d/1lv98-xiDe55PbbLdnmZ0XLMmi4qJczxw/view?usp=drive_link (Module 5 HR Innovations - 11 pages)
+URL: https://drive.google.com/file/d/1uSRd1n4j6NJ2ol9Vm5QSlKmKumk4V2TG/view?usp=drive_link (Module 6 Future Trends - 24 pages)
+Source: MBA@MITE (Mangalore Institute of Technology & Engineering - VTU Affiliated)
+Type: College Lecture Slides / Notes (ALL 6 PDFs Downloaded: VTU_22MBA21_MITE_Module1..6.pdf)
+Module Coverage: VTU 2022 Scheme (Covers Intro, HRP, Job Analysis, Recruitment, Selection, Appraisal, Comp, IR, Trends)
+Notes: Clean faculty slides specifically built for VTU 2022 Scheme (22MBA21). Very useful for Modules 1, 2, 4, and 5 of BOES755A.
+---
+
+=== VTU 2022 Scheme (Backbencher.club) - Full Notes & Module-Wise PDFs ===
+URL: https://backbencher.club/human-resource-management-22mba21-vtu-2022-scheme-notes-mba-1st-year-notes-pdf-download/
+URL: https://drive.google.com/uc?export=download&id=1kKndatMFVRaGO9r4hdn7yPDMxA7zKPAB (Full Notes - 59 pages)
+URL: https://drive.google.com/file/d/1tbE7aIZh5fJXR3kVmO4ClEWa0HNf-wjm/view?usp=sharing (Module 1 - 5 pages)
+URL: https://drive.google.com/file/d/1gh4VmmFBrRljuUCKrLm4yw7POVIqJO-9/view?usp=sharing (Module 2 - 2 pages)
+URL: https://drive.google.com/file/d/1BaRQ5qWp165vrrfC6-le1YNaC54s8sNo/view?usp=sharing (Module 4 - 15 pages)
+URL: https://drive.google.com/file/d/1f9CAWWAMaspFoe5Gb8GTiT9PQtAEgWiV/view?usp=sharing (Module 5 - 12 pages)
+URL: https://drive.google.com/file/d/1gFBnfQTCrNmlXWI7LNoHeiuXo2-GZ9oZ/view?usp=sharing (Module 6 - 15 pages)
+Source: Backbencher.club (backbencher.club)
+Type: Compiled Digital Notes (ALL 6 PDFs Downloaded: VTU_22MBA21_Backbencher_*.pdf)
+Module Coverage: All Modules (Full 59-page compiled notes cover Intro, HRP, Recruitment, Training, Appraisal, Comp, IR)
+Notes: The 59-page Full Notes PDF covers traditional 5-unit HRM thoroughly including Training & Development!
+---
+
+=== Prescribed Textbook Reference: Gary Dessler - Human Resource Management (Full PDF) ===
+URL: https://evergreenvmw.wordpress.com/wp-content/uploads/2015/03/gary-dessler-human-resource-management-nicebrothers-blogspot-com.pdf
+Source: EvergreenVMW Academic Archive
+Type: Reference Textbook PDF (Downloaded: Reference_Gary_Dessler_HRM_Textbook.pdf - 753 pages)
+Module Coverage: Modules 1 to 5 (Core Prescribed Textbook in BOES755A Syllabus)
+Notes: Complete textbook covering Strategic HRM, Job Analysis, HRP, Recruitment, Testing/Interviews, Training & Kirkpatrick evaluation, Appraisal (MBO/BARS/360), Compensation, and Labor Relations.
+---
+
+=== Open-Access University Textbook: Pondicherry University DDE - Human Resource Management ===
+URL: https://dde.pondiuni.edu.in/files/StudyMaterials/MBA/MBA2SemesterCommon/2HRManagement.pdf
+Source: Pondicherry University Directorate of Distance Education (pondiuni.edu.in)
+Type: Complete Self-Learning Material Book (Downloaded: Reference_Pondicherry_HRM_Book.pdf - 305 pages)
+Module Coverage: Modules 1 to 5 (Comprehensive Indian-context coverage matching K. Aswathappa)
+Notes: Detailed chapters on HRM, HRP, Job Analysis, Training & Evaluation, Appraisal, Wage Administration, Incentives, and IR.
+---
+
+=== VTU-Cited Reference: Pondicherry University - HR Accounting, Audit & Evaluation ===
+URL: https://backup.pondiuni.edu.in/storage/dde/downloads/hrmiv_hra.pdf
+Source: Pondicherry University DDE (Explicitly cited in official VTU 2022 Scheme BIP613D syllabus!)
+Type: Reference Textbook PDF (Downloaded: Reference_Pondicherry_HR_Accounting_Audit.pdf - 223 pages)
+Module Coverage: Module 5 (HR Audit, HR Accounting, HR Records, Human Resource Valuation)
+Notes: Directly listed in official VTU 2022 Scheme syllabus (ipesyll.pdf p. 110).
+---
+
+=== VTU-Cited Reference: Lucknow University - Evolution & Concepts of HRM ===
+URL: https://www.lkouniv.ac.in/site/writereaddata/siteContent/202004070951126599shaile_Evolution_of_Human_Resource_Management.pdf
+Source: University of Lucknow (Explicitly cited in official VTU 2022 Scheme BIP613D syllabus!)
+Type: Lecture Notes PDF (Downloaded: Reference_LucknowUniv_Evolution_of_HRM.pdf - 13 pages)
+Module Coverage: Module 1 (Evolution, Meaning, Nature, Scope, Functions of HRM)
+Notes: Directly listed in official VTU 2022 Scheme syllabus (ipesyll.pdf p. 110).
+---
+
+=== Open-Access University Book: BAOU - Human Resource Management (Citing Aswathappa & Dessler) ===
+URL: https://baou.edu.in/assets/pdf/HRM%20Final%20Book_724.pdf
+Source: Dr. Babasaheb Ambedkar Open University (baou.edu.in)
+Type: Study Module PDF (Downloaded: Reference_BAOU_HRM_Complete_Book.pdf - 20 pages)
+Module Coverage: Modules 1 to 5
+Notes: Concise Indian-university study book citing K. Aswathappa and Gary Dessler.
+---
+
+=== Curated BOES755A / HRM755A Module-Wise Revision Notes (Modules 1 to 5) ===
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Notes/Module_1_Intro_to_HRM_and_Job_Analysis.txt
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Notes/Module_2_HR_Planning_Recruitment_and_Selection.txt
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Notes/Module_3_Training_and_Development.txt
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Notes/Module_4_Performance_Management_and_Appraisal.txt
+URL: file:///home/shekhar/7th_sem/HRM755A_21/Notes/Module_5_Compensation_IR_Audit_and_Trends.txt
+Source: Local Curated Exam-Ready Notes (Synthesized from Aswathappa, Dessler, and VTU 2022 Syllabi)
+Type: Module-Wise Notes
+Module Coverage: Exact 1-to-1 match with BOES755A / HRM755A Modules 1-5
+Notes: Tailored specifically for rapid exam preparation with diagrams, tables, and formulas.
+---
+
+=== Additional Online VTU-Cited Web Resources & NPTEL Lectures ===
+URL: https://nptel.ac.in/courses/110105069 (NPTEL HRM - Prof. Kalyan Chakravarti, IIT Kharagpur)
+URL: https://nptel.ac.in/courses/122105020 (NPTEL Principles of HRM - Prof. Aradhna Malik, IIT Kharagpur)
+URL: https://www.digimat.in/nptel/courses/video/110105069/L26.html (Cited in VTU BAU755C syllabus)
+URL: https://www.digimat.in/nptel/courses/video/122105020/L05.html (Cited in VTU BAU755C syllabus)
+URL: https://www.hrhelpboard.com/recruitment.htm (Cited in VTU BIP613D syllabus)
+URL: https://www.hrhelpboard.com/training-development.htm (Cited in VTU BIP613D syllabus)
+URL: https://www.startuphrtoolkit.com/performance-appraisal-in-hrm/ (Cited in VTU BIP613D syllabus)
+URL: https://www.investopedia.com/terms/h/human-resource-planning.asp (Cited in VTU BIP613D syllabus)
+Source: Official VTU 2022 Scheme Syllabi (4autosyll.pdf & ipesyll.pdf)
+Type: Video Lectures & Online Tutorials
+Module Coverage: Modules 1 to 5
+Notes: Official web resources referenced directly in VTU 2022 Scheme syllabus PDFs.
+---
+
+=== Online Document Repositories (Scribd / SlideShare) ===
+URL: https://vtucircle.com/ (VTU Notes Portal - check MBA/Elective sections)
+URL: https://azdocuments.in/ (VTU Notes Portal)
+URL: https://www.slideshare.net/ (Search: "Human Resource Management Aswathappa Dessler PPT")
+URL: https://www.scribd.com/ (Search: "VTU Human Resource Management Notes PDF")
+Source: Student & Presentation Portals
+Type: Additional Lecture Slides / Handwritten Notes
+Module Coverage: Modules 1 to 5
+Notes: Supplementary slide decks and scanned notes.
+---

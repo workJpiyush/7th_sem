@@ -1,0 +1,266 @@
+================================================================================
+VTU 2022 SCHEME - SUBJECT OVERVIEW & EXAM PREPARATION GUIDE
+Subject      : Wireless Communication Systems
+Subject Code : BEC703 (also abbreviated WCS703)
+Semester/Br. : 7th Semester, Electronics and Communication Engineering (ECE)
+Scheme       : 2022 Scheme (Credits: 04 | L:T:P:S = 4:0:0:0 | CIE: 50 | SEE: 50)
+================================================================================
+
+1. HIGH-LEVEL OVERVIEW OF THE SUBJECT
+--------------------------------------------------------------------------------
+Wireless Communication Systems (BEC703) bridges the mathematical foundations of
+fading wireless channels and multi-antenna/multicarrier signal processing with
+the physical and protocol architecture of real-world 2G/3G/4G LTE cellular
+networks.
+
+Unlike older VTU schemes (15EC81 / 17EC81 / 18EC81) that focused heavily on
+classical cellular reuse geometry and Erlang traffic tables, BEC703 (2022 Scheme)
+follows two core textbooks:
+  - [Text 1] Aditya K. Jagannatham, "Principles of Modern Wireless Communication
+    Systems, Theory and Practice" (McGraw Hill, 2017) -> Modules 1, 2, and 4.
+  - [Text 2] Arunabha Ghosh et al., "Fundamentals of LTE" (Pearson, 2018)
+    -> Modules 3 and 5.
+
+Because Text 1 is written by Prof. Aditya K. Jagannatham (IIT Kanpur), the
+VTU-recommended NPTEL lecture series (https://nptel.ac.in/courses/117104099)
+directly matches the derivations, notation, and numerical examples in Modules 1,
+2, and 4.
+
+
+2. KEY TOPICS & CONCEPTS PER MODULE
+--------------------------------------------------------------------------------
+
+MODULE 1: Principles of Wireless Communications & The Wireless Channel
+[Text 1: Sections 3.1-3.4, 4.1-4.7]
+  - Wireline vs. Wireless environment: LOS, NLOS, reflection, diffraction,
+    scattering, multipath interference.
+  - Passband vs. complex baseband system modeling for narrowband signals:
+    L multipath components with attenuations a_i and delays tau_i.
+  - Rayleigh fading wireless channel: derivation of joint PDF f_{A,phi}(a, phi)
+    via Jacobian transformation and marginal Rayleigh envelope PDF f_A(a) and
+    uniform phase PDF f_phi(phi); outage probability calculations.
+  - Multipath delay metrics: Average delay (tau_bar), Mean excess delay,
+    RMS delay spread (sigma_tau), and maximum delay spread.
+  - Coherence bandwidth (B_c) and relation to ISI:
+    * Flat fading (B < B_c, T_sym > sigma_tau) vs. Frequency-selective fading
+      (B > B_c, T_sym < sigma_tau).
+  - Doppler shift (f_d = v*cos(theta)/lambda), Doppler spread (B_D = 2*f_d,max),
+    and Coherence time (T_c):
+    * Slow fading (T_sym < T_c) vs. Fast fading (T_sym > T_c).
+
+MODULE 2: Code Division Multiple Access (CDMA) & OFDM
+[Text 1: Sections 5.1-5.5, 5.7, 7.1-7.3, 7.5, 7.7-7.8]
+  - Multiple access comparison (FDMA, TDMA, CDMA).
+  - Basic CDMA mechanism: spreading/despreading with user codes, multi-user
+    signal separation.
+  - Fundamentals of CDMA codes & PN (Pseudo-Noise) sequences: LFSR generation,
+    maximal-length sequences (m-sequences), balance property, run property,
+    shift-and-add / autocorrelation properties.
+  - Correlation properties of random CDMA spreading sequences (auto-correlation
+    and cross-correlation bounds).
+  - Advantages of CDMA: Jammer margin / interference suppression, soft
+    capacity, soft handoff, multipath resilience (RAKE receiver), privacy.
+  - Multicarrier modulation motivation: combating frequency-selective fading
+    and ISI by dividing wideband bandwidth B into N narrowband subcarriers.
+  - OFDM basics & worked numerical examples: IFFT/FFT implementation,
+    orthogonality of subcarriers (Delta_f = 1 / T_OFDM), Cyclic Prefix (CP)
+    insertion (N_cp >= delay spread / T_s), CP overhead & efficiency loss.
+  - MIMO-OFDM transmitter/receiver architecture (combining spatial multiplexing
+    with OFDM).
+  - Peak-to-Average Power Ratio (PAPR) in OFDM: why high PAPR occurs, impact on
+    RF power amplifiers (nonlinear distortion, reduced battery efficiency),
+    and why SC-FDMA (DFT-spread OFDM) is used in LTE uplink.
+
+MODULE 3: Evolution of Cellular Technologies & Frequency Domain Multiple Access
+[Text 2: Sections 1.2.1, 1.2.1.1, 1.2.2, 1.2.2.1, 1.2.3, 1.4, 1.5, 4.1-4.3]
+  - 1G cellular systems: Analog FM voice, FDMA, AMPS, NMT, NTT, limitations.
+  - 2G digital cellular systems: GSM architecture (MS, BTS, BSC, MSC, HLR,
+    VLR, AuC, EIR), TDMA/FDMA hybrid, evolution through GPRS (2.5G) & EDGE
+    (2.75G), IS-95 (cdmaOne).
+  - 3G broadband wireless systems: UMTS/WCDMA, CDMA2000, HSPA / HSPA+.
+  - Key enabling technologies and features of LTE: OFDM, SC-FDMA, MIMO /
+    multi-antenna techniques, all-IP flat architecture, low latency, flexible
+    bandwidth (1.4 to 20 MHz), SAE.
+  - LTE Network Architecture: E-UTRAN (eNodeB, X2/S1 interfaces) and EPC
+    (MME, S-GW, P-GW, HSS, PCRF).
+  - Frequency domain multiple access for OFDM:
+    * OFDMA (LTE Downlink) - dynamic time-frequency subcarrier allocation.
+    * SC-FDMA (LTE Uplink) - localized vs. distributed (interleaved) mapping,
+      lower PAPR for UE battery life.
+
+MODULE 4: Multiple Input Multiple Output (MIMO) Wireless Communications
+[Text 1: Sections 6.1-6.6, 6.8-6.10]
+  - MIMO introduction: diversity gain vs. spatial multiplexing gain; SISO,
+    SIMO, MISO, and r x t MIMO system models (y = Hx + n).
+  - Linear MIMO Receivers:
+    * Zero-Forcing (ZF) Receiver: F_ZF = (H^H H)^(-1) H^H (or (H^T H)^(-1) H^T
+      for real H); completely cancels interference but causes noise enhancement.
+    * Minimum Mean Square Error (MMSE) Receiver: balances interference
+      cancellation and noise enhancement using noise variance / SNR term.
+  - Singular Value Decomposition (SVD) of MIMO Channel:
+    * H = U Sigma V^H; converts MIMO channel into r_rank parallel non-
+      interfering SISO eigenchannels (y_tilde_i = sigma_i x_tilde_i + n_tilde_i).
+  - SVD and MIMO capacity: water-filling power allocation and parallel
+    channel capacity sum.
+  - Alamouti Space-Time Block Code (STBC): 2x1 MISO transmit diversity over
+    2 time slots ([x1, x2] and [-x2*, x1*]); orthogonality of effective
+    channel columns achieving full diversity order 2 without CSIT.
+  - Nonlinear MIMO Receiver: V-BLAST (Vertical Bell Labs Layered Space-Time)
+    using Successive Interference Cancellation (SIC) and ordering.
+  - MIMO Beamforming: constructive/destructive phase-amplitude weighting to
+    focus beams, increase SNR, and suppress co-channel interference.
+
+MODULE 5: Overview and Channel Structure of LTE
+[Text 2: Sections 6.1 to 6.4]
+  - Radio Interface Architecture: UTRAN (Node-B + RNC) vs. flatter E-UTRAN
+    (eNodeB only); user-plane vs. control-plane termination.
+  - LTE Design Principles: packet-switched all-IP core, flat architecture,
+    low control-plane/user-plane latency, scalable bandwidth, coexistence.
+  - Network Architecture & Radio Interface Protocols:
+    * User plane: PDCP, RLC, MAC, PHY.
+    * Control plane: NAS, RRC, PDCP, RLC, MAC, PHY.
+  - Hierarchical Channel Structure & Channel Mapping in LTE:
+    * Logical channels (BCCH, PCCH, CCCH, DCCH, DTCH, MCCH, MTCH).
+    * Transport channels (BCH, PCH, DL-SCH, MCH, UL-SCH, RACH).
+    * Physical channels (PBCH, PDSCH, PDCCH, PCFICH, PHICH, PMCH, PUSCH,
+      PUCCH, PRACH).
+    * Complete Downlink and Uplink channel mapping diagrams.
+  - Downlink OFDMA Radio Resources:
+    * Type-1 FDD Frame: 10 ms radio frame = 10 subframes (1 ms each) = 20
+      slots (0.5 ms each); 7 OFDM symbols/slot (normal CP) or 6 (extended CP).
+    * Physical Resource Block (PRB): 12 subcarriers (180 kHz at 15 kHz spacing)
+      x 1 slot (0.5 ms); Resource Element (RE) = 1 subcarrier x 1 OFDM symbol.
+  - Uplink SC-FDMA Radio Resources: slot/subframe grid, PUSCH/PUCCH mapping,
+    demodulation/sounding reference signals (DMRS, SRS).
+
+
+3. IMPORTANT FORMULAS & CONCEPTS TO REMEMBER
+--------------------------------------------------------------------------------
+Module 1:
+  - Passband / Complex Baseband Signal:
+      s(t) = Re{ s_b(t) * exp(j*2*pi*f_c*t) }
+      y_b(t) = sum_{i=0}^{L-1} a_i * exp(-j*2*pi*f_c*tau_i) * s_b(t - tau_i)
+      Narrowband baseband channel coeff: h = sum a_i * exp(-j*2*pi*f_c*tau_i)
+  - Rayleigh Fading PDFs (for h = x + jy ~ CN(0, 1)):
+      f_{A,phi}(a, phi) = (a / pi) * exp(-a^2)   [for sigma^2 = 1/2 per dim]
+      f_A(a) = 2*a * exp(-a^2),  a >= 0;   f_phi(phi) = 1/(2*pi), -pi <= phi < pi
+      General scale (E[A^2] = Omega or 2*sigma^2):
+        f_A(a) = (a / sigma^2) * exp(-a^2 / (2*sigma^2))
+      Exponential received power P_r with mean P_avg:
+        P(P_r > P_th) = exp(-P_th / P_avg)
+        Outage Probability: P_out = P(P_r < P_th) = 1 - exp(-P_th / P_avg)
+  - Delay Spread & Coherence Bandwidth:
+      Mean excess delay:  tau_bar = sum(P_i * tau_i) / sum(P_i)
+      Second moment:      tau^2_bar = sum(P_i * tau_i^2) / sum(P_i)
+      RMS delay spread:   sigma_tau = sqrt(tau^2_bar - tau_bar^2)
+      Coherence bandwidth: B_c ~ 1 / (5 * sigma_tau)  [50% correlation]
+                           or B_c ~ 1 / (50 * sigma_tau) [90% correlation]
+                           (in simplified problems, B_c ~ 1 / T_d)
+  - Doppler Shift & Coherence Time:
+      f_d = (v / lambda) * cos(theta) = (v * f_c / c) * cos(theta)
+      Max Doppler shift: f_d,max = v / lambda = v * f_c / c
+      Doppler spread:    B_D = 2 * f_d,max
+      Coherence time:    T_c ~ 0.423 / f_d,max  (or 9/(16*pi*f_d,max), ~ 1/f_d,max)
+
+Module 2:
+  - PN sequence period (for m-stage LFSR): N = 2^m - 1
+  - Processing Gain (CDMA): G_p = B_ss / B_msg = T_b / T_c = N
+  - OFDM Parameters (bandwidth B, N subcarriers, delay spread T_d):
+      Single-carrier symbol duration: T_s = 1 / B
+      Subcarrier spacing:             Delta_f = B / N = 1 / T_OFDM
+      OFDM useful symbol duration:    T_OFDM = N * T_s = 1 / Delta_f
+      Cyclic prefix samples:          N_cp = ceil(T_d / T_s)
+      Total OFDM symbol duration:     T_total = T_OFDM + T_cp
+      Cyclic prefix efficiency:       eta = T_OFDM / (T_OFDM + T_cp)
+      Overhead fraction:              1 - eta = T_cp / (T_OFDM + T_cp)
+  - PAPR of N-subcarrier OFDM signal:
+      PAPR = max(|x(t)|^2) / E[|x(t)|^2]  (can reach up to N for uncoded/aligned)
+
+Module 4:
+  - MIMO System Model (r receive, t transmit antennas):
+      y = H x + n    where y in C^{r x 1}, H in C^{r x t}, x in C^{t x 1}
+  - MIMO Zero-Forcing (ZF) Receiver (r >= t):
+      F_ZF = (H^H H)^(-1) H^H     (for real H: (H^T H)^(-1) H^T)
+      x_hat_ZF = F_ZF y = x + F_ZF n
+  - MIMO MMSE Receiver:
+      F_MMSE = (H^H H + (N_0 / E_s) I_t)^(-1) H^H   [or (H^H H + (sigma_n^2/P) I)^(-1) H^H]
+      x_hat_MMSE = F_MMSE y
+  - Singular Value Decomposition (SVD) & MIMO Capacity:
+      H = U Sigma V^H   where U (r x r) and V (t x t) are unitary,
+      Sigma (r x t) has singular values sigma_1 >= sigma_2 >= ... >= sigma_k >= 0
+      (where k = rank(H) <= min(r, t), sigma_i = sqrt(lambda_i of H^H H or H H^H)).
+      MIMO Capacity: C = sum_{i=1}^{k} log2(1 + (P_i * sigma_i^2) / N_0) bps/Hz
+  - Alamouti 2x1 STBC:
+      Slot 1: [x1, x2]^T     -> y1 = h1*x1 + h2*x2 + n1
+      Slot 2: [-x2*, x1*]^T  -> y2 = -h1*x2* + h2*x1* + n2
+      Effective orthogonal matrix combines to yield:
+        x1_tilde = (|h1|^2 + |h2|^2) x1 + n1_tilde  (Diversity order = 2)
+
+Module 5:
+  - LTE Frame Structure (FDD Type 1):
+      1 Radio Frame = 10 ms = 10 Subframes (1 ms each) = 20 Slots (0.5 ms each)
+      Subcarrier spacing Delta_f = 15 kHz
+      1 PRB = 12 subcarriers (180 kHz) x 1 slot (0.5 ms)
+            = 12 x 7 = 84 Resource Elements (Normal CP)
+            = 12 x 6 = 72 Resource Elements (Extended CP)
+
+
+4. EXAM PREPARATION TIPS & RECENT PAPER TRENDS
+--------------------------------------------------------------------------------
+Analysis of actual VTU 2022 Scheme BEC703 Question Papers (Dec 2025/Jan 2026
+and June/July 2026):
+  - Every module strictly gives 2 full 20-mark questions (each split into two
+    10-mark sub-questions a & b) — you MUST answer 1 full question per module.
+  - High-frequency guaranteed topics observed in BOTH 2025/2026 VTU exams:
+    * Module 1: Rayleigh fading wireless channel derivation + outage/power
+      probability numerical (e.g., Pt = 20 dB, Pr > 10 dB), Wireless system
+      modelling, RMS delay spread / coherence time / Doppler fading.
+    * Module 2: CDMA mechanism, PN sequence properties, Advantages of CDMA,
+      OFDM worked example / MIMO-OFDM transmitter schematic, SC-FDMA & PAPR.
+    * Module 3: 1G/2G GSM network architecture diagram, IP-based flat network
+      architecture, LTE network architecture (E-UTRAN + EPC), OFDMA working.
+    * Module 4: MIMO system model (diagram + equations), Zero-Forcing (ZF)
+      receiver derivation + 3x2 matrix numerical computation (H = [[2,3],[1,3],
+      [1,2]]), MMSE receiver derivation, SVD & MIMO capacity, MIMO beamforming.
+    * Module 5: LTE design principles & radio interface architecture,
+      Hierarchical channel structure & mapping (Logical/Transport/Physical),
+      OFDM time-domain frame structure, Downlink OFDMA & Uplink SC-FDMA PRBs.
+  - Exam-writing tips:
+    * Always draw neat labeled block diagrams for MIMO-OFDM, GSM, LTE EPC/
+      E-UTRAN, Radio Interface Architecture, LTE channel mapping, and PRB grid.
+    * Practice hand calculations for 3x2 / 2x2 matrix inversion (ZF/MMSE), SVD
+      eigenvalues/eigenvectors (see Solutions/ Assignment 2!), Rayleigh power
+      probability in dB -> linear conversion, and OFDM cyclic prefix efficiency.
+    * Memorize exact LTE channel acronyms (BCCH/PCCH/CCCH/DCCH/DTCH -> BCH/
+      PCH/DL-SCH/UL-SCH/RACH -> PBCH/PDSCH/PDCCH/PUSCH/PUCCH/PRACH).
+
+
+5. RECOMMENDED STUDY APPROACH (USING THIS FOLDER)
+--------------------------------------------------------------------------------
+Step 1 - Know the Exact Scope:
+  Read Syllabus/Syllabus.txt (or BEC703_Official_Syllabus_2022_Scheme.pdf) so
+  you focus ONLY on the official textbook sections and don't waste time on
+  out-of-syllabus cellular traffic/Erlang topics from old 18EC81 notes.
+
+Step 2 - Learn Concepts Module-by-Module:
+  - For fast, clean exam revision: read Notes/Module*_VTUCore_Clean_Notes.pdf
+    and Notes/Module*_SCE_Lecture_Notes.pdf.
+  - For step-by-step math & worked numericals: read Notes/Module*_BLDEA_CET_Notes.pdf
+    and Notes/Module1_Handwritten_Notes.pdf (plus Module4_AZDocuments_Notes.pdf
+    and Module5_AZDocuments_Notes.pdf / Module5_SJCIT_DrBhaskar_Notes.pdf).
+  - For difficult derivations (Rayleigh PDF, MIMO ZF/MMSE, SVD, Alamouti),
+    watch Prof. Jagannatham's NPTEL course: https://nptel.ac.in/courses/117104099
+
+Step 3 - Practice Solutions & Question Banks:
+  - Study the handwritten worked solutions in Solutions/:
+    * BEC703_Handwritten_Solutions_Assignment1_CDMA_Rayleigh_Multipath.pdf
+    * BEC703_Handwritten_Solutions_Assignment2_Alamouti_SVD_3G_SCFDMA.pdf
+  - Drill every question in Question_Papers/VTUSync_BEC703_Question_Bank_1.pdf
+    and Question_Papers/VTUSync_BEC703_Question_Bank_2.pdf.
+
+Step 4 - Timed Mock Tests on Real VTU Papers:
+  - Solve Question_Papers/VTU_BEC703_Dec2025_Jan2026_QP.pdf and
+    Question_Papers/VTU_BEC703_June_July_2026_QP.pdf in 3 hours.
+  - Use Question_Papers/Older_18EC81_Acharya_QP.pdf only for extra practice
+    on overlapping LTE/fading questions (skip Erlang/cell-splitting questions).
+================================================================================

@@ -1,0 +1,113 @@
+================================================================================
+VTU BEC702 (COMPUTER NETWORKS & PROTOCOLS) — MODEL QUESTION PAPERS & QUESTION BANKS
+2022 Scheme (VII Semester ECE)
+================================================================================
+
+NOTE ON OFFICIAL VTU PORTAL STATUS:
+As checked on https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/ and
+https://vtu.ac.in/pdf/QP/, VTU Belagavi's public model question paper archive
+currently publishes 2022-scheme ECE model papers only through 6th semester
+(e.g., BEC601, BEC602, BEC613B); direct official BEC702 model paper URLs
+return HTTP 404. Therefore, BEC702 model papers and question banks below are
+sourced from VTU-affiliated college repositories, VTUSync, and verified faculty
+compilations, plus relevant parallel 2022/2021/2018-scheme papers.
+
+Also see the offline transcription saved in this folder:
+- Question_Papers/BEC702_Model_and_PYQ_Questions_Reference.txt
+- Question_Papers/BEC702_Question_Bank_VTUSync.pdf (downloaded locally)
+
+--------------------------------------------------------------------------------
+SECTION 1: BEC702 (2022 SCHEME) MODEL PAPERS & QUESTION BANKS
+--------------------------------------------------------------------------------
+
+=== KLS VDIT Haliyal BEC702 Model Question Paper (2025-26) ===
+URL: https://www.scribd.com/document/921387359/BEC-702-Model-Question-Paper
+Source: Scribd (Uploaded from KLS VDIT, Haliyal, Dept. of ECE)
+Type: Model Question Paper
+Module Coverage: Modules 1 to 5 (Full 100-Mark Pattern, Q1–Q10)
+Notes: 2022 Scheme BEC702 7th Sem B.E. 2025-26 Model Paper. Covers Data Comm, TCP/IP layers, Encapsulation/Decapsulation, CSMA/CA, Slotted ALOHA numerical (200-bit frames on 200 kbps), Standard Ethernet frame, CSMA/CD flowchart, Wireless LAN comparison, IPv4 security, Distance Vector, Link State + Dijkstra, DHCP, Transport layer services, TCP State Diagram, Go-Back-N, UDP services, HTTP/FTP, DNS name space & resolution, Email architecture. Transcribed in Question_Papers/BEC702_Model_and_PYQ_Questions_Reference.txt.
+---
+
+=== KLS VDIT Haliyal BEC702 Model Question Paper + Handwritten Solution (BEC702-PMB) ===
+URL: https://www.scribd.com/document/923291552/BEC702-PMB
+Source: Scribd (KLS Vishwanathrao Deshpande Institute of Technology, Haliyal - ECE Dept.)
+Type: Model Question Paper with Scheme & Solution
+Module Coverage: Modules 1 to 5 (Full 100-Mark Pattern)
+Notes: Contains the exact same 2025-26 BEC702 Model Question Paper listed above, followed by handwritten University/Model Question Paper Scheme & Solution prepared by KLS VDIT ECE faculty (Prof. P. M. B.).
+---
+
+=== BEC702 / 18EC71 Model Question Paper (TU / VTU Compilation) ===
+URL: https://www.scribd.com/document/973219382/BEC702-Model-QP-Questions
+Source: Scribd (Uploaded by bhavanatnbhanu)
+Type: Model Question Paper
+Module Coverage: Modules 1 to 5 (Q1–Q10)
+Notes: Structured VTU 100-mark model paper aligned with Forouzan 5th Ed (cross-tagged BEC702/18EC71). Includes Physical Topologies, TCP/IP, LAN/WAN, Encapsulation, ARP packet format, Stop-and-Wait FSM, Slotted ALOHA 200kbps numerical, CSMA/CA, Ethernet, Virtual Circuit switching, IPv4 datagram, DVR, Dijkstra, TCP state diagram, Go-Back-N, 3-way handshake, WWW/HTTP/Email/DNS resolution. Transcribed in Question_Papers/BEC702_Model_and_PYQ_Questions_Reference.txt.
+---
+
+=== VTUSync BEC702 Question Bank (Downloaded Locally) ===
+URL: https://drive.google.com/file/d/1xX_uqQ8pfNQn6RBC1GtNZsYwGjmh9FQI/view
+Source: VTUSync (https://vtusync.in/computer-networks-and-protocols-bec702/)
+Type: Question Bank (PDF, 2 pages, 104 KB)
+Module Coverage: Modules 1 to 5 (25 Questions)
+Notes: Downloaded locally as Question_Papers/BEC702_Question_Bank_VTUSync.pdf. CAUTION: Modules 1–4 match BEC702 well (note Q10 Controlled Access is Ch.12.2, outside core 12.1 syllabus), and Module 5 Q23–Q25 ask about Public Key Cryptography, Digital Signatures, and Firewalls (legacy topics not in official BEC702 Module 5 syllabus, which covers HTTP, FTP, Email, DNS, QoS). Always cross-check against Syllabus/Syllabus.txt.
+---
+
+=== BEC702 Question Bank 2025-26 — SVIT Bengaluru (Prof. Akshith Monnappa K) ===
+URL: https://www.scribd.com/document/975125479/Computer-Networks-Protocols-Question-Bank-2025-26
+Source: Scribd (Sai Vidya Institute of Technology, Bengaluru — Dept. of ECE)
+Type: Official Department Question Bank (9 pages)
+Module Coverage: Modules 1 to 5 (Mapped to BEC702 CO1–CO4)
+Notes: Compiled by Prof. Akshith Monnappa K (same faculty author as the downloaded Notes/VTUWise/BEC702_Mod*_VTUWise.pdf set). Strictly follows VTU BEC702 2022 scheme syllabus.
+---
+
+=== VTU BEC702 SEE 2026 High-Yield Important Questions & Study Priority Guide ===
+URL: https://www.scribd.com/document/1012336237/Bec702-Sem-Imp-Questions
+Source: Scribd
+Type: Exam Revision & Important Questions Guide (4 pages)
+Module Coverage: Modules 1 to 5 (2022 Scheme SEE 2026 focus)
+Notes: Recommends module study priority (3 -> 4 -> 2 -> 1 -> 5) and splits each module into "DO FIRST" 20-mark high-probability questions vs "BACKUP" questions.
+---
+
+=== VTU BEC702 / 18EC71 10-Year Most Repeated Important Questions ===
+URL: https://www.scribd.com/document/973219366/VTU-BEC702-Important-Questions
+Source: Scribd (Uploaded by bhavanatnbhanu)
+Type: Important Questions Guide (1 page)
+Module Coverage: Modules 1 to 5
+Notes: Concise single-page checklist of the highest-frequency VTU questions mapped across BEC702 & 18EC71.
+---
+
+--------------------------------------------------------------------------------
+SECTION 2: RELEVANT OLDER / PARALLEL SCHEME QUESTION BANKS & MODEL PAPERS
+--------------------------------------------------------------------------------
+
+=== 21EC53 Computer Communication Networks Question Bank (SVIT / 2021 Scheme Reference) ===
+URL: https://www.scribd.com/document/721354700/CCN-VTU-Question-Bank
+Source: Scribd
+Type: Question Bank (2021 Scheme — 21EC53, Reference Only)
+Module Coverage: Modules 1 to 5
+Notes: Very close syllabus alignment to BEC702 (also based on Forouzan 5th Edition). Useful for extra practice on Subnetting, NAT, UDP hex header decoding, TCP byte numbering, and QoS.
+---
+
+=== 21EC53 Super Important Questions TIE (2021 Scheme Reference) ===
+URL: https://www.scribd.com/document/731351243/21ec53-Super-imp-tie-23-1-pdf
+Source: Scribd
+Type: Important Questions (2021 Scheme — 21EC53, Reference Only)
+Module Coverage: Modules 1 to 5
+Notes: Useful supplementary question list; verify topic scope against BEC702 Syllabus/Syllabus.txt.
+---
+
+=== BCS502 Computer Networks Model Question Paper (2022 Scheme CSE Reference) ===
+URL: https://www.scribd.com/document/817788288/BCS502-MQP2
+Source: Scribd (2022 Scheme CSE/ISE — BCS502)
+Type: Model Question Paper (CSE Parallel Scheme Reference)
+Module Coverage: Modules 1 to 5 (CSE syllabus)
+Notes: Different textbook (Kurose & Ross 8th Ed) and different module order, though core protocol concepts (HTTP, DNS, TCP/UDP, IPv4/CIDR, Dijkstra/DVR, CSMA/CD) overlap heavily. Official VTU CSE MQP portal: https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/
+---
+
+=== EXCLUDED / FLAGGED INCORRECT SEARCH RESULT (DO NOT USE) ===
+URL: https://www.scribd.com/document/1068923526/bec702-model-question-paper-solutions-computer-networks-protocols
+Source: Scribd
+Type: MISLABELED / INCORRECT DOCUMENT
+Module Coverage: N/A
+Notes: WARNING — Despite its URL slug, inspection of the actual page text confirmed the uploaded document is "Control system (Jnanavikas Institute of Technology)" and NOT BEC702 Computer Networks and Protocols.
+---

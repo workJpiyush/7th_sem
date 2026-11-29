@@ -1,0 +1,190 @@
+================================================================================
+VTU 2022 SCHEME - WIRELESS COMMUNICATION SYSTEMS (BEC703)
+MODULE-WISE STUDY NOTES & VIDEO LECTURE LINKS
+================================================================================
+
+All unique, verified college lecture notes and handwritten notes from the links
+below have been deduplicated and saved locally as PDFs in this Notes/ folder.
+
+--------------------------------------------------------------------------------
+PART A: DOWNLOADED NOTES SUMMARY (20 UNIQUE PDFs IN THIS FOLDER)
+--------------------------------------------------------------------------------
+Module 1:
+- Module1_VTUCore_Clean_Notes.pdf    (40 pages, unwatermarked printed notes)
+- Module1_SCE_Lecture_Notes.pdf      (20 pages, SCE printed notes)
+- Module1_BLDEA_CET_Notes.pdf        (14 pages, BLDEA CET LaTeX-typeset notes)
+- Module1_Handwritten_Notes.pdf      (54 pages, complete handwritten notes)
+
+Module 2:
+- Module2_VTUCore_Clean_Notes.pdf    (43 pages, unwatermarked printed notes)
+- Module2_SCE_Lecture_Notes.pdf      (13 pages, SCE printed notes)
+- Module2_BLDEA_CET_Notes.pdf        (16 pages, BLDEA CET LaTeX-typeset notes)
+
+Module 3:
+- Module3_VTUCore_Clean_Notes.pdf    (44 pages, unwatermarked printed notes)
+- Module3_SCE_Lecture_Notes.pdf      (20 pages, SCE printed notes)
+- Module3_BLDEA_CET_Notes.pdf        (9 pages, BLDEA CET concise notes)
+- Module3_SVCE_Lecture_Notes.pdf     (38 pages, Prof. Anne Gowda A B & Prof. Manohara K M, SVCE Bengaluru)
+- Module3_Detailed_Notes.pdf         (30 pages, detailed Ch 1 & 2 LTE/evolution notes)
+
+Module 4:
+- Module4_VTUCore_Clean_Notes.pdf    (31 pages, unwatermarked printed notes)
+- Module4_SCE_Lecture_Notes.pdf      (22 pages, SCE printed notes)
+- Module4_BLDEA_CET_Notes.pdf        (13 pages, BLDEA CET notes)
+- Module4_AtriaIT_Lecture_Notes.pdf  (15 pages, Dept. of ECE, Atria IT Bengaluru)
+- Module4_AZDocuments_Notes.pdf      (25 pages, exam-oriented MIMO notes with question prompts)
+
+Module 5:
+- Module5_VTUCore_Clean_Notes.pdf    (44 pages, unwatermarked printed notes)
+- Module5_SJCIT_DrBhaskar_Notes.pdf  (53 pages, Dr. Bhaskar S., Prof. ECE, SJCIT Chickballapur)
+- Module5_AZDocuments_Notes.pdf      (25 pages, clean LaTeX-typeset LTE architecture & PRB notes)
+
+--------------------------------------------------------------------------------
+PART B: SOURCE PORTAL LINKS & DIRECT DOWNLOAD URLs
+--------------------------------------------------------------------------------
+
+=== VTUCore - BEC703 Clean Unwatermarked Notes (All 5 Modules) ===
+URL: https://vtucore.in/wireless-communication-systems-bec703/
+Module 1: https://vtucore.in/bec703-module-1-pdf/ (Drive ID: 1A0E7hGdOjpTQ5gz3YqVoAp1tAvRIHxDp)
+Module 2: https://vtucore.in/bec703-module-2-pdf/ (Drive ID: 1mt9O4vCyUKLuXYV4M0k9URCgt3iG4ZUQ)
+Module 3: https://vtucore.in/bec703-module-3-pdf/ (Drive ID: 1OBz3c2ppBQBMUe5QQe4N8-Jd71M3i2--)
+Module 4: https://vtucore.in/bec703-module-4-pdf/ (Drive ID: 1a27GjkgNrmy-MIVBWdcLJvXmDzYPVO5I)
+Module 5: https://vtucore.in/bec703-module-5-pdf/ (Drive ID: 1MivfhxIUsmGSqxBKTvlYCsIqwicdD_yD)
+Source: VTUCore (vtucore.in)
+Type: Printed Lecture Notes (PDF)
+Module Coverage: Modules 1 to 5
+Notes: Cleanest unwatermarked PDFs of the standard 5-module set (same core slides mirrored with watermarks on VTUAdda and VTUSync Notes 3).
+---
+
+=== VTUSync - BEC703 Subject Hub & 4 Notes Collections ===
+URL: https://vtusync.in/wireless-communication-systems-bec703/
+Notes 1 (SCE, Modules 1-4): https://vtusync.in/wireless-communication-systems-bec703-notes-1-sce/
+  - Mod 1: https://drive.google.com/uc?export=download&id=1RTfAu_xOjTyqERtaidjC1o0RwA2EYNF2
+  - Mod 2: https://drive.google.com/uc?export=download&id=1NVAD6j-riOX7gDBFcz_e1ugLu2tBCAv6
+  - Mod 3: https://drive.google.com/uc?export=download&id=1gDpazmK8i3F9Gh91fd3GnVe0axnchp-F
+  - Mod 4: https://drive.google.com/uc?export=download&id=1fMT068loQT9Uq9a4n5HMum4nDp0dT0-1
+Notes 2 (Handwritten Mod 1 + SVCE Mod 3A + Mod 3B + Atria IT Mod 4 + SJCIT Dr. Bhaskar Mod 5): https://vtusync.in/wireless-communication-systems-bec703-notes-2/
+  - Mod 1 (Handwritten, 54p): https://drive.google.com/uc?export=download&id=1aPoQh2o3LUFFMIeDXzd0GhV-PtoOV-pI
+  - Mod 3A (SVCE): https://drive.google.com/uc?export=download&id=1OElGAPdjtC6VdOuYZOUQ2pcqgpaRqaSS
+  - Mod 3B: https://drive.google.com/uc?export=download&id=1unHD2Js93Z50clXjVLvKeVDpYeADHtBF
+  - Mod 4 (Atria IT): https://drive.google.com/uc?export=download&id=1R6V1rL9In07_H8u4Fi29T9KJtj9ceywG
+  - Mod 5 (SJCIT Dr. Bhaskar S.): https://drive.google.com/uc?export=download&id=1pQkQVU_qPkEkJTIOXMBl7CQO2-ICFYB3
+Notes 3 (Modules 1-5): https://vtusync.in/wireless-communication-systems-bec703-notes-3/
+  - Drive IDs: 1Bfg7sOx4nDWlunpZy2D26wkVwJ6UoelC, 1_Xl9eaR4sg_VlLUC7BFqiaLWWJ4dFXC2, 1j8SVwtoVBe_-S4VNHx68Z6LqSzM-EF0e, 1B1VLDVrrleySO2PA3DyFtLz_nMu5m7is, 1jGS0Vd5e6Y3H9sZv73c4HxSpHfg2dh_L
+Notes 4 (BLDEA CET, Modules 1-4): https://vtusync.in/wireless-communication-systems-bec703-notes-4-bldea-cet/
+  - Mod 1: https://drive.google.com/uc?export=download&id=1iOamhxmpi5ZtMUJtfKRW7bzsqtGKndMm
+  - Mod 2: https://drive.google.com/uc?export=download&id=1kk2YSrWE3k78tiQ_ALKI7Pbxw7VPHThW
+  - Mod 3: https://drive.google.com/uc?export=download&id=1UvDXLVY_CyHrJW7q3d-WMjdVH_ZeRBZj
+  - Mod 4: https://drive.google.com/uc?export=download&id=1HUB4Yb7J0CTofbzwKR6xCvgC-Vn_iE31
+Textbook Reference Page: https://vtusync.in/wireless-communication-systems-bec703-textbook/
+Source: VTUSync (vtusync.in)
+Type: College Lecture Notes + Handwritten Notes
+Module Coverage: Modules 1 to 5
+Notes: Most comprehensive multi-college collection; all unique PDFs downloaded locally.
+---
+
+=== AZ Documents - BEC703 Module-Wise Notes (All 5 Modules) ===
+URL: https://www.azdocuments.in/2025/11/wireless-communication-systems-bec703.html
+Module 1: https://drive.google.com/file/d/16ZuDSBTsBVdbBCYNPKxlX5xejOc4n08f/view?usp=drive_link
+Module 2: https://drive.google.com/file/d/1pW5kroFCHVWqF2QPvuzbeVFgY19hpIwj/view?usp=drive_link
+Module 3: https://drive.google.com/file/d/1-7EdAgTQaIKKhtWVdqmVNYioxwc3zvX4/view?usp=drive_link
+Module 4: https://drive.google.com/file/d/1uMEqqtTKLWz_70mq7Mdo39F3fKbQvuFX/view?usp=drive_link
+Module 5: https://drive.google.com/file/d/16cDRcI3RomqH8XxyHXu5u1h_cTJHZPnz/view?usp=sharing
+Source: AZ Documents (azdocuments.in)
+Type: Printed Notes (PDF)
+Module Coverage: Modules 1 to 5
+Notes: Modules 1-3 match BLDEA CET / Detailed Set B; Modules 4 and 5 are unique exam-focused PDFs saved locally.
+---
+
+=== VTUAdda - BEC703 Notes Portal ===
+URL: https://vtuadda.com/subject/BEC703
+Module 1: https://drive.google.com/file/d/120JQ9ahUJS6teB2E0suTxjCjKj_wNllB/view?usp=drive_link
+Module 2: https://drive.google.com/file/d/1YpLVv_2RcEOCTn2ZrCRnVmTyP7jFRYX3/view?usp=drive_link
+Module 3: https://drive.google.com/file/d/169rlSic1FQNOp7JOPpgpz-Mf8XBAdIW5/view?usp=drive_link
+Module 4: https://drive.google.com/file/d/1Bstq2-ZtJOlkAwrNR60UgDyuuiJvbgoo/view?usp=drive_link
+Module 5: https://drive.google.com/file/d/1lk-PdFSE0lf5GMMYrkaVUp8fgYKvnBjO/view?usp=drive_link
+Source: VTUAdda (vtuadda.com)
+Type: Printed Notes (PDF)
+Module Coverage: Modules 1 to 5
+Notes: Watermarked mirrors of the VTUCore 5-module set (unwatermarked versions already saved locally). Also links Section 3.2 textbook extract (1I61bvU3Pihe_YD9semqkZZg1gzpT_n8B).
+---
+
+=== VTUWise - BEC703 Notes Portal ===
+URL: https://vtuwise.in/ece/7/wireless-communication-systems-wcs-bec703-vtu-notes
+Source: VTUWise (vtuwise.in)
+Type: Multi-Set Notes Portal (PDFs + Prescribed Textbook Chapter Extracts)
+Module Coverage: Modules 1 to 5
+Notes: Hosts SCE Notes 1, BLDEA CET Notes, SJCIT/VTUCore Notes, and reference textbook chapter extracts (Ghosh Ch 1 & Ch 6, Jagannatham Ch 6). Note: Module 1 Notes-2 contains an unintended footer typo ("Introduction to AI and Applications") on page 1 though its actual content is BEC703 Module 1.
+---
+
+=== VTU Developer - BEC703 Materials (Govt. SKSJTI) ===
+URL: https://vtudeveloper.in/notes/user/materials.php?subject=83
+Individual Viewers:
+  - Module 1: https://vtudeveloper.in/notes/user/viewer.php?material=261
+  - Module 2: https://vtudeveloper.in/notes/user/viewer.php?material=262
+  - Module 3: https://vtudeveloper.in/notes/user/viewer.php?material=263
+  - Module 4: https://vtudeveloper.in/notes/user/viewer.php?material=264
+  - Module 5: https://vtudeveloper.in/notes/user/viewer.php?material=265
+Source: VTU Developer (vtudeveloper.in)
+Type: Printed College Notes (Online PDF Viewer)
+Module Coverage: Modules 1 to 5
+Notes: Uploaded for Govt. Sri Krishna Rajendra Silver Jubilee Technological Institute (SKSJTI).
+---
+
+=== VTU Academy Google Drive Folder (YouTube Companion) ===
+URL: https://drive.google.com/drive/folders/18UN42S97K9fvmq_0eVcW0b_f99Tb8RLe?usp=sharing
+Video: https://www.youtube.com/watch?v=UmYhg1RWCoU
+Source: YouTube (VTU Academy)
+Type: Notes + Handwritten Assignment Solutions
+Module Coverage: Modules 1 to 5
+Notes: Module 1-4 PDFs match SCE Lecture Notes and Module 5 matches SJCIT Dr. Bhaskar Notes (all saved locally); assignment/record solution PDFs are saved in Solutions/.
+---
+
+=== Scribd BEC703 Notes & Syllabus ===
+URL: https://www.scribd.com/document/932373990/BEC703-Wireless-Communication-Notes
+URL_2: https://www.scribd.com/document/1069197282/Wcs-Bec703-Course-File-2022-Scheme-1-2026-27
+Source: Scribd
+Type: Notes & Course File (Online Preview)
+Module Coverage: Modules 1 to 5
+Notes: Online reference copies of BEC703 notes and Guru Nanak Dev Engineering College course file.
+---
+
+=== NPTEL Video Course (Official VTU Syllabus e-Resource) ===
+URL: https://nptel.ac.in/courses/117104099
+Source: NPTEL / IIT Kanpur (Prof. Aditya K. Jagannatham)
+Type: Video Lecture Series ("Advanced 3G and 4G Wireless Mobile Communications")
+Module Coverage: Modules 1, 2, and 4 (and OFDMA/SC-FDMA foundations)
+Notes: Taught by the author of Text Book 1! Directly covers Rayleigh fading, delay/Doppler spread, coherence bandwidth/time, CDMA PN sequences, OFDM/PAPR/SC-FDMA, MIMO ZF/MMSE/SVD/Alamouti/V-BLAST/Beamforming.
+---
+
+--------------------------------------------------------------------------------
+PART C: RELEVANT OLDER SCHEME NOTES (18EC81 / 17EC81)
+--------------------------------------------------------------------------------
+Note: These are from 2018 / 2017 schemes (NOT 2022 scheme), but cover overlapping
+topics using Arunabha Ghosh's "Fundamentals of LTE" textbook (LTE architecture,
+channel hierarchy, OFDMA, SC-FDMA, fading metrics, 1G/2G/3G evolution).
+
+=== 18EC81 Wireless and Cellular Communication Notes (VTUPulse, 2018 Scheme) ===
+URL: https://vtupulse.com/cbcs-ece-notes/18ec81-wireless-and-cellular-communication-notes/
+Source: VTUPulse
+Type: Older Scheme Notes (2018 Scheme)
+Module Coverage: Relevant to BEC703 Modules 1, 3, 5
+Notes: Useful supplement for delay spread, coherence bandwidth, Doppler spread, GSM/CDMA, and LTE concepts.
+---
+
+=== 17EC81 Wireless Cellular and LTE 4G Broadband Notes (VTUPulse, 2017 Scheme) ===
+URL: https://vtupulse.com/cbcs-ece-notes/17ec81-wireless-cellular-and-lte-4g-broadband-vtu-notes/
+Source: VTUPulse
+Type: Older Scheme Notes (2017 Scheme)
+Module Coverage: Relevant to BEC703 Modules 3 & 5 (uses Ghosh LTE textbook)
+Notes: Useful supplement for LTE evolution, OFDMA, SC-FDMA, and LTE radio interface/channels.
+---
+
+=== 18EC81 Notes (Backbencher Club, 2018 Scheme) ===
+URL: https://backbencher.club/wireless-and-cellular-communication/
+Source: Backbencher Club
+Type: Older Scheme Module-Wise Notes (2018 Scheme)
+Module Coverage: Relevant to BEC703 Modules 1, 3, 5
+Notes: Extra reference for cellular evolution, GSM, and LTE basics.
+---
+================================================================================

@@ -1,0 +1,78 @@
+================================================================================
+VTU 2022 SCHEME - WIRELESS COMMUNICATION SYSTEMS (BEC703)
+SOLUTIONS & SOLVED PAPERS LINKS
+================================================================================
+
+--------------------------------------------------------------------------------
+PART A: DOWNLOADED HANDWRITTEN SOLUTIONS (IN THIS FOLDER)
+--------------------------------------------------------------------------------
+1. BEC703_Handwritten_Solutions_Assignment1_CDMA_Rayleigh_Multipath.pdf
+   - Source: VTU Academy YouTube Drive Folder (https://drive.google.com/drive/folders/18UN42S97K9fvmq_0eVcW0b_f99Tb8RLe?usp=sharing)
+   - Direct File URL: https://drive.google.com/uc?export=download&id=1ag1HZVQ6FsUAQYRai8tXCT5MNHFtffRy
+   - Coverage: Module 1 & Module 2 solved questions:
+     * Advantages of CDMA (Jammer margin, etc.)
+     * Rayleigh fading wireless channel PDF derivation (Jacobian method)
+     * Multipath baseband received signal numerical example
+     * Maximum delay spread numerical problem
+
+2. BEC703_Handwritten_Solutions_Assignment2_Alamouti_SVD_3G_SCFDMA.pdf
+   - Source: VTU Academy YouTube Drive Folder (https://drive.google.com/drive/folders/18UN42S97K9fvmq_0eVcW0b_f99Tb8RLe?usp=sharing)
+   - Direct File URL: https://drive.google.com/uc?export=download&id=1NUv3q2L6mIpkZomO55-hj_o5fr2Y6Auh
+   - Coverage: Module 2, Module 3, & Module 4 solved questions:
+     * Alamouti Space-Time Block Code (2x1 MISO / diversity gain)
+     * Step-by-step SVD calculation of 3x2 MIMO channel matrix H
+     * Evolution of 3G Broadband Wireless Systems
+     * Single Carrier FDMA (SC-FDMA) explanation
+
+--------------------------------------------------------------------------------
+PART B: ONLINE SOLUTIONS & QUESTION PAPER SOLUTION LINKS
+--------------------------------------------------------------------------------
+
+=== BEC703 Previous QP Solutions - Set 1 (VTU Developer) ===
+URL: https://vtudeveloper.in/notes/user/viewer.php?material=267
+Source: VTU Developer (https://vtudeveloper.in/notes/user/materials.php?subject=83)
+Type: Previous Question Paper Solutions (Printed, Online Viewer)
+Module Coverage: Modules 1 to 5
+Notes: Material #267 uploaded under Govt. SKSJTI BEC703 resources on vtudeveloper.in (read online via embedded PDF.js viewer).
+---
+
+=== BEC703 Previous QP Solutions - Set 2 (VTU Developer) ===
+URL: https://vtudeveloper.in/notes/user/viewer.php?material=268
+Source: VTU Developer (https://vtudeveloper.in/notes/user/materials.php?subject=83)
+Type: Previous Question Paper Solutions (Printed, Online Viewer)
+Module Coverage: Modules 1 to 5
+Notes: Material #268 uploaded under Govt. SKSJTI BEC703 resources on vtudeveloper.in (read online via embedded PDF.js viewer).
+---
+
+=== WC-BEC703 Document / Solutions / Notes on Scribd ===
+URL: https://www.scribd.com/document/924963055/WC-BEC703
+Source: Scribd
+Type: Study Material / Model QP & Solutions Reference
+Module Coverage: Modules 1 to 5
+Notes: Indexed in search results for BEC703 model question paper scheme and solutions.
+---
+
+=== WCS BEC703 Course File (Guru Nanak Dev Engineering College, 2022 Scheme) ===
+URL: https://www.scribd.com/document/1069197282/Wcs-Bec703-Course-File-2022-Scheme-1-2026-27
+Source: Scribd
+Type: Faculty Course File (Syllabus, Lesson Plan, Assignments/Questions)
+Module Coverage: Modules 1 to 5
+Notes: Full 2022 Scheme course planning document for BEC703 (academic year 2025-2026).
+---
+
+=== NPTEL Video Lectures by Textbook Author (Prof. Aditya K. Jagannatham, IIT Kanpur) ===
+URL: https://nptel.ac.in/courses/117104099
+Source: NPTEL (Officially listed in VTU BEC703 Syllabus)
+Type: Video Lectures & Derivations (Covers Modules 1, 2, 4 in full detail)
+Module Coverage: Modules 1, 2, 4 (Wireless channel, Rayleigh fading, CDMA, OFDM, MIMO ZF/MMSE/SVD/Alamouti/V-BLAST)
+Notes: "Advanced 3G and 4G Wireless Mobile Communications" taught directly by Prof. Aditya K. Jagannatham (author of Text Book 1). All derivations and solved numerical examples in Text Book 1 match his lecture series.
+---
+
+=== VTU Academy BEC703 Passing Package & Solutions Video ===
+URL: https://www.youtube.com/watch?v=UmYhg1RWCoU
+Source: YouTube (VTU Academy)
+Type: Video Walkthrough + Solved Assignment PDFs
+Module Coverage: Modules 1 to 5
+Notes: Passing package & important questions video with Google Drive link to handwritten assignment solutions and module notes.
+---
+================================================================================

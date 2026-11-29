@@ -1,0 +1,182 @@
+================================================================================
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY (VTU), BELAGAVI
+B.E. Electronics & Communication Engineering - 2022 Scheme (OBE & CBCS)
+Course Syllabus: BEC714C - Automotive Electronics
+================================================================================
+
+Official Source:
+- Official Syllabus PDF: https://vtu.ac.in/pdf/2022_3to8/7ecesyll.pdf (Pages 20-24, Annexure-II, @#Nov2024)
+- Official Scheme PDF:   https://vtu.ac.in/pdf/2022_3to8/7ecesch.pdf
+- Downloaded Local PDFs:
+  * BEC714C_Official_Syllabus_2022_Scheme.pdf (Extracted official syllabus pages for BEC714C)
+  * VTU_2022_7th_Sem_ECE_Official_Syllabus.pdf (Full 7th Sem ECE Syllabus booklet)
+  * VTU_2022_7th_Sem_ECE_Official_Scheme.pdf (Full 7th Sem ECE Scheme table)
+
+Note on Scheme Equivalence:
+- BEC714C (7th Sem ECE Professional Elective Course) and BEC755B (7th Sem Open Elective "Automotive Engineering") share the exact same 5-module syllabus content in 7ecesyll.pdf.
+- Previous VTU scheme equivalents (useful for PYQs & reference): 18EC742 (2018 Scheme ECE), 17ME751 / 15ME751 (2017/2015 Scheme ME), and 15EC561 (2015 Scheme ECE Open Elective).
+- Note: MMTR201 is an M.Tech Mechatronics subject with a different module syllabus and should NOT be confused with BEC714C.
+
+--------------------------------------------------------------------------------
+COURSE DETAILS
+--------------------------------------------------------------------------------
+Course Title                  : Automotive Electronics
+Course Code                   : BEC714C
+Course Category               : Professional Elective Course (PEC)
+Semester                      : 7 (Swappable VII & VIII Semester)
+Teaching Hours/Week (L:T:P:S) : 3:0:0:0
+Total Hours of Pedagogy       : 40 Hours
+Credits                       : 03
+CIE Marks                     : 50
+SEE Marks                     : 50
+Total Marks                   : 100
+Exam Hours                    : 03 Hours
+Examination Type (SEE)        : Theory
+
+--------------------------------------------------------------------------------
+COURSE OBJECTIVES
+--------------------------------------------------------------------------------
+This course will enable students to:
+1. Understand the basics of automobile dynamics and design electronics to complement those features.
+2. Design and implement the electronics that attribute the reliability, safety, and smartness to automobile, providing add-on comforts.
+
+--------------------------------------------------------------------------------
+DETAILED MODULE-WISE SYLLABUS
+--------------------------------------------------------------------------------
+
+MODULE 1: Automotive Fundamentals Overview & Basics of Electronic Engine Control
+--------------------------------------------------------------------------------
+Automotive Fundamentals Overview:
+- Evolution of Automotive Electronics, Automobile Physical Configuration, Survey of Major Automotive systems.
+- The Engine: Engine Block, Cylinder Head, four stroke Cycle, Engine Control.
+- Ignition System: Spark plug, High voltage circuit and distribution, spark pulse generation, ignition timing, diesel engine.
+- Drive Train: Transmission, drive shaft, differential, suspension, brakes, steering system.
+- Starter battery - operating principle.
+  (Text 1: Chapter 1; Text 2: Pg. 407-410)
+
+The Basics of Electronic Engine Control:
+- Motivation for Electronic Engine control: exhaust emissions, fuel economy.
+- Concept of an electronic engine control system, definition of general terms, definition of engine performance terms.
+- Engine mapping, effect of air/fuel ratio, spark timing and EGR on performance.
+- Control strategy, electronic fuel control system, analysis of intake manifold pressure, electronic ignition.
+  (Text 1: Chapter 5)
+
+MODULE 2: Automotive Sensors & Automotive Engine Control Actuators
+--------------------------------------------------------------------------------
+Automotive Sensors:
+- Automotive control system applications of sensors and Actuators - Variables to be measured.
+- Airflow rate sensor (MAF).
+- Strain gauge MAP (Manifold Absolute Pressure) sensor.
+- Hall Effect position sensor.
+- Magnetic Reluctance Crankshaft position sensor.
+- Throttle angle sensor (TAS / TPS).
+- Engine coolant Temperature (ECT) Sensor.
+- Exhaust Gas Oxygen (O2 / EGO) Lambda sensors.
+- Piezoelectric Knock sensor.
+  (Text 1: Chapter 6)
+
+Automotive Engine Control Actuators:
+- Solenoid.
+- Fuel Injector.
+- EGR (Exhaust Gas Recirculation) actuator.
+- Ignition system.
+  (Text 1: Chapter 6)
+
+MODULE 3: Digital Engine Control System & Control Units
+--------------------------------------------------------------------------------
+Digital Engine Control System:
+- Digital Engine control features.
+- Control modes for fuel control (Seven Modes: Engine Crank, Engine Warm-up, Open-Loop Control, Closed-Loop Control, Hard Acceleration, Deceleration and Idle, Idle Speed Control).
+- EGR Control.
+- Electronic Ignition control: closed loop ignition timing, spark advance correction scheme.
+- Integrated engine control system: secondary air management, Evaporative Emissions, Canister Purge, automatic system adjustment, system diagnostics.
+  (Text 1: Chapter 7)
+
+Control Units:
+- Operating conditions, Design, Data Processing, Programming.
+- Digital modules in the Control Unit.
+- Control Unit Software.
+  (Text 2: Pg. 196-207)
+
+MODULE 4: Automotive Networking, Buses & Vehicle Motion Control
+--------------------------------------------------------------------------------
+Automotive Networking:
+- Bus System - classification, Applications in the Vehicle, Coupling of networks, Examples of Networked Vehicles.
+  (Text 2: Pg. 85-91)
+
+Buses:
+- CAN Bus (Controller Area Network).
+- LIN Bus (Local Interconnect Network).
+- MOST Bus (Media Oriented Systems Transport).
+- Bluetooth.
+- FlexRay.
+- Diagnostic Interfaces.
+  (Text 2: Pg. 92-151)
+
+Vehicle Motion Control:
+- Typical Cruise control system, Digital Cruise Control System.
+- Digital Speed Sensor, Throttle Actuator, Cruise Control Configuration, Cruise Control Electronics (Digital Only).
+- Antilock Brake System (ABS).
+  (Text 1: Chapter 8)
+
+MODULE 5: Automotive Diagnostics, Occupant Protection & Future Systems
+--------------------------------------------------------------------------------
+Automotive Diagnostics:
+- Timing Light, Engine Analyzer.
+- On-Board diagnostics (OBD-I / OBD-II), Off-Board diagnostics.
+- Expert Systems.
+- Occupant Protection Systems: Accelerometer based Air Bag Systems.
+  (Text 1: Chapter 10)
+
+Future Automotive Electronic Systems:
+- Alternative Fuel Engines, Electric and Hybrid Vehicles, Fuel Cell Power Cars.
+- Collision Avoidance Radar Warning Systems, Low tire pressure warning systems (TPMS).
+- Head Up Display (HUD), Speech Synthesis.
+- Navigation: Navigation Sensors - Radio Navigation, Signpost Navigation, Dead reckoning navigation.
+- Voice Recognition Cell phone Dialing.
+- Advanced Cruise Control (ACC), Stability Augmentation, Automatic Driving Control.
+  (Text 1: Chapter 11)
+
+--------------------------------------------------------------------------------
+COURSE OUTCOMES (COURSE SKILL SET)
+--------------------------------------------------------------------------------
+At the end of the course, students will be able to:
+1. Describe the basics of Automobile dynamics and design electronics.
+2. Acquire an overview of automotive components, subsystems and basics of Electronic Engine Control in today's automotive industry.
+3. Use available automotive sensors and actuators while interfacing with microcontrollers/microprocessors during automotive system design.
+
+--------------------------------------------------------------------------------
+ASSESSMENT DETAILS (CIE & SEE)
+--------------------------------------------------------------------------------
+- Weightage: 50% Continuous Internal Evaluation (CIE) + 50% Semester End Exam (SEE).
+- Minimum Passing Marks:
+  * CIE: 40% of 50 marks (20 marks out of 50)
+  * SEE: 35% of 50 marks (18 marks out of 50)
+  * Aggregate (CIE + SEE): Minimum 40% (40 marks out of 100) to pass & earn credits.
+
+Continuous Internal Evaluation (CIE - 50 Marks):
+- Assignment component: 25 marks (any two assignment methods per 22OB2.4; if project-based, one assignment; scaled down to 25 marks).
+- Internal Assessment Tests (IAT): 25 marks (Test 1 after 40-50% syllabus coverage, Test 2 after 85-90% syllabus coverage; average of two 25-mark tests scaled down to 25 marks).
+
+Semester End Examination (SEE - 50 Marks, 3 Hours):
+1. Question paper has 10 questions (20 marks each), two questions per module (maximum 3 sub-questions per question, covering a mix of topics under that module).
+2. Answer 5 full questions, selecting ONE full question from each module.
+3. Total marks scored (out of 100) are proportionally reduced to 50 marks.
+
+--------------------------------------------------------------------------------
+SUGGESTED LEARNING RESOURCES (TEXTBOOKS & REFERENCES)
+--------------------------------------------------------------------------------
+Prescribed Textbooks (Official BEC714C Syllabus):
+1. William B. Ribbens, "Understanding Automotive Electronics", 6th Edition, Elsevier Publishing (Newnes).
+2. Robert Bosch GmbH (Ed.), "Bosch Automotive Electrics and Automotive Electronics: Systems and Components, Networking and Hybrid Drive", 5th Edition, John Wiley & Sons Inc., 2007.
+
+Additional Recommended Reference Books (Widely used in aligned VTU schemes 17ME751/18EC742):
+1. Robert Bosch GmbH, "Automotive Handbook", 8th/9th Edition, Robert Bosch / Wiley.
+2. Ronald K. Jurgen, "Automotive Electronics Handbook", 2nd Edition, McGraw-Hill.
+3. Tom Denton, "Automobile Electrical and Electronic Systems", 3rd/4th Edition, Routledge / Elsevier.
+4. Konrad Reif (Ed.), "Fundamentals of Automotive and Engine Technology" / "Automotive Mechatronics", Springer Bosch Professional Information.
+
+Web Links & Activity-Based Learning (from official syllabus):
+- Related NPTEL Courses (e.g., NOC / IIT courses on Electric & Hybrid Vehicles, Automotive Systems & Control).
+- Class activities: Real-world problem solving via group discussion, Car assembly animations, Real-world examples of Automotive Electronics concepts.
+================================================================================

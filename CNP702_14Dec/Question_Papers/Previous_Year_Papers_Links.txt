@@ -1,0 +1,105 @@
+================================================================================
+VTU BEC702 (COMPUTER NETWORKS & PROTOCOLS) — PREVIOUS YEAR QUESTION PAPERS
+2022 Scheme (VII Semester ECE — Cross-listed as BEC702 / BTE702)
+================================================================================
+
+LOCALLY DOWNLOADED FILES IN THIS FOLDER:
+1. BEC702_VTU_PYQ_Dec_2025_Jan_2026.pdf
+   - Clean, searchable OCR VTU exam paper (1 page, 202 KB) from DSpace
+   - Session: Dec.2025 / Jan.2026 | Code: BEC/BTE702 | 2022 CBCS Scheme
+   - NOTE: Includes 20 marks of IPCC lab C-programming questions (Bit stuffing 5M,
+     Byte stuffing 5M, Distance Vector Routing C program 10M)!
+2. BEC702_VTU_PYQ_June_July_2026.pdf
+   - Clean VTU exam scan (2 pages, 655 KB) originally mirrored by KLS VDIT
+   - Session: June / July 2026 (exam date stamped 30-05-2026) | Code: BEC702/BTE702
+3. Reference_Older_Schemes/ (6 verified official VTU PDFs from Acharya DSpace):
+   - 21EC53_June_July_2024.pdf (2021 Scheme — closest match to BEC702!)
+   - 18EC71_Feb_Mar_2022.pdf, 18EC71_July_Aug_2022.pdf, 18EC71_Jan_Feb_2023.pdf,
+     18EC71_June_July_2023.pdf, 18EC71_June_July_2024.pdf (2018 Scheme)
+
+--------------------------------------------------------------------------------
+SECTION 1: VTU 2022 SCHEME — BEC702 / BTE702 PREVIOUS YEAR PAPERS
+--------------------------------------------------------------------------------
+
+=== VTU BEC/BTE702 SEE Paper — Dec.2025 / Jan.2026 (Clean Searchable PDF) ===
+URL: http://118.151.209.133:8080/jspui/bitstream/1/6774/1/Computer%20Networks%20and%20Protocols%20%20BEC702%20Dec2025-Jan2026.pdf
+Source: Institutional DSpace Repository (Item 1/6774)
+Type: Previous Year Question Paper (PDF, 1 page, 202 KB, OCR-searchable)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as Question_Papers/BEC702_VTU_PYQ_Dec_2025_Jan_2026.pdf. Also mirrored at Acharya DSpace (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/10167/5/Computer%20Networks%20and%20Protocols-%20BEC-BTE702.pdf) and VTUMate GDrive (https://drive.google.com/file/d/1wjSWnA3KcpjSxXkAs7d7_ZYRoGLodJtp/view).
+---
+
+=== VTU BEC702/BTE702 SEE Paper — June / July 2026 (KLS VDIT Archive) ===
+URL: https://klsvdit.edu.in/question_papers/Question%20Paper/Question%20Paper/EC/BEC702.pdf
+Source: KLS VDIT Haliyal Question Paper Portal
+Type: Previous Year Question Paper (PDF, 2 pages, 655 KB)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as Question_Papers/BEC702_VTU_PYQ_June_July_2026.pdf. Exam date stamped 30-05-2026. Exact same paper also hosted via VTUMate GDrive (https://drive.google.com/file/d/1hoKwsi3qVdhJM7uVJah3VN0ZnMtKbLZ_/view), EPCET scan GDrive (https://drive.google.com/file/d/1z97GiaOIAyv4WqRdVb5nmZtKb13oxLTo/view), and Acharya DSpace (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/11109/3/Computer%20Networks%20and%20Protocols-%20BEC702-BTE702.pdf).
+---
+
+=== VTUMate BEC702 Subject Hub & OCR Question Extractor ===
+URL: https://vtumate.in/subjects/2022-ece-bec702
+Source: VTUMate
+Type: Previous Year Question Papers & Module-wise Extracted Questions
+Module Coverage: Modules 1 to 5 (Dec.2025/Jan.2026 & June/July 2026)
+Notes: Interactive portal grouping real Dec-2025/Jan-2026 and June-July-2026 exam questions by module alongside direct Google Drive PDF links.
+---
+
+--------------------------------------------------------------------------------
+SECTION 2: RELEVANT OLDER & PARALLEL VTU SCHEMES (CLEARLY LABELED)
+--------------------------------------------------------------------------------
+
+=== [2021 Scheme — 21EC53] VTU Computer Communication Networks (June/July 2024) ===
+URL: http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/8560/3/21EC53.pdf
+Source: Acharya Institute of Technology LRC DSpace (Item 123456789/8560)
+Type: Previous Year Question Paper (PDF, 2 pages, 1.36 MB) — 2021 Scheme (5th Sem ECE)
+Module Coverage: Modules 1 to 5 (Very high overlap with BEC702)
+Notes: Downloaded locally to Question_Papers/Reference_Older_Schemes/21EC53_June_July_2024.pdf. Also viewable at https://www.scribd.com/document/982154716/BEC702-XQP. Shares Forouzan 5th Ed textbook structure; includes great numericals on CSMA/CD min frame size, Ethernet efficiency, CIDR subnetting, UDP hex header decoding, TCP byte numbering, and Leaky Bucket. (Ignore Q9c Security attacks which is outside BEC702.)
+---
+
+=== [2021 Scheme — 21EC53] VTUResource Archive (Jan 2024 Paper Page) ===
+URL: https://www.vturesource.com/vtu/7218413102/Computer-Communication-Networks/21EC53/Jan-2024
+Source: VTUResource
+Type: Previous Year Question Paper (Web Viewer) — 2021 Scheme
+Module Coverage: Modules 1 to 5
+Notes: Additional 21EC53 session (Jan 2024).
+---
+
+=== [2018 Scheme — 18EC71] VTU Computer Networks PYQs (2022–2024, 5 Sessions Downloaded) ===
+URL: http://lrc.acharyainstitutes.in:8080/jspui/simple-search?query=18EC71
+Source: Acharya Institute of Technology LRC DSpace
+Type: Previous Year Question Papers (PDFs) — 2018 Scheme (7th Sem ECE)
+Module Coverage: Modules 1 to 5 (Forouzan-based, 2018 Scheme)
+Notes: Five official papers downloaded locally under Question_Papers/Reference_Older_Schemes/:
+- 18EC71_Feb_Mar_2022.pdf (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/5376/12/18EC71.pdf)
+- 18EC71_July_Aug_2022.pdf (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/6140/14/18EC71.pdf)
+- 18EC71_Jan_Feb_2023.pdf (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/6863/3/18EC71.pdf)
+- 18EC71_June_July_2023.pdf (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/7239/5/18EC71.pdf)
+- 18EC71_June_July_2024.pdf (http://lrc.acharyainstitutes.in:8080/jspui/bitstream/123456789/8562/2/18EC71.pdf)
+SCHEME DIFFERENCE NOTE: 18EC71 does not include IPCC C-programming lab questions in SEE and includes 18EC71-specific topics (e.g. 10Base-T/5 Ethernet specs, SSH, older cryptography/security topics in some sets). Always cross-check against BEC702 Syllabus/Syllabus.txt.
+---
+
+=== [2018 Scheme — 18EC71] VTUResource Chronological Index ===
+URL: https://www.vturesource.com/vtu-question-papers/EC/2018/18EC71/Computer-Networks
+Source: VTUResource
+Type: Previous Year Question Papers Index — 2018 Scheme
+Module Coverage: Modules 1 to 5 (Mar-2022, Aug-2022, Feb-2023, Jul-2023, Jan-2024)
+Notes: Individual session pages:
+- https://www.vturesource.com/vtu/4323161631/Computer-Networks/18EC71/Mar-2022
+- https://www.vturesource.com/vtu/2924681280/Computer-Networks/18EC71/Aug-2022
+- https://www.vturesource.com/vtu/5742927163/Computer-Networks/18EC71/Feb-2023
+- https://www.vturesource.com/vtu/7360937720/Computer-Networks/18EC71/Jul-2023
+- https://www.vturesource.com/vtu/2812451407/Computer-Networks/18EC71/Jan-2024
+---
+
+=== [2022 Scheme CSE/ISE — BCS502] VTU Computer Networks PYQs ===
+URL: https://vtusync.in/question-papers/2022-scheme/cse-ise/5/bcs502-computer-networks/
+Source: VTUSync
+Type: Previous Year Question Papers (Google Drive PDFs) — 2022 Scheme CSE/ISE (5th Sem)
+Module Coverage: Modules 1 to 5 (CSE BCS502 syllabus — Parallel Branch Reference)
+Notes: Parallel 2022-scheme subject using Kurose & Ross 8th Ed + Tanenbaum rather than Forouzan 5th Ed, but shares IPCC lab simulation + core protocol topics (HTTP, DNS, TCP/UDP, IPv4, Routing, MAC). Direct GDrive PDF links listed on VTUSync:
+- BCS502 June-July 2026: https://drive.google.com/file/d/1FmUZAvJwKLVxCiH_q6kAPt0MY7WbyiS5/view
+- BCS502 Dec-Jan 2026: https://drive.google.com/file/d/1NP7czdGg0LbKH5vGEbHTCbpIsUvOUd_0/view
+- BCS502 June-July 2025: https://drive.google.com/file/d/1VUZJeMjzCAnGYBmLx9HjPIv7d78X0bcO/view
+- BCS502 Jan 2025: https://drive.google.com/file/d/1axpJ4v-uBEirPSzXenegW_0n1sQjYsun/view
+---

@@ -1,0 +1,108 @@
+================================================================================
+VTU 2022 SCHEME - WIRELESS COMMUNICATION SYSTEMS (BEC703)
+MODEL QUESTION PAPERS & QUESTION BANKS LINKS
+================================================================================
+
+Note on Official VTU Model Question Papers:
+On the official VTU Model Question Paper portal (vtu.ac.in/model-question-paper/),
+VTU has published 2022-scheme ECE model papers up to 6th Semester (BEC601/602/613B)
+and has not published a standalone BEC703 PDF on that page as of Nov 2026.
+Below are the official VTU Model Paper portal, Question Banks, and Model/Exam
+Pattern resources available for BEC703.
+
+=== VTU Official Model Question Paper Portal (2022 Scheme) ===
+URL: https://vtu.ac.in/model-question-paper/
+Source: Visvesvaraya Technological University (vtu.ac.in)
+Type: Official University Portal
+Module Coverage: All Modules (Check for any future 7th Sem BEC703 updates)
+Notes: Primary VTU page for 2022 Scheme model papers (currently hosts Sem 3-6 ECE; see archive at https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/).
+---
+
+=== BEC703 Question Bank Set 1 (Downloaded Locally) ===
+URL: https://drive.google.com/uc?export=download&id=1gS_ol-rOZAz1wmLy9UxSMKpJ4vsWAQY9
+Source: VTUSync (https://vtusync.in/wireless-communication-systems-bec703-question-bank/)
+Type: Module-Wise Question Bank (PDF, 3 pages)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as VTUSync_BEC703_Question_Bank_1.pdf. Contains 7 important exam/numerical questions per module aligned to VTU 2022 scheme.
+---
+
+=== BEC703 Question Bank Set 2 (Downloaded Locally) ===
+URL: https://drive.google.com/uc?export=download&id=1nGfsFeUa0JdLak6Ft_eRl4dkRQDhAT2g
+Source: VTUSync (https://vtusync.in/wireless-communication-systems-bec703-question-bank/)
+Type: Module-Wise Question Bank (PDF, 2 pages)
+Module Coverage: Modules 1 to 5
+Notes: Downloaded locally as VTUSync_BEC703_Question_Bank_2.pdf. Includes explicit numerical derivation prompts (Mean Excess Delay, RMS Delay Spread, Bc vs RMS Delay Spread, OFDM orthogonality, Alamouti 2x1 STBC, SVD channel capacity).
+---
+
+=== BEC703 Module-Wise Question Bank (Jain Institute of Technology) ===
+URL: https://www.scribd.com/document/1010780343/Bec703-Module-Wise-Question-Bank
+Source: Scribd
+Type: Question Bank / Model Practice Questions
+Module Coverage: Modules 1 to 5
+Notes: Comprehensive module-wise question bank prepared for ECE department students under 2022 scheme.
+---
+
+=== BEC703 Question Bank (Dec 2025 Exam Prep) ===
+URL: https://www.scribd.com/document/1077895477/BEC703
+Source: Scribd
+Type: Question Bank
+Module Coverage: Modules 1 to 5
+Notes: Organized into 5 modules covering wireless channels, CDMA/OFDM, cellular technologies, MIMO, and LTE architecture.
+---
+
+=== BEC703 Handwritten Question Bank (VTU Developer - SKSJTI) ===
+URL: https://vtudeveloper.in/notes/user/viewer.php?material=266
+Source: VTU Developer (https://vtudeveloper.in/notes/user/materials.php?subject=83)
+Type: Handwritten Question Bank
+Module Coverage: Modules 1 to 5
+Notes: Material #266 from Govt. SKSJTI; accessible via VTU Developer web viewer.
+---
+
+=== VTUMATE BEC703 Module-Wise Shortlist & PYQ Question Bank ===
+URL: https://www.vtumate.in/subjects/2022-ece-bec703/
+Source: VTUMATE
+Type: Curated Question Shortlist + Question Scans
+Module Coverage: Modules 1 to 5
+Notes: Interactive module-wise question shortlist extracted from Dec 2025/Jan 2026 and June/July 2026 VTU papers with cropped question scans.
+---
+
+=== VTUAdda BEC703 Model Papers & Exam Hub ===
+URL: https://vtuadda.com/subject/BEC703
+Source: VTUAdda (https://vtuadda.com/model-papers)
+Type: Subject Resource Hub
+Module Coverage: Modules 1 to 5
+Notes: 2022 Scheme BEC703 hub linking notes, syllabus blueprint, and paper repositories.
+---
+
+=== VTUWise BEC703 Study & Model Papers Portal ===
+URL: https://vtuwise.in/ece/7/wireless-communication-systems-wcs-bec703-vtu-notes
+Source: VTUWise (https://vtuwise.in/model-papers)
+Type: Subject Resource Hub
+Module Coverage: Modules 1 to 5
+Notes: Subject hub for WCS (BEC703) with notes and model paper portal links.
+---
+
+=== VTU Academy Passing Package & Important Questions Video ===
+URL: https://www.youtube.com/watch?v=UmYhg1RWCoU
+Source: YouTube (VTU Academy)
+Type: Video Walkthrough + Shared Drive Folder
+Module Coverage: Modules 1 to 5
+Notes: Video covering passing package and important questions for 7th Sem WCS (2022 Scheme), linking Google Drive folder https://drive.google.com/drive/folders/18UN42S97K9fvmq_0eVcW0b_f99Tb8RLe?usp=sharing.
+---
+
+=== VTU Guru BEC703 Important Questions Video ===
+URL: https://www.youtube.com/watch?v=P9gTo_WA7SY
+Source: YouTube (Vtu Guru)
+Type: Video Analysis
+Module Coverage: Modules 1 to 5
+Notes: Module-wise important questions analysis for VTU BEC703 exam preparation.
+---
+
+=== VTU Solutions Super Important Questions Video ===
+URL: https://www.youtube.com/watch?v=xE5PuZbuoNM
+Source: YouTube (VTU Solutions)
+Type: Video Analysis
+Module Coverage: Modules 1 to 5
+Notes: Super important questions breakdown for BEC703 (22 Scheme, 7th Sem ECE).
+---
+================================================================================
